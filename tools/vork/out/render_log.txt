@@ -1,0 +1,501 @@
+
+## 18:15:52 fig_robed -> fig_robed_previs std/previs  (0, 7) samples=- rc=9
+VORK-CHECK installed 0.2.0 · GitHub latest 0.2.0 (redirect) -> up to date
+VORK-FORECAST vork render std/previs: about 1 s (range 1 s to 1 s), 0.393 frame-megapixels; measured on this machine (similar jobs); tier quick
+  RAM fits: about 1.0 GB needed, 16.5 GB available, floor 4 GB (gentle)
+GENTLE-REFUSED {"code": 9, "mode": "run", "preset": "gpu", "when": "2026-11-07 18:15:52", "why": "another heavy job holds the lock", "held": {"pid": 72212, "what": "python -m polyasset aesthetic analyze --list D:/dps phaser projects/Thatgamejam02 piece of music thatgamecompany November 2026/tools/aesthetic_list.json --out C:/Users/exede/AppData/Local/Temp/claude/48ec0ca0ce79c565/eef7055f-04e6-44fb-8987-0687c8f39b26/scratchpad/run_a_baseline.json --workers 3 --n", "since": "2026-11-07 18:15:18"}, "what": "D:\\toolchains\\vork\\vork.exe render D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\scenes\\fig_robed.json --out D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\out\\fig_robed_previs --profile std/previs --frame-start 0 --frame-end 7"}
+FORECAST-ACTUAL vork render std/previs: forecast 1 s (measured), actual 0 s (0.20x)
+  FAILED D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\out\fig_robed_previs  (provenance polyasset-vork.json)
+vork render: exit 9 (another heavy job holds the lock)
+
+## 18:16:13 fig_robed -> fig_robed_previs std/previs  (0, 7) samples=- rc=9
+VORK-CHECK installed 0.2.0 · GitHub latest 0.2.0 (redirect) -> up to date
+VORK-FORECAST vork render std/previs: about 1 s (range 1 s to 1 s), 0.393 frame-megapixels; measured on this machine (similar jobs); tier quick
+  RAM fits: about 1.0 GB needed, 16.5 GB available, floor 4 GB (gentle)
+GENTLE-REFUSED {"code": 9, "mode": "run", "preset": "gpu", "when": "2026-11-07 18:16:13", "why": "another heavy job holds the lock", "held": {"pid": 174576, "what": "python -m polyasset aesthetic analyze --list D:/dps phaser projects/Thatgamejam02 piece of music thatgamecompany November 2026/tools/aesthetic_list.json --out D:/dps phaser projects/Thatgamejam02 piece of music thatgamecompany November 2026/tools/aesthetic_analysis.json --workers 3", "since": "2026-11-07 18:16:13"}, "what": "D:\\toolchains\\vork\\vork.exe render D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\scenes\\fig_robed.json --out D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\out\\fig_robed_previs --profile std/previs --frame-start 0 --frame-end 7"}
+FORECAST-ACTUAL vork render std/previs: forecast 1 s (measured), actual 0 s (0.20x)
+  FAILED D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\out\fig_robed_previs  (provenance polyasset-vork.json)
+vork render: exit 9 (another heavy job holds the lock)
+
+## 18:16:34 fig_robed -> fig_robed_previs std/previs  (0, 7) samples=- rc=9
+VORK-CHECK installed 0.2.0 · GitHub latest 0.2.0 (redirect) -> up to date
+VORK-FORECAST vork render std/previs: about 1 s (range 1 s to 1 s), 0.393 frame-megapixels; measured on this machine (similar jobs); tier quick
+  RAM fits: about 1.0 GB needed, 16.5 GB available, floor 4 GB (gentle)
+GENTLE-REFUSED {"code": 9, "mode": "run", "preset": "gpu", "when": "2026-11-07 18:16:34", "why": "another heavy job holds the lock", "held": {"pid": 174576, "what": "python -m polyasset aesthetic analyze --list D:/dps phaser projects/Thatgamejam02 piece of music thatgamecompany November 2026/tools/aesthetic_list.json --out D:/dps phaser projects/Thatgamejam02 piece of music thatgamecompany November 2026/tools/aesthetic_analysis.json --workers 3", "since": "2026-11-07 18:16:13"}, "what": "D:\\toolchains\\vork\\vork.exe render D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\scenes\\fig_robed.json --out D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\out\\fig_robed_previs --profile std/previs --frame-start 0 --frame-end 7"}
+FORECAST-ACTUAL vork render std/previs: forecast 1 s (measured), actual 0 s (0.20x)
+  FAILED D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\out\fig_robed_previs  (provenance polyasset-vork.json)
+vork render: exit 9 (another heavy job holds the lock)
+
+## 18:16:55 fig_robed -> fig_robed_previs std/previs  (0, 7) samples=- rc=9
+VORK-CHECK installed 0.2.0 · GitHub latest 0.2.0 (redirect) -> up to date
+VORK-FORECAST vork render std/previs: about 1 s (range 1 s to 1 s), 0.393 frame-megapixels; measured on this machine (similar jobs); tier quick
+  RAM fits: about 1.0 GB needed, 16.3 GB available, floor 4 GB (gentle)
+GENTLE-REFUSED {"code": 9, "mode": "run", "preset": "gpu", "when": "2026-11-07 18:16:55", "why": "another heavy job holds the lock", "held": {"pid": 174576, "what": "python -m polyasset aesthetic analyze --list D:/dps phaser projects/Thatgamejam02 piece of music thatgamecompany November 2026/tools/aesthetic_list.json --out D:/dps phaser projects/Thatgamejam02 piece of music thatgamecompany November 2026/tools/aesthetic_analysis.json --workers 3", "since": "2026-11-07 18:16:13"}, "what": "D:\\toolchains\\vork\\vork.exe render D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\scenes\\fig_robed.json --out D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\out\\fig_robed_previs --profile std/previs --frame-start 0 --frame-end 7"}
+FORECAST-ACTUAL vork render std/previs: forecast 1 s (measured), actual 0 s (0.25x)
+  FAILED D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\out\fig_robed_previs  (provenance polyasset-vork.json)
+vork render: exit 9 (another heavy job holds the lock)
+
+## 18:17:16 fig_robed -> fig_robed_previs std/previs  (0, 7) samples=- rc=9
+VORK-CHECK installed 0.2.0 · GitHub latest 0.2.0 (redirect) -> up to date
+VORK-FORECAST vork render std/previs: about 1 s (range 1 s to 1 s), 0.393 frame-megapixels; measured on this machine (similar jobs); tier quick
+  RAM fits: about 1.0 GB needed, 16.3 GB available, floor 4 GB (gentle)
+GENTLE-REFUSED {"code": 9, "mode": "run", "preset": "gpu", "when": "2026-11-07 18:17:16", "why": "another heavy job holds the lock", "held": {"pid": 105452, "what": "python -I tools/gen_voice.py", "since": "2026-11-07 18:17:08"}, "what": "D:\\toolchains\\vork\\vork.exe render D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\scenes\\fig_robed.json --out D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\out\\fig_robed_previs --profile std/previs --frame-start 0 --frame-end 7"}
+FORECAST-ACTUAL vork render std/previs: forecast 1 s (measured), actual 0 s (0.33x)
+  FAILED D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\out\fig_robed_previs  (provenance polyasset-vork.json)
+vork render: exit 9 (another heavy job holds the lock)
+
+## 18:17:39 fig_robed -> fig_robed_previs std/previs  (0, 7) samples=- rc=9
+VORK-CHECK installed 0.2.0 · GitHub latest 0.2.0 (redirect) -> up to date
+VORK-FORECAST vork render std/previs: about 1 s (range 1 s to 1 s), 0.393 frame-megapixels; measured on this machine (similar jobs); tier quick
+  RAM fits: about 1.0 GB needed, 16.1 GB available, floor 4 GB (gentle)
+GENTLE-REFUSED {"code": 9, "mode": "run", "preset": "gpu", "when": "2026-11-07 18:17:38", "why": "another heavy job holds the lock", "held": {"pid": 105452, "what": "python -I tools/gen_voice.py", "since": "2026-11-07 18:17:08"}, "what": "D:\\toolchains\\vork\\vork.exe render D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\scenes\\fig_robed.json --out D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\out\\fig_robed_previs --profile std/previs --frame-start 0 --frame-end 7"}
+FORECAST-ACTUAL vork render std/previs: forecast 1 s (measured), actual 1 s (0.53x)
+  FAILED D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\out\fig_robed_previs  (provenance polyasset-vork.json)
+vork render: exit 9 (another heavy job holds the lock)
+
+## 18:18:00 fig_robed -> fig_robed_previs std/previs  (0, 7) samples=- rc=9
+VORK-CHECK installed 0.2.0 · GitHub latest 0.2.0 (redirect) -> up to date
+VORK-FORECAST vork render std/previs: about 1 s (range 1 s to 1 s), 0.393 frame-megapixels; measured on this machine (similar jobs); tier quick
+  RAM fits: about 1.0 GB needed, 16.3 GB available, floor 4 GB (gentle)
+GENTLE-REFUSED {"code": 9, "mode": "run", "preset": "gpu", "when": "2026-11-07 18:18:00", "why": "another heavy job holds the lock", "held": {"pid": 105452, "what": "python -I tools/gen_voice.py", "since": "2026-11-07 18:17:08"}, "what": "D:\\toolchains\\vork\\vork.exe render D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\scenes\\fig_robed.json --out D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\out\\fig_robed_previs --profile std/previs --frame-start 0 --frame-end 7"}
+FORECAST-ACTUAL vork render std/previs: forecast 1 s (measured), actual 0 s (0.21x)
+  FAILED D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\out\fig_robed_previs  (provenance polyasset-vork.json)
+vork render: exit 9 (another heavy job holds the lock)
+
+## 18:18:22 fig_robed -> fig_robed_previs std/previs  (0, 7) samples=- rc=0
+VORK-CHECK installed 0.2.0 · GitHub latest 0.2.0 (redirect) -> up to date
+VORK-FORECAST vork render std/previs: about 1 s (range 1 s to 1 s), 0.393 frame-megapixels; measured on this machine (similar jobs); tier quick
+  RAM fits: about 1.0 GB needed, 16.2 GB available, floor 4 GB (gentle)
+GENTLE-START pid=130552 cap=8GB floor=4GB free=16.2GB :: D:\toolchains\vork\vork.exe render D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\scenes\fig_robed.json --out D:\DPS Phaser Projects\Thatgamejam02 piece o
+exposure: 62% clipped (worst 68% at frame 5), 0% near-black (worst 0% at frame 7), mean 0.95 of covered pixels
+GENTLE-OK {"code": 0, "mode": "run", "preset": "gpu", "when": "2026-11-07 18:18:22", "what": "D:\\toolchains\\vork\\vork.exe render D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\scenes\\fig_robed.json --out D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\out\\fig_robed_previs --profile std/previs --frame-s", "cwd": null, "seconds": 1.1, "peak_job_gb": 0.66, "min_free_gb": 15.8, "gpu_peak_c": 46, "rc": 0, "log": null}
+FORECAST-ACTUAL vork render std/previs: forecast 1 s (measured), actual 1 s (1.38x)
+  wrote D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\out\fig_robed_previs  (provenance polyasset-vork.json)
+
+## 18:18:24 fig_beast -> fig_beast_previs std/previs  (0, 7) samples=- rc=0
+VORK-CHECK installed 0.2.0 · GitHub latest 0.2.0 (redirect) -> up to date
+VORK-FORECAST vork render std/previs: about 1 s (range 1 s to 1 s), 0.393 frame-megapixels; measured on this machine (similar jobs); tier quick
+  RAM fits: about 1.0 GB needed, 16.2 GB available, floor 4 GB (gentle)
+GENTLE-START pid=154804 cap=8GB floor=4GB free=16.2GB :: D:\toolchains\vork\vork.exe render D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\scenes\fig_beast.json --out D:\DPS Phaser Projects\Thatgamejam02 piece o
+exposure: 31% clipped (worst 48% at frame 2), 0% near-black (worst 0% at frame 7), mean 0.81 of covered pixels
+GENTLE-OK {"code": 0, "mode": "run", "preset": "gpu", "when": "2026-11-07 18:18:24", "what": "D:\\toolchains\\vork\\vork.exe render D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\scenes\\fig_beast.json --out D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\out\\fig_beast_previs --profile std/previs --frame-s", "cwd": null, "seconds": 1.2, "peak_job_gb": 0.69, "min_free_gb": 15.8, "gpu_peak_c": 47, "rc": 0, "log": null}
+FORECAST-ACTUAL vork render std/previs: forecast 1 s (measured), actual 1 s (1.40x)
+  wrote D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\out\fig_beast_previs  (provenance polyasset-vork.json)
+
+## 18:18:26 fig_winged -> fig_winged_previs std/previs  (0, 7) samples=- rc=0
+VORK-CHECK installed 0.2.0 · GitHub latest 0.2.0 (redirect) -> up to date
+VORK-FORECAST vork render std/previs: about 1 s (range 1 s to 1 s), 0.393 frame-megapixels; measured on this machine (similar jobs); tier quick
+  RAM fits: about 1.0 GB needed, 16.2 GB available, floor 4 GB (gentle)
+GENTLE-START pid=114180 cap=8GB floor=4GB free=16.2GB :: D:\toolchains\vork\vork.exe render D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\scenes\fig_winged.json --out D:\DPS Phaser Projects\Thatgamejam02 piece 
+exposure: 62% clipped (worst 89% at frame 4), 0% near-black (worst 0% at frame 7), mean 0.91 of covered pixels
+GENTLE-OK {"code": 0, "mode": "run", "preset": "gpu", "when": "2026-11-07 18:18:26", "what": "D:\\toolchains\\vork\\vork.exe render D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\scenes\\fig_winged.json --out D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\out\\fig_winged_previs --profile std/previs --frame", "cwd": null, "seconds": 0.9, "peak_job_gb": 0.69, "min_free_gb": 16.2, "gpu_peak_c": 47, "rc": 0, "log": null}
+FORECAST-ACTUAL vork render std/previs: forecast 1 s (measured), actual 1 s (1.16x)
+  wrote D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\out\fig_winged_previs  (provenance polyasset-vork.json)
+
+## 18:18:28 fig_construct -> fig_construct_previs std/previs  (0, 7) samples=- rc=0
+VORK-CHECK installed 0.2.0 · GitHub latest 0.2.0 (redirect) -> up to date
+VORK-FORECAST vork render std/previs: about 1 s (range 1 s to 1 s), 0.393 frame-megapixels; measured on this machine (similar jobs); tier quick
+  RAM fits: about 1.0 GB needed, 16.2 GB available, floor 4 GB (gentle)
+GENTLE-START pid=42236 cap=8GB floor=4GB free=16.2GB :: D:\toolchains\vork\vork.exe render D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\scenes\fig_construct.json --out D:\DPS Phaser Projects\Thatgamejam02 pie
+exposure: 5.4% clipped (worst 11% at frame 0), 0% near-black (worst 0% at frame 7), mean 0.41 of covered pixels
+GENTLE-OK {"code": 0, "mode": "run", "preset": "gpu", "when": "2026-11-07 18:18:28", "what": "D:\\toolchains\\vork\\vork.exe render D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\scenes\\fig_construct.json --out D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\out\\fig_construct_previs --profile std/previs -", "cwd": null, "seconds": 0.9, "peak_job_gb": 0.68, "min_free_gb": 16.2, "gpu_peak_c": 48, "rc": 0, "log": null}
+FORECAST-ACTUAL vork render std/previs: forecast 1 s (measured), actual 1 s (0.96x)
+  wrote D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\out\fig_construct_previs  (provenance polyasset-vork.json)
+
+## 18:19:09 fig_robed -> fig_robed_previs std/previs  (0, 7) samples=- rc=9
+VORK-CHECK installed 0.2.0 · GitHub latest 0.2.0 (redirect) -> up to date
+VORK-FORECAST vork render std/previs: about 1 s (range 1 s to 1 s), 0.393 frame-megapixels; measured on this machine (similar jobs); tier quick
+  RAM fits: about 1.0 GB needed, 15.8 GB available, floor 4 GB (gentle)
+GENTLE-REFUSED {"code": 9, "mode": "run", "preset": "gpu", "when": "2026-11-07 18:19:09", "why": "another heavy job holds the lock", "held": {"pid": 78596, "what": "python -I tools/gen_voice.py", "since": "2026-11-07 18:19:08"}, "what": "D:\\toolchains\\vork\\vork.exe render D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\scenes\\fig_robed.json --out D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\out\\fig_robed_previs --profile std/previs --frame-start 0 --frame-end 7"}
+FORECAST-ACTUAL vork render std/previs: forecast 1 s (measured), actual 0 s (0.17x)
+  FAILED D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\out\fig_robed_previs  (provenance polyasset-vork.json)
+vork render: exit 9 (another heavy job holds the lock)
+
+## 18:19:30 fig_robed -> fig_robed_previs std/previs  (0, 7) samples=- rc=9
+VORK-CHECK installed 0.2.0 · GitHub latest 0.2.0 (redirect) -> up to date
+VORK-FORECAST vork render std/previs: about 1 s (range 1 s to 1 s), 0.393 frame-megapixels; measured on this machine (similar jobs); tier quick
+  RAM fits: about 1.0 GB needed, 16.1 GB available, floor 4 GB (gentle)
+GENTLE-REFUSED {"code": 9, "mode": "run", "preset": "gpu", "when": "2026-11-07 18:19:30", "why": "another heavy job holds the lock", "held": {"pid": 78596, "what": "python -I tools/gen_voice.py", "since": "2026-11-07 18:19:08"}, "what": "D:\\toolchains\\vork\\vork.exe render D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\scenes\\fig_robed.json --out D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\out\\fig_robed_previs --profile std/previs --frame-start 0 --frame-end 7"}
+FORECAST-ACTUAL vork render std/previs: forecast 1 s (measured), actual 0 s (0.45x)
+  FAILED D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\out\fig_robed_previs  (provenance polyasset-vork.json)
+vork render: exit 9 (another heavy job holds the lock)
+
+## 18:19:51 fig_robed -> fig_robed_previs std/previs  (0, 7) samples=- rc=9
+VORK-CHECK installed 0.2.0 · GitHub latest 0.2.0 (redirect) -> up to date
+VORK-FORECAST vork render std/previs: about 1 s (range 1 s to 1 s), 0.393 frame-megapixels; measured on this machine (similar jobs); tier quick
+  RAM fits: about 1.0 GB needed, 16.0 GB available, floor 4 GB (gentle)
+GENTLE-REFUSED {"code": 9, "mode": "run", "preset": "gpu", "when": "2026-11-07 18:19:51", "why": "another heavy job holds the lock", "held": {"pid": 78596, "what": "python -I tools/gen_voice.py", "since": "2026-11-07 18:19:08"}, "what": "D:\\toolchains\\vork\\vork.exe render D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\scenes\\fig_robed.json --out D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\out\\fig_robed_previs --profile std/previs --frame-start 0 --frame-end 7"}
+FORECAST-ACTUAL vork render std/previs: forecast 1 s (measured), actual 0 s (0.19x)
+  FAILED D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\out\fig_robed_previs  (provenance polyasset-vork.json)
+vork render: exit 9 (another heavy job holds the lock)
+
+## 18:20:14 fig_robed -> fig_robed_previs std/previs  (0, 7) samples=- rc=9
+VORK-CHECK installed 0.2.0 · GitHub latest 0.2.0 (redirect) -> up to date
+VORK-FORECAST vork render std/previs: about 1 s (range 1 s to 1 s), 0.393 frame-megapixels; measured on this machine (similar jobs); tier quick
+  RAM fits: about 1.0 GB needed, 16.0 GB available, floor 4 GB (gentle)
+GENTLE-REFUSED {"code": 9, "mode": "run", "preset": "gpu", "when": "2026-11-07 18:20:14", "why": "another heavy job holds the lock", "held": {"pid": 78596, "what": "python -I tools/gen_voice.py", "since": "2026-11-07 18:19:08"}, "what": "D:\\toolchains\\vork\\vork.exe render D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\scenes\\fig_robed.json --out D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\out\\fig_robed_previs --profile std/previs --frame-start 0 --frame-end 7"}
+FORECAST-ACTUAL vork render std/previs: forecast 1 s (measured), actual 0 s (0.43x)
+  FAILED D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\out\fig_robed_previs  (provenance polyasset-vork.json)
+vork render: exit 9 (another heavy job holds the lock)
+
+## 18:20:35 fig_robed -> fig_robed_previs std/previs  (0, 7) samples=- rc=0
+VORK-CHECK installed 0.2.0 · GitHub latest 0.2.0 (redirect) -> up to date
+VORK-FORECAST vork render std/previs: about 1 s (range 1 s to 1 s), 0.393 frame-megapixels; measured on this machine (similar jobs); tier quick
+  RAM fits: about 1.0 GB needed, 16.2 GB available, floor 4 GB (gentle)
+GENTLE-START pid=50624 cap=8GB floor=4GB free=16.2GB :: D:\toolchains\vork\vork.exe render D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\scenes\fig_robed.json --out D:\DPS Phaser Projects\Thatgamejam02 piece o
+exposure: 0% clipped (worst 0% at frame 7), 0% near-black (worst 0% at frame 7), mean 0.60 of covered pixels
+GENTLE-OK {"code": 0, "mode": "run", "preset": "gpu", "when": "2026-11-07 18:20:35", "what": "D:\\toolchains\\vork\\vork.exe render D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\scenes\\fig_robed.json --out D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\out\\fig_robed_previs --profile std/previs --frame-s", "cwd": null, "seconds": 0.8, "peak_job_gb": 0.65, "min_free_gb": 16.2, "gpu_peak_c": 45, "rc": 0, "log": null}
+FORECAST-ACTUAL vork render std/previs: forecast 1 s (measured), actual 1 s (0.95x)
+  wrote D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\out\fig_robed_previs  (provenance polyasset-vork.json)
+
+## 18:20:37 fig_beast -> fig_beast_previs std/previs  (0, 7) samples=- rc=0
+VORK-CHECK installed 0.2.0 · GitHub latest 0.2.0 (redirect) -> up to date
+VORK-FORECAST vork render std/previs: about 1 s (range 1 s to 1 s), 0.393 frame-megapixels; measured on this machine (similar jobs); tier quick
+  RAM fits: about 0.7 GB needed, 16.2 GB available, floor 4 GB (gentle)
+GENTLE-START pid=46112 cap=8GB floor=4GB free=16.2GB :: D:\toolchains\vork\vork.exe render D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\scenes\fig_beast.json --out D:\DPS Phaser Projects\Thatgamejam02 piece o
+exposure: 0.4% clipped (worst 1.4% at frame 0), 0% near-black (worst 0% at frame 7), mean 0.50 of covered pixels
+GENTLE-OK {"code": 0, "mode": "run", "preset": "gpu", "when": "2026-11-07 18:20:37", "what": "D:\\toolchains\\vork\\vork.exe render D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\scenes\\fig_beast.json --out D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\out\\fig_beast_previs --profile std/previs --frame-s", "cwd": null, "seconds": 0.8, "peak_job_gb": 0.69, "min_free_gb": 16.2, "gpu_peak_c": 47, "rc": 0, "log": null}
+FORECAST-ACTUAL vork render std/previs: forecast 1 s (measured), actual 1 s (0.91x)
+  wrote D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\out\fig_beast_previs  (provenance polyasset-vork.json)
+
+## 18:20:39 fig_winged -> fig_winged_previs std/previs  (0, 7) samples=- rc=0
+VORK-CHECK installed 0.2.0 · GitHub latest 0.2.0 (redirect) -> up to date
+VORK-FORECAST vork render std/previs: about 1 s (range 1 s to 1 s), 0.393 frame-megapixels; measured on this machine (similar jobs); tier quick
+  RAM fits: about 0.7 GB needed, 16.1 GB available, floor 4 GB (gentle)
+GENTLE-START pid=110476 cap=8GB floor=4GB free=16.1GB :: D:\toolchains\vork\vork.exe render D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\scenes\fig_winged.json --out D:\DPS Phaser Projects\Thatgamejam02 piece 
+exposure: 2.7% clipped (worst 3.8% at frame 7), 0% near-black (worst 0% at frame 7), mean 0.58 of covered pixels
+GENTLE-OK {"code": 0, "mode": "run", "preset": "gpu", "when": "2026-11-07 18:20:39", "what": "D:\\toolchains\\vork\\vork.exe render D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\scenes\\fig_winged.json --out D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\out\\fig_winged_previs --profile std/previs --frame", "cwd": null, "seconds": 0.7, "peak_job_gb": 0.67, "min_free_gb": 16.1, "gpu_peak_c": 47, "rc": 0, "log": null}
+FORECAST-ACTUAL vork render std/previs: forecast 1 s (measured), actual 1 s (0.84x)
+  wrote D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\out\fig_winged_previs  (provenance polyasset-vork.json)
+
+## 18:20:41 fig_construct -> fig_construct_previs std/previs  (0, 7) samples=- rc=0
+VORK-CHECK installed 0.2.0 · GitHub latest 0.2.0 (redirect) -> up to date
+VORK-FORECAST vork render std/previs: about 1 s (range 1 s to 1 s), 0.393 frame-megapixels; measured on this machine (similar jobs); tier quick
+  RAM fits: about 0.7 GB needed, 16.1 GB available, floor 4 GB (gentle)
+GENTLE-START pid=119056 cap=8GB floor=4GB free=16.1GB :: D:\toolchains\vork\vork.exe render D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\scenes\fig_construct.json --out D:\DPS Phaser Projects\Thatgamejam02 pie
+exposure: 2.9% clipped (worst 3.9% at frame 1), 0% near-black (worst 0% at frame 7), mean 0.24 of covered pixels
+GENTLE-OK {"code": 0, "mode": "run", "preset": "gpu", "when": "2026-11-07 18:20:41", "what": "D:\\toolchains\\vork\\vork.exe render D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\scenes\\fig_construct.json --out D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\out\\fig_construct_previs --profile std/previs -", "cwd": null, "seconds": 0.7, "peak_job_gb": 0.68, "min_free_gb": 16.1, "gpu_peak_c": 48, "rc": 0, "log": null}
+FORECAST-ACTUAL vork render std/previs: forecast 1 s (measured), actual 1 s (0.93x)
+  wrote D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\out\fig_construct_previs  (provenance polyasset-vork.json)
+
+## 18:20:52 fig_robed -> fig_robed_final std/final  (0, 7) samples=- rc=9
+VORK-CHECK installed 0.2.0 · GitHub latest 0.2.0 (redirect) -> up to date
+VORK-FORECAST vork render std/final: about 2 s (range 1 s to 2 s), 0.393 frame-megapixels; measured on this machine (similar jobs); tier quick
+  RAM fits: about 7.0 GB needed, 16.0 GB available, floor 4 GB (gentle)
+GENTLE-REFUSED {"code": 9, "mode": "run", "preset": "gpu", "when": "2026-11-07 18:20:52", "why": "another heavy job holds the lock", "held": {"pid": 159376, "what": "python -I tools/gen_voice.py", "since": "2026-11-07 18:20:48"}, "what": "D:\\toolchains\\vork\\vork.exe render D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\scenes\\fig_robed.json --out D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\out\\fig_robed_final --profile std/final --frame-start 0 --frame-end 7"}
+FORECAST-ACTUAL vork render std/final: forecast 2 s (measured), actual 0 s (0.17x)
+  FAILED D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\out\fig_robed_final  (provenance polyasset-vork.json)
+vork render: exit 9 (another heavy job holds the lock)
+
+## 18:21:13 fig_robed -> fig_robed_final std/final  (0, 7) samples=- rc=9
+VORK-CHECK installed 0.2.0 · GitHub latest 0.2.0 (redirect) -> up to date
+VORK-FORECAST vork render std/final: about 2 s (range 1 s to 2 s), 0.393 frame-megapixels; measured on this machine (similar jobs); tier quick
+  RAM fits: about 7.0 GB needed, 16.0 GB available, floor 4 GB (gentle)
+GENTLE-REFUSED {"code": 9, "mode": "run", "preset": "gpu", "when": "2026-11-07 18:21:13", "why": "another heavy job holds the lock", "held": {"pid": 159376, "what": "python -I tools/gen_voice.py", "since": "2026-11-07 18:20:48"}, "what": "D:\\toolchains\\vork\\vork.exe render D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\scenes\\fig_robed.json --out D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\out\\fig_robed_final --profile std/final --frame-start 0 --frame-end 7"}
+FORECAST-ACTUAL vork render std/final: forecast 2 s (measured), actual 0 s (0.14x)
+  FAILED D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\out\fig_robed_final  (provenance polyasset-vork.json)
+vork render: exit 9 (another heavy job holds the lock)
+
+## 18:21:34 fig_robed -> fig_robed_final std/final  (0, 7) samples=- rc=9
+VORK-CHECK installed 0.2.0 · GitHub latest 0.2.0 (redirect) -> up to date
+VORK-FORECAST vork render std/final: about 2 s (range 1 s to 2 s), 0.393 frame-megapixels; measured on this machine (similar jobs); tier quick
+  RAM fits: about 7.0 GB needed, 15.0 GB available, floor 4 GB (gentle)
+GENTLE-REFUSED {"code": 9, "mode": "run", "preset": "gpu", "when": "2026-11-07 18:21:34", "why": "another heavy job holds the lock", "held": {"pid": 159376, "what": "python -I tools/gen_voice.py", "since": "2026-11-07 18:20:48"}, "what": "D:\\toolchains\\vork\\vork.exe render D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\scenes\\fig_robed.json --out D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\out\\fig_robed_final --profile std/final --frame-start 0 --frame-end 7"}
+FORECAST-ACTUAL vork render std/final: forecast 2 s (measured), actual 0 s (0.16x)
+  FAILED D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\out\fig_robed_final  (provenance polyasset-vork.json)
+vork render: exit 9 (another heavy job holds the lock)
+
+## 18:21:56 fig_robed -> fig_robed_final std/final  (0, 7) samples=- rc=0
+VORK-CHECK installed 0.2.0 · GitHub latest 0.2.0 (redirect) -> up to date
+VORK-FORECAST vork render std/final: about 2 s (range 1 s to 2 s), 0.393 frame-megapixels; measured on this machine (similar jobs); tier quick
+  RAM fits: about 7.0 GB needed, 16.1 GB available, floor 4 GB (gentle)
+GENTLE-START pid=22368 cap=8GB floor=4GB free=16.1GB :: D:\toolchains\vork\vork.exe render D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\scenes\fig_robed.json --out D:\DPS Phaser Projects\Thatgamejam02 piece o
+exposure: 0% clipped (worst 0% at frame 7), 0% near-black (worst 0% at frame 7), mean 0.58 of covered pixels
+GENTLE-OK {"code": 0, "mode": "run", "preset": "gpu", "when": "2026-11-07 18:21:56", "what": "D:\\toolchains\\vork\\vork.exe render D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\scenes\\fig_robed.json --out D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\out\\fig_robed_final --profile std/final --frame-sta", "cwd": null, "seconds": 1.1, "peak_job_gb": 1.22, "min_free_gb": 15.6, "gpu_peak_c": 46, "rc": 0, "log": null}
+FORECAST-ACTUAL vork render std/final: forecast 2 s (measured), actual 1 s (0.82x)
+  wrote D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\out\fig_robed_final  (provenance polyasset-vork.json)
+
+## 18:21:58 fig_beast -> fig_beast_final std/final  (0, 7) samples=- rc=0
+VORK-CHECK installed 0.2.0 · GitHub latest 0.2.0 (redirect) -> up to date
+VORK-FORECAST vork render std/final: about 2 s (range 1 s to 2 s), 0.393 frame-megapixels; measured on this machine (similar jobs); tier quick
+  RAM fits: about 7.0 GB needed, 16.1 GB available, floor 4 GB (gentle)
+GENTLE-START pid=46720 cap=8GB floor=4GB free=16.1GB :: D:\toolchains\vork\vork.exe render D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\scenes\fig_beast.json --out D:\DPS Phaser Projects\Thatgamejam02 piece o
+exposure: 0.4% clipped (worst 1.4% at frame 0), 0% near-black (worst 0% at frame 7), mean 0.49 of covered pixels
+GENTLE-OK {"code": 0, "mode": "run", "preset": "gpu", "when": "2026-11-07 18:21:58", "what": "D:\\toolchains\\vork\\vork.exe render D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\scenes\\fig_beast.json --out D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\out\\fig_beast_final --profile std/final --frame-sta", "cwd": null, "seconds": 0.9, "peak_job_gb": 1.23, "min_free_gb": 16.1, "gpu_peak_c": 47, "rc": 0, "log": null}
+FORECAST-ACTUAL vork render std/final: forecast 2 s (measured), actual 1 s (0.75x)
+  wrote D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\out\fig_beast_final  (provenance polyasset-vork.json)
+
+## 18:22:00 fig_winged -> fig_winged_final std/final  (0, 7) samples=- rc=0
+VORK-CHECK installed 0.2.0 · GitHub latest 0.2.0 (redirect) -> up to date
+VORK-FORECAST vork render std/final: about 2 s (range 1 s to 2 s), 0.393 frame-megapixels; measured on this machine (similar jobs); tier quick
+  RAM fits: about 7.0 GB needed, 16.1 GB available, floor 4 GB (gentle)
+GENTLE-START pid=113180 cap=8GB floor=4GB free=16.1GB :: D:\toolchains\vork\vork.exe render D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\scenes\fig_winged.json --out D:\DPS Phaser Projects\Thatgamejam02 piece 
+exposure: 2.7% clipped (worst 3.9% at frame 7), 0% near-black (worst 0% at frame 7), mean 0.58 of covered pixels
+GENTLE-OK {"code": 0, "mode": "run", "preset": "gpu", "when": "2026-11-07 18:22:00", "what": "D:\\toolchains\\vork\\vork.exe render D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\scenes\\fig_winged.json --out D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\out\\fig_winged_final --profile std/final --frame-s", "cwd": null, "seconds": 0.9, "peak_job_gb": 1.23, "min_free_gb": 16.1, "gpu_peak_c": 48, "rc": 0, "log": null}
+FORECAST-ACTUAL vork render std/final: forecast 2 s (measured), actual 1 s (0.75x)
+  wrote D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\out\fig_winged_final  (provenance polyasset-vork.json)
+
+## 18:22:02 fig_construct -> fig_construct_final std/final  (0, 7) samples=- rc=0
+VORK-CHECK installed 0.2.0 · GitHub latest 0.2.0 (redirect) -> up to date
+VORK-FORECAST vork render std/final: about 2 s (range 1 s to 2 s), 0.393 frame-megapixels; measured on this machine (similar jobs); tier quick
+  RAM fits: about 7.0 GB needed, 16.1 GB available, floor 4 GB (gentle)
+GENTLE-START pid=107684 cap=8GB floor=4GB free=16.1GB :: D:\toolchains\vork\vork.exe render D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\scenes\fig_construct.json --out D:\DPS Phaser Projects\Thatgamejam02 pie
+exposure: 2.6% clipped (worst 4.3% at frame 0), 0% near-black (worst 0% at frame 7), mean 0.24 of covered pixels
+GENTLE-OK {"code": 0, "mode": "run", "preset": "gpu", "when": "2026-11-07 18:22:02", "what": "D:\\toolchains\\vork\\vork.exe render D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\scenes\\fig_construct.json --out D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\out\\fig_construct_final --profile std/final --f", "cwd": null, "seconds": 0.9, "peak_job_gb": 1.23, "min_free_gb": 16.1, "gpu_peak_c": 48, "rc": 0, "log": null}
+VORK-METHOD no std/previs render of this exact scene on record. The house method is previs -> look at the picture -> final. (Carrying on.)
+FORECAST-ACTUAL vork render std/final: forecast 2 s (measured), actual 1 s (0.75x)
+  wrote D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\out\fig_construct_final  (provenance polyasset-vork.json)
+
+## 19:00:22 plate01 -> plate01_previs.png std/previs   samples=- rc=0
+VORK-CHECK installed 0.2.0 · GitHub latest 0.2.0 (redirect) -> up to date
+VORK-FORECAST vork render std/previs: about 1 s (range 1 s to 1 s), 0.922 frame-megapixels; measured on this machine (similar jobs); tier quick
+  RAM fits: about 0.7 GB needed, 19.2 GB available, floor 4 GB (gentle)
+GENTLE-START pid=138540 cap=8GB floor=4GB free=19.3GB :: D:\toolchains\vork\vork.exe render D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\scenes\plate01.json --out D:\DPS Phaser Projects\Thatgamejam02 piece of 
+exposure: 3.4% clipped, 27% near-black, mean 0.24
+GENTLE-OK {"code": 0, "mode": "run", "preset": "gpu", "when": "2026-11-07 19:00:21", "what": "D:\\toolchains\\vork\\vork.exe render D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\scenes\\plate01.json --out D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\out\\plate01_previs.png --profile std/previs", "cwd": null, "seconds": 21.6, "peak_job_gb": 3.61, "min_free_gb": 17.5, "gpu_peak_c": 48, "rc": 0, "log": null}
+FORECAST-ACTUAL vork render std/previs: forecast 1 s (measured), actual 22 s (19.86x)
+  wrote D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\out\plate01_previs.png  (provenance plate01_previs.png.polyasset-vork.json)
+
+## 19:15:46 plate01 -> plate01_previs2.png std/previs 640x360  samples=- rc=0
+VORK-CHECK installed 0.2.0 · GitHub latest 0.2.0 (redirect) -> up to date
+VORK-FORECAST vork render std/previs: about 1 s (range 1 s to 1 s), 0.23 frame-megapixels; measured on this machine (similar jobs); tier quick
+  RAM fits: about 3.6 GB needed, 17.7 GB available, floor 4 GB (gentle)
+GENTLE-START pid=162320 cap=8GB floor=4GB free=17.7GB :: D:\toolchains\vork\vork.exe render D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\scenes\plate01.json --out D:\DPS Phaser Projects\Thatgamejam02 piece of 
+exposure: 3.5% clipped, 27% near-black, mean 0.24
+GENTLE-OK {"code": 0, "mode": "run", "preset": "gpu", "when": "2026-11-07 19:15:46", "what": "D:\\toolchains\\vork\\vork.exe render D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\scenes\\plate01.json --out D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\out\\plate01_previs2.png --profile std/previs --set re", "cwd": null, "seconds": 1.2, "peak_job_gb": 0.71, "min_free_gb": 17.4, "gpu_peak_c": 46, "rc": 0, "log": null}
+FORECAST-ACTUAL vork render std/previs: forecast 1 s (measured), actual 1 s (1.43x)
+  wrote D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\out\plate01_previs2.png  (provenance plate01_previs2.png.polyasset-vork.json)
+
+## 19:16:16 plate05 -> plate05_previs.png std/previs 640x360  samples=- rc=0
+VORK-CHECK installed 0.2.0 · GitHub latest 0.2.0 (redirect) -> up to date
+VORK-FORECAST vork render std/previs: about 1 s (range 1 s to 1 s), 0.23 frame-megapixels; measured on this machine (similar jobs); tier quick
+  RAM fits: about 3.6 GB needed, 17.5 GB available, floor 4 GB (gentle)
+GENTLE-START pid=90056 cap=8GB floor=4GB free=17.5GB :: D:\toolchains\vork\vork.exe render D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\scenes\plate05.json --out D:\DPS Phaser Projects\Thatgamejam02 piece of 
+exposure: 5.4% clipped, 0.8% near-black, mean 0.42
+GENTLE-OK {"code": 0, "mode": "run", "preset": "gpu", "when": "2026-11-07 19:16:15", "what": "D:\\toolchains\\vork\\vork.exe render D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\scenes\\plate05.json --out D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\out\\plate05_previs.png --profile std/previs --set res", "cwd": null, "seconds": 0.8, "peak_job_gb": 0.97, "min_free_gb": 17.5, "gpu_peak_c": 46, "rc": 0, "log": null}
+FORECAST-ACTUAL vork render std/previs: forecast 1 s (measured), actual 1 s (1.03x)
+  wrote D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\out\plate05_previs.png  (provenance plate05_previs.png.polyasset-vork.json)
+
+## 19:16:40 plate06 -> plate06_previs.png std/previs 640x360  samples=- rc=0
+VORK-CHECK installed 0.2.0 · GitHub latest 0.2.0 (redirect) -> up to date
+VORK-FORECAST vork render std/previs: about 1 s (range 1 s to 1 s), 0.23 frame-megapixels; measured on this machine (similar jobs); tier quick
+  RAM fits: about 3.6 GB needed, 17.4 GB available, floor 4 GB (gentle)
+GENTLE-START pid=171344 cap=8GB floor=4GB free=17.4GB :: D:\toolchains\vork\vork.exe render D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\scenes\plate06.json --out D:\DPS Phaser Projects\Thatgamejam02 piece of 
+exposure: 3.9% clipped, 0.7% near-black, mean 0.31
+GENTLE-OK {"code": 0, "mode": "run", "preset": "gpu", "when": "2026-11-07 19:16:40", "what": "D:\\toolchains\\vork\\vork.exe render D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\scenes\\plate06.json --out D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\out\\plate06_previs.png --profile std/previs --set res", "cwd": null, "seconds": 0.8, "peak_job_gb": 0.97, "min_free_gb": 17.4, "gpu_peak_c": 46, "rc": 0, "log": null}
+FORECAST-ACTUAL vork render std/previs: forecast 1 s (measured), actual 1 s (0.98x)
+  wrote D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\out\plate06_previs.png  (provenance plate06_previs.png.polyasset-vork.json)
+
+## 19:17:03 plate08 -> plate08_previs.png std/previs 640x360  samples=- rc=0
+VORK-CHECK installed 0.2.0 · GitHub latest 0.2.0 (redirect) -> up to date
+VORK-FORECAST vork render std/previs: about 1 s (range 1 s to 1 s), 0.23 frame-megapixels; measured on this machine (similar jobs); tier quick
+  RAM fits: about 3.6 GB needed, 18.4 GB available, floor 4 GB (gentle)
+GENTLE-START pid=134440 cap=8GB floor=4GB free=18.4GB :: D:\toolchains\vork\vork.exe render D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\scenes\plate08.json --out D:\DPS Phaser Projects\Thatgamejam02 piece of 
+exposure: 4.4% clipped, 0.1% near-black, mean 0.27
+GENTLE-OK {"code": 0, "mode": "run", "preset": "gpu", "when": "2026-11-07 19:17:03", "what": "D:\\toolchains\\vork\\vork.exe render D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\scenes\\plate08.json --out D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\out\\plate08_previs.png --profile std/previs --set res", "cwd": null, "seconds": 0.8, "peak_job_gb": 0.71, "min_free_gb": 18.4, "gpu_peak_c": 46, "rc": 0, "log": null}
+FORECAST-ACTUAL vork render std/previs: forecast 1 s (measured), actual 1 s (0.95x)
+  wrote D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\out\plate08_previs.png  (provenance plate08_previs.png.polyasset-vork.json)
+
+## 19:17:32 title_alt -> title_alt_previs.png std/previs 640x360  samples=- rc=0
+VORK-CHECK installed 0.2.0 · GitHub latest 0.2.0 (redirect) -> up to date
+VORK-FORECAST vork render std/previs: about 1 s (range 1 s to 1 s), 0.23 frame-megapixels; measured on this machine (similar jobs); tier quick
+  RAM fits: about 3.6 GB needed, 17.6 GB available, floor 4 GB (gentle)
+GENTLE-START pid=107900 cap=8GB floor=4GB free=17.6GB :: D:\toolchains\vork\vork.exe render D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\scenes\title_alt.json --out D:\DPS Phaser Projects\Thatgamejam02 piece o
+exposure: <0.1% clipped, 4.8% near-black, mean 0.21
+GENTLE-OK {"code": 0, "mode": "run", "preset": "gpu", "when": "2026-11-07 19:17:32", "what": "D:\\toolchains\\vork\\vork.exe render D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\scenes\\title_alt.json --out D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\out\\title_alt_previs.png --profile std/previs --set", "cwd": null, "seconds": 0.8, "peak_job_gb": 0.97, "min_free_gb": 17.6, "gpu_peak_c": 46, "rc": 0, "log": null}
+FORECAST-ACTUAL vork render std/previs: forecast 1 s (measured), actual 1 s (1.05x)
+  wrote D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\out\title_alt_previs.png  (provenance title_alt_previs.png.polyasset-vork.json)
+
+## 19:17:47 fig_close -> fig_close_previs.png std/previs 640x360  samples=- rc=0
+VORK-CHECK installed 0.2.0 · GitHub latest 0.2.0 (redirect) -> up to date
+VORK-FORECAST vork render std/previs: about 1 s (range 1 s to 1 s), 0.23 frame-megapixels; measured on this machine (similar jobs); tier quick
+  RAM fits: about 1.0 GB needed, 17.6 GB available, floor 4 GB (gentle)
+GENTLE-START pid=159732 cap=8GB floor=4GB free=17.6GB :: D:\toolchains\vork\vork.exe render D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\scenes\fig_close.json --out D:\DPS Phaser Projects\Thatgamejam02 piece o
+exposure: 0.6% clipped, <0.1% near-black, mean 0.31
+GENTLE-OK {"code": 0, "mode": "run", "preset": "gpu", "when": "2026-11-07 19:17:47", "what": "D:\\toolchains\\vork\\vork.exe render D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\scenes\\fig_close.json --out D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\out\\fig_close_previs.png --profile std/previs --set", "cwd": null, "seconds": 0.7, "peak_job_gb": 0.97, "min_free_gb": 17.6, "gpu_peak_c": 46, "rc": 0, "log": null}
+FORECAST-ACTUAL vork render std/previs: forecast 1 s (measured), actual 1 s (0.95x)
+  wrote D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\out\fig_close_previs.png  (provenance fig_close_previs.png.polyasset-vork.json)
+
+## 20:02:31 codex -> codex_previs.png std/previs 640x360  samples=- rc=0
+VORK-CHECK installed 0.2.0 · GitHub latest 0.2.0 (redirect) -> up to date
+VORK-FORECAST vork render std/previs: about 1 s (range 1 s to 1 s), 0.23 frame-megapixels; measured on this machine (similar jobs); tier quick
+  RAM fits: about 1.0 GB needed, 14.4 GB available, floor 4 GB (gentle)
+GENTLE-START pid=116340 cap=8GB floor=4GB free=14.4GB :: D:\toolchains\vork\vork.exe render D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\scenes\codex.json --out D:\DPS Phaser Projects\Thatgamejam02 piece of mu
+exposure: 0.2% clipped, 15% near-black, mean 0.10
+GENTLE-OK {"code": 0, "mode": "run", "preset": "gpu", "when": "2026-11-07 20:02:31", "what": "D:\\toolchains\\vork\\vork.exe render D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\scenes\\codex.json --out D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\out\\codex_previs.png --profile std/previs --set resolut", "cwd": null, "seconds": 1.6, "peak_job_gb": 0.96, "min_free_gb": 14.2, "gpu_peak_c": 48, "rc": 0, "log": null}
+FORECAST-ACTUAL vork render std/previs: forecast 1 s (measured), actual 2 s (1.96x)
+  wrote D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\out\codex_previs.png  (provenance codex_previs.png.polyasset-vork.json)
+
+## 20:03:29 codex -> codex_previs2.png std/previs 640x360  samples=- rc=0
+VORK-CHECK installed 0.2.0 · GitHub latest 0.2.0 (redirect) -> up to date
+VORK-FORECAST vork render std/previs: about 1 s (range 1 s to 1 s), 0.23 frame-megapixels; measured on this machine (similar jobs); tier quick
+  RAM fits: about 1.0 GB needed, 14.4 GB available, floor 4 GB (gentle)
+GENTLE-START pid=93584 cap=8GB floor=4GB free=14.4GB :: D:\toolchains\vork\vork.exe render D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\scenes\codex.json --out D:\DPS Phaser Projects\Thatgamejam02 piece of mu
+exposure: 0.2% clipped, 22% near-black, mean 0.12
+GENTLE-OK {"code": 0, "mode": "run", "preset": "gpu", "when": "2026-11-07 20:03:28", "what": "D:\\toolchains\\vork\\vork.exe render D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\scenes\\codex.json --out D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\out\\codex_previs2.png --profile std/previs --set resolu", "cwd": null, "seconds": 1.3, "peak_job_gb": 0.71, "min_free_gb": 14.1, "gpu_peak_c": 48, "rc": 0, "log": null}
+FORECAST-ACTUAL vork render std/previs: forecast 1 s (measured), actual 2 s (1.58x)
+  wrote D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\out\codex_previs2.png  (provenance codex_previs2.png.polyasset-vork.json)
+
+## 20:04:23 codex -> codex_previs3.png std/previs 640x360  samples=- rc=0
+VORK-CHECK installed 0.2.0 · GitHub latest 0.2.0 (redirect) -> up to date
+VORK-FORECAST vork render std/previs: about 1 s (range 1 s to 1 s), 0.23 frame-megapixels; measured on this machine (similar jobs); tier quick
+  RAM fits: about 1.0 GB needed, 14.4 GB available, floor 4 GB (gentle)
+GENTLE-START pid=35440 cap=8GB floor=4GB free=14.4GB :: D:\toolchains\vork\vork.exe render D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\scenes\codex.json --out D:\DPS Phaser Projects\Thatgamejam02 piece of mu
+exposure: 0.2% clipped, 27% near-black, mean 0.15
+GENTLE-OK {"code": 0, "mode": "run", "preset": "gpu", "when": "2026-11-07 20:04:23", "what": "D:\\toolchains\\vork\\vork.exe render D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\scenes\\codex.json --out D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\out\\codex_previs3.png --profile std/previs --set resolu", "cwd": null, "seconds": 1.0, "peak_job_gb": 0.71, "min_free_gb": 14.4, "gpu_peak_c": 48, "rc": 0, "log": null}
+FORECAST-ACTUAL vork render std/previs: forecast 1 s (measured), actual 1 s (1.17x)
+  wrote D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\out\codex_previs3.png  (provenance codex_previs3.png.polyasset-vork.json)
+
+## 20:05:08 shop -> shop_previs.png std/previs 640x360  samples=- rc=0
+VORK-CHECK installed 0.2.0 · GitHub latest 0.2.0 (redirect) -> up to date
+VORK-FORECAST vork render std/previs: about 1 s (range 1 s to 1 s), 0.23 frame-megapixels; measured on this machine (similar jobs); tier quick
+  RAM fits: about 1.0 GB needed, 14.5 GB available, floor 4 GB (gentle)
+GENTLE-START pid=67248 cap=8GB floor=4GB free=14.6GB :: D:\toolchains\vork\vork.exe render D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\scenes\shop.json --out D:\DPS Phaser Projects\Thatgamejam02 piece of mus
+exposure: 0% clipped, 1.2% near-black, mean 0.18
+GENTLE-OK {"code": 0, "mode": "run", "preset": "gpu", "when": "2026-11-07 20:05:08", "what": "D:\\toolchains\\vork\\vork.exe render D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\scenes\\shop.json --out D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\out\\shop_previs.png --profile std/previs --set resolutio", "cwd": null, "seconds": 1.2, "peak_job_gb": 0.97, "min_free_gb": 14.3, "gpu_peak_c": 49, "rc": 0, "log": null}
+FORECAST-ACTUAL vork render std/previs: forecast 1 s (measured), actual 2 s (1.40x)
+  wrote D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\out\shop_previs.png  (provenance shop_previs.png.polyasset-vork.json)
+
+## 20:05:11 win -> win_previs.png std/previs 640x360  samples=- rc=0
+VORK-CHECK installed 0.2.0 · GitHub latest 0.2.0 (redirect) -> up to date
+VORK-FORECAST vork render std/previs: about 1 s (range 1 s to 1 s), 0.23 frame-megapixels; measured on this machine (similar jobs); tier quick
+  RAM fits: about 1.0 GB needed, 14.6 GB available, floor 4 GB (gentle)
+GENTLE-START pid=108548 cap=8GB floor=4GB free=14.6GB :: D:\toolchains\vork\vork.exe render D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\scenes\win.json --out D:\DPS Phaser Projects\Thatgamejam02 piece of musi
+exposure: 2.2% clipped, 11% near-black, mean 0.12
+GENTLE-OK {"code": 0, "mode": "run", "preset": "gpu", "when": "2026-11-07 20:05:11", "what": "D:\\toolchains\\vork\\vork.exe render D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\scenes\\win.json --out D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\out\\win_previs.png --profile std/previs --set resolution=", "cwd": null, "seconds": 1.4, "peak_job_gb": 0.97, "min_free_gb": 14.2, "gpu_peak_c": 50, "rc": 0, "log": null}
+FORECAST-ACTUAL vork render std/previs: forecast 1 s (measured), actual 2 s (1.57x)
+  wrote D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\out\win_previs.png  (provenance win_previs.png.polyasset-vork.json)
+
+## 20:06:56 shop -> shop_previs2.png std/previs 640x360  samples=- rc=0
+VORK-CHECK installed 0.2.0 · GitHub latest 0.2.0 (redirect) -> up to date
+VORK-FORECAST vork render std/previs: about 1 s (range 1 s to 2 s), 0.23 frame-megapixels; measured on this machine (similar jobs); tier quick
+  RAM fits: about 1.0 GB needed, 14.4 GB available, floor 4 GB (gentle)
+GENTLE-START pid=149800 cap=8GB floor=4GB free=14.4GB :: D:\toolchains\vork\vork.exe render D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\scenes\shop.json --out D:\DPS Phaser Projects\Thatgamejam02 piece of mus
+exposure: 0% clipped, 2.6% near-black, mean 0.13
+GENTLE-OK {"code": 0, "mode": "run", "preset": "gpu", "when": "2026-11-07 20:06:56", "what": "D:\\toolchains\\vork\\vork.exe render D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\scenes\\shop.json --out D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\out\\shop_previs2.png --profile std/previs --set resoluti", "cwd": null, "seconds": 1.1, "peak_job_gb": 0.97, "min_free_gb": 14.3, "gpu_peak_c": 48, "rc": 0, "log": null}
+FORECAST-ACTUAL vork render std/previs: forecast 1 s (measured), actual 1 s (1.08x)
+  wrote D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\out\shop_previs2.png  (provenance shop_previs2.png.polyasset-vork.json)
+
+## 20:06:59 win -> win_previs2.png std/previs 640x360  samples=- rc=0
+VORK-CHECK installed 0.2.0 · GitHub latest 0.2.0 (redirect) -> up to date
+VORK-FORECAST vork render std/previs: about 1 s (range 1 s to 2 s), 0.23 frame-megapixels; measured on this machine (similar jobs); tier quick
+  RAM fits: about 1.0 GB needed, 14.4 GB available, floor 4 GB (gentle)
+GENTLE-START pid=145380 cap=8GB floor=4GB free=14.3GB :: D:\toolchains\vork\vork.exe render D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\scenes\win.json --out D:\DPS Phaser Projects\Thatgamejam02 piece of musi
+exposure: <0.1% clipped, 32% near-black, mean 0.08
+GENTLE-OK {"code": 0, "mode": "run", "preset": "gpu", "when": "2026-11-07 20:06:58", "what": "D:\\toolchains\\vork\\vork.exe render D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\scenes\\win.json --out D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\out\\win_previs2.png --profile std/previs --set resolution", "cwd": null, "seconds": 1.2, "peak_job_gb": 0.71, "min_free_gb": 14.1, "gpu_peak_c": 49, "rc": 0, "log": null}
+FORECAST-ACTUAL vork render std/previs: forecast 1 s (measured), actual 2 s (1.14x)
+  wrote D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\out\win_previs2.png  (provenance win_previs2.png.polyasset-vork.json)
+
+## 20:08:05 shop -> shop_previs3.png std/previs 640x360  samples=- rc=0
+VORK-CHECK installed 0.2.0 · GitHub latest 0.2.0 (redirect) -> up to date
+VORK-FORECAST vork render std/previs: about 2 s (range 1 s to 2 s), 0.23 frame-megapixels; measured on this machine (similar jobs); tier quick
+  RAM fits: about 1.0 GB needed, 14.2 GB available, floor 4 GB (gentle)
+GENTLE-START pid=123880 cap=8GB floor=4GB free=14.2GB :: D:\toolchains\vork\vork.exe render D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\scenes\shop.json --out D:\DPS Phaser Projects\Thatgamejam02 piece of mus
+exposure: 0% clipped, 6.4% near-black, mean 0.14
+GENTLE-OK {"code": 0, "mode": "run", "preset": "gpu", "when": "2026-11-07 20:08:05", "what": "D:\\toolchains\\vork\\vork.exe render D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\scenes\\shop.json --out D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\out\\shop_previs3.png --profile std/previs --set resoluti", "cwd": null, "seconds": 1.3, "peak_job_gb": 0.97, "min_free_gb": 13.8, "gpu_peak_c": 48, "rc": 0, "log": null}
+FORECAST-ACTUAL vork render std/previs: forecast 2 s (measured), actual 2 s (1.12x)
+  wrote D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\out\shop_previs3.png  (provenance shop_previs3.png.polyasset-vork.json)
+
+## 20:09:05 codex -> codex_final.png std/final   samples=- rc=0
+VORK-CHECK installed 0.2.0 · GitHub latest 0.2.0 (redirect) -> up to date
+VORK-FORECAST vork render std/final: about 2 s (range 2 s to 3 s), 0.922 frame-megapixels; measured on this machine (similar jobs); tier quick
+  RAM fits: about 7.0 GB needed, 14.2 GB available, floor 4 GB (gentle)
+GENTLE-START pid=131536 cap=8GB floor=4GB free=14.2GB :: D:\toolchains\vork\vork.exe render D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\scenes\codex.json --out D:\DPS Phaser Projects\Thatgamejam02 piece of mu
+exposure: 0.3% clipped, 13% near-black, mean 0.16
+GENTLE-OK {"code": 0, "mode": "run", "preset": "gpu", "when": "2026-11-07 20:09:05", "what": "D:\\toolchains\\vork\\vork.exe render D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\scenes\\codex.json --out D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\out\\codex_final.png --profile std/final", "cwd": null, "seconds": 15.8, "peak_job_gb": 4.35, "min_free_gb": 13.1, "gpu_peak_c": 50, "rc": 0, "log": null}
+FORECAST-ACTUAL vork render std/final: forecast 2 s (measured), actual 16 s (8.50x)
+  wrote D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\out\codex_final.png  (provenance codex_final.png.polyasset-vork.json)
+
+## 20:09:33 shop -> shop_final.png std/final   samples=- rc=0
+VORK-CHECK installed 0.2.0 · GitHub latest 0.2.0 (redirect) -> up to date
+VORK-FORECAST vork render std/final: about 2 s (range 2 s to 3 s), 0.922 frame-megapixels; measured on this machine (similar jobs); tier quick
+  RAM fits: about 4.3 GB needed, 14.2 GB available, floor 4 GB (gentle)
+GENTLE-START pid=175120 cap=8GB floor=4GB free=14.2GB :: D:\toolchains\vork\vork.exe render D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\scenes\shop.json --out D:\DPS Phaser Projects\Thatgamejam02 piece of mus
+exposure: 0% clipped, 2.8% near-black, mean 0.14
+GENTLE-OK {"code": 0, "mode": "run", "preset": "gpu", "when": "2026-11-07 20:09:33", "what": "D:\\toolchains\\vork\\vork.exe render D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\scenes\\shop.json --out D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\out\\shop_final.png --profile std/final", "cwd": null, "seconds": 2.0, "peak_job_gb": 4.35, "min_free_gb": 13.8, "gpu_peak_c": 48, "rc": 0, "log": null}
+FORECAST-ACTUAL vork render std/final: forecast 2 s (measured), actual 2 s (1.24x)
+  wrote D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\out\shop_final.png  (provenance shop_final.png.polyasset-vork.json)
+
+## 20:09:49 win -> win_final.png std/final   samples=- rc=0
+VORK-CHECK installed 0.2.0 · GitHub latest 0.2.0 (redirect) -> up to date
+VORK-FORECAST vork render std/final: about 2 s (range 2 s to 3 s), 0.922 frame-megapixels; measured on this machine (similar jobs); tier quick
+  RAM fits: about 4.3 GB needed, 14.1 GB available, floor 4 GB (gentle)
+GENTLE-START pid=119584 cap=8GB floor=4GB free=14.2GB :: D:\toolchains\vork\vork.exe render D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\scenes\win.json --out D:\DPS Phaser Projects\Thatgamejam02 piece of musi
+exposure: 0% clipped, 25% near-black, mean 0.09
+GENTLE-OK {"code": 0, "mode": "run", "preset": "gpu", "when": "2026-11-07 20:09:49", "what": "D:\\toolchains\\vork\\vork.exe render D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\scenes\\win.json --out D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\out\\win_final.png --profile std/final", "cwd": null, "seconds": 13.9, "peak_job_gb": 4.36, "min_free_gb": 13.0, "gpu_peak_c": 50, "rc": 0, "log": null}
+VORK-METHOD no std/previs render of this exact scene on record. The house method is previs -> look at the picture -> final. (Carrying on.)
+FORECAST-ACTUAL vork render std/final: forecast 2 s (measured), actual 14 s (7.50x)
+  wrote D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\out\win_final.png  (provenance win_final.png.polyasset-vork.json)
+
+## 20:24:32 codex -> codex_previs4.png std/previs 640x360  samples=- rc=0
+VORK-CHECK installed 0.2.0 · GitHub latest 0.2.0 (redirect) -> up to date
+VORK-FORECAST vork render std/previs: about 1 s (range 1 s to 1 s), 0.23 frame-megapixels; measured on this machine (this same job); tier quick
+  RAM fits: about 0.7 GB needed, 13.8 GB available, floor 4 GB (gentle)
+GENTLE-START pid=161064 cap=8GB floor=4GB free=13.8GB :: D:\toolchains\vork\vork.exe render D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\scenes\codex.json --out D:\DPS Phaser Projects\Thatgamejam02 piece of mu
+exposure: 0.2% clipped, 27% near-black, mean 0.15
+GENTLE-OK {"code": 0, "mode": "run", "preset": "gpu", "when": "2026-11-07 20:24:32", "what": "D:\\toolchains\\vork\\vork.exe render D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\scenes\\codex.json --out D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\out\\codex_previs4.png --profile std/previs --set resolu", "cwd": null, "seconds": 3.2, "peak_job_gb": 0.71, "min_free_gb": 13.6, "gpu_peak_c": 46, "rc": 0, "log": null}
+FORECAST-ACTUAL vork render std/previs: forecast 1 s (measured-exact), actual 4 s (2.88x)
+  wrote D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\out\codex_previs4.png  (provenance codex_previs4.png.polyasset-vork.json)
+
+## 20:24:38 shop -> shop_previs4.png std/previs 640x360  samples=- rc=0
+VORK-CHECK installed 0.2.0 · GitHub latest 0.2.0 (redirect) -> up to date
+VORK-FORECAST vork render std/previs: about 2 s (range 2 s to 2 s), 0.23 frame-megapixels; measured on this machine (this same job); tier quick
+  RAM fits: about 1.0 GB needed, 13.9 GB available, floor 4 GB (gentle)
+GENTLE-START pid=66648 cap=8GB floor=4GB free=13.9GB :: D:\toolchains\vork\vork.exe render D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\scenes\shop.json --out D:\DPS Phaser Projects\Thatgamejam02 piece of mus
+exposure: 0% clipped, 6.4% near-black, mean 0.14
+GENTLE-OK {"code": 0, "mode": "run", "preset": "gpu", "when": "2026-11-07 20:24:38", "what": "D:\\toolchains\\vork\\vork.exe render D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\scenes\\shop.json --out D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\out\\shop_previs4.png --profile std/previs --set resoluti", "cwd": null, "seconds": 3.3, "peak_job_gb": 0.97, "min_free_gb": 13.6, "gpu_peak_c": 47, "rc": 0, "log": null}
+FORECAST-ACTUAL vork render std/previs: forecast 2 s (measured-exact), actual 4 s (2.27x)
+  wrote D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\out\shop_previs4.png  (provenance shop_previs4.png.polyasset-vork.json)
+
+## 20:24:43 win -> win_previs4.png std/previs 640x360  samples=- rc=0
+VORK-CHECK installed 0.2.0 · GitHub latest 0.2.0 (redirect) -> up to date
+VORK-FORECAST vork render std/previs: about 2 s (range 1 s to 2 s), 0.23 frame-megapixels; measured on this machine (similar jobs); tier quick
+  RAM fits: about 1.0 GB needed, 13.9 GB available, floor 4 GB (gentle)
+GENTLE-START pid=98984 cap=8GB floor=4GB free=13.9GB :: D:\toolchains\vork\vork.exe render D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\scenes\win.json --out D:\DPS Phaser Projects\Thatgamejam02 piece of musi
+exposure: <0.1% clipped, 32% near-black, mean 0.08
+GENTLE-OK {"code": 0, "mode": "run", "preset": "gpu", "when": "2026-11-07 20:24:43", "what": "D:\\toolchains\\vork\\vork.exe render D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\scenes\\win.json --out D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\out\\win_previs4.png --profile std/previs --set resolution", "cwd": null, "seconds": 2.3, "peak_job_gb": 0.71, "min_free_gb": 13.5, "gpu_peak_c": 47, "rc": 0, "log": null}
+FORECAST-ACTUAL vork render std/previs: forecast 2 s (measured), actual 3 s (1.82x)
+  wrote D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\out\win_previs4.png  (provenance win_previs4.png.polyasset-vork.json)
+
+## 20:28:22 codex -> codex_previs5.png std/previs 640x360  samples=- rc=0
+VORK-CHECK installed 0.2.0 · GitHub latest 0.2.0 (redirect) -> up to date
+VORK-FORECAST vork render std/previs: about 2 s (range 1 s to 2 s), 0.23 frame-megapixels; measured on this machine (similar jobs); tier quick
+  RAM fits: about 1.0 GB needed, 13.4 GB available, floor 4 GB (gentle)
+GENTLE-START pid=84796 cap=8GB floor=4GB free=13.4GB :: D:\toolchains\vork\vork.exe render D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\scenes\codex.json --out D:\DPS Phaser Projects\Thatgamejam02 piece of mu
+exposure: 0.2% clipped, 28% near-black, mean 0.14
+GENTLE-OK {"code": 0, "mode": "run", "preset": "gpu", "when": "2026-11-07 20:28:21", "what": "D:\\toolchains\\vork\\vork.exe render D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\scenes\\codex.json --out D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\out\\codex_previs5.png --profile std/previs --set resolu", "cwd": null, "seconds": 71.0, "peak_job_gb": 0.71, "min_free_gb": 13.0, "gpu_peak_c": 47, "rc": 0, "log": null}
+FORECAST-ACTUAL vork render std/previs: forecast 2 s (measured), actual 74 s (43.32x)
+  wrote D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\out\codex_previs5.png  (provenance codex_previs5.png.polyasset-vork.json)
+
+## 20:28:55 shop -> shop_previs5.png std/previs 640x360  samples=- rc=0
+VORK-CHECK installed 0.2.0 · GitHub latest 0.2.0 (redirect) -> up to date
+VORK-FORECAST vork render std/previs: about 2 s (range 1 s to 2 s), 0.23 frame-megapixels; measured on this machine (similar jobs); tier quick
+  RAM fits: about 1.0 GB needed, 13.4 GB available, floor 4 GB (gentle)
+GENTLE-START pid=99556 cap=8GB floor=4GB free=13.3GB :: D:\toolchains\vork\vork.exe render D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\scenes\shop.json --out D:\DPS Phaser Projects\Thatgamejam02 piece of mus
+exposure: 0% clipped, 7.3% near-black, mean 0.12
+GENTLE-OK {"code": 0, "mode": "run", "preset": "gpu", "when": "2026-11-07 20:28:55", "what": "D:\\toolchains\\vork\\vork.exe render D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\scenes\\shop.json --out D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\out\\shop_previs5.png --profile std/previs --set resoluti", "cwd": null, "seconds": 23.4, "peak_job_gb": 0.97, "min_free_gb": 13.0, "gpu_peak_c": 48, "rc": 0, "log": null}
+FORECAST-ACTUAL vork render std/previs: forecast 2 s (measured), actual 26 s (15.52x)
+  wrote D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\out\shop_previs5.png  (provenance shop_previs5.png.polyasset-vork.json)
+
+## 20:29:25 win -> win_previs5.png std/previs 640x360  samples=- rc=0
+VORK-CHECK installed 0.2.0 · GitHub latest 0.2.0 (redirect) -> up to date
+VORK-FORECAST vork render std/previs: about 3 s (range 2 s to 5 s), 0.23 frame-megapixels; measured on this machine (similar jobs); tier quick
+  RAM fits: about 1.0 GB needed, 13.5 GB available, floor 4 GB (gentle)
+GENTLE-START pid=56500 cap=8GB floor=4GB free=13.5GB :: D:\toolchains\vork\vork.exe render D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\scenes\win.json --out D:\DPS Phaser Projects\Thatgamejam02 piece of musi
+exposure: <0.1% clipped, 59% near-black, mean 0.07
+GENTLE-OK {"code": 0, "mode": "run", "preset": "gpu", "when": "2026-11-07 20:29:24", "what": "D:\\toolchains\\vork\\vork.exe render D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\scenes\\win.json --out D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\out\\win_previs5.png --profile std/previs --set resolution", "cwd": null, "seconds": 21.5, "peak_job_gb": 0.72, "min_free_gb": 13.3, "gpu_peak_c": 47, "rc": 0, "log": null}
+FORECAST-ACTUAL vork render std/previs: forecast 3 s (measured), actual 23 s (8.08x)
+  wrote D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\out\win_previs5.png  (provenance win_previs5.png.polyasset-vork.json)
+
+## 23:36:29 win_cut -> win_cut_previs.mp4 std/previs 640x360 (0, 23) samples=- rc=0
+VORK-CHECK installed 0.2.0 · GitHub latest 0.2.0 (redirect) -> up to date
+VORK-FORECAST vork render std/previs: about 70 s (range 35 s to 2 min), 5.53 frame-megapixels; measured on this machine (similar jobs); tier heads-up
+  RAM fits: about 1.5 GB needed, 14.8 GB available, floor 4 GB (gentle)
+FORECAST-HEADS-UP this vork job may run 2 min at the slow end.
+GENTLE-RELEASE RAM before 14.8 GB available -> after 15.9 GB available (+1.1 GB); trimmed 210 processes, modified list not flushed (not elevated); the button, pressed by hand
+VORK-RAM-RELEASE (before a heads-up vork render (70 s forecast)): before 14.8 GB available -> after 15.9 GB available. Repeat these numbers to the user.
+GENTLE-START pid=38268 cap=8GB floor=4GB free=15.8GB :: D:\toolchains\vork\vork.exe render D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\scenes\win_cut.json --out D:\DPS Phaser Projects\Thatgamejam02 piece of 
+exposure: <0.1% clipped (worst <0.1% at frame 8), 0.1% near-black (worst 0.1% at frame 23), mean 0.22
+GENTLE-OK {"code": 0, "mode": "run", "preset": "gpu", "when": "2026-11-07 23:36:29", "what": "D:\\toolchains\\vork\\vork.exe render D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\scenes\\win_cut.json --out D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\out\\win_cut_previs.mp4 --profile std/previs --set res", "cwd": null, "seconds": 29.7, "peak_job_gb": 0.89, "min_free_gb": 15.4, "gpu_peak_c": 50, "rc": 0, "log": null}
+FORECAST-ACTUAL vork render std/previs: forecast 70 s (measured), actual 31 s (0.45x)
+  wrote D:\DPS Phaser Projects\Thatgamejam02 piece of music thatgamecompany November 2026\tools\vork\out\win_cut_previs.mp4  (provenance win_cut_previs.mp4.polyasset-vork.json)

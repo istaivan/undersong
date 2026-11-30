@@ -1,0 +1,15 @@
+{
+ "theme": {
+  "file": "JasonGraceTheme.wav",
+  "bytes": 17280068,
+  "sha256": "ae8877c722389c0457f380bdf40cb0856f64a2112591b011738c7131a5ef3d75",
+  "composer": "Jason Grace",
+  "use": "intro, played whole and unmodified; transcoded to Ogg Vorbis q5 (itch) and Opus 96k (exe) only"
+ },
+ "bridge": {
+  "file": "THATJAM2.WAV",
+  "bytes": 14289004,
+  "sha256": "dad4b6fc109fad00d00021acb2cc3d6267ea1ef68988595d6772734312c26cd6",
+  "composer": "Douglas P. Stoothoff"
+ }
+}

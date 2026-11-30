@@ -1,0 +1,16 @@
+{
+  "entries": ["assembly/index.ts"],
+  "targets": {
+    "release": {
+      "outFile": "live/polyitch/pkg-as/flow.wasm",
+      "optimizeLevel": 3,
+      "shrinkLevel": 1,
+      "runtime": "stub",
+      "noAssert": true,
+      "debug": false
+    }
+  },
+  "options": {
+    "exportRuntime": false
+  }
+}

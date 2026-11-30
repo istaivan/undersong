@@ -1,0 +1,991 @@
+{
+  "denoiser": null,
+  "exposure": {
+    "clipped": 0.0009852430555555556,
+    "coverage": 1.0,
+    "frames": 1,
+    "mean": 0.2094479568010732,
+    "near_black": 0.048190104166666664,
+    "worst_clipped": {
+      "frame": 0,
+      "share": 0.0009852430555555556
+    },
+    "worst_near_black": {
+      "frame": 0,
+      "share": 0.048190104166666664
+    }
+  },
+  "fps": 24.0,
+  "frames": [
+    {
+      "camera": "cam",
+      "depth_unit_m": 0.015259021893143654,
+      "exposure": {
+        "clipped": 0.0009852430555555556,
+        "coverage": 1.0,
+        "mean": 0.2094479568010732,
+        "near_black": 0.048190104166666664
+      },
+      "index": 0,
+      "time": 0.0
+    }
+  ],
+  "object_ids": [
+    {
+      "name": "revolve_331",
+      "node_index": 1,
+      "pass_index": 1
+    },
+    {
+      "name": "revolve_332",
+      "node_index": 2,
+      "pass_index": 2
+    },
+    {
+      "name": "revolve_333",
+      "node_index": 3,
+      "pass_index": 3
+    },
+    {
+      "name": "torus_334",
+      "node_index": 4,
+      "pass_index": 4
+    },
+    {
+      "name": "torus_335",
+      "node_index": 5,
+      "pass_index": 5
+    },
+    {
+      "name": "revolve_336",
+      "node_index": 6,
+      "pass_index": 6
+    },
+    {
+      "name": "torus_337",
+      "node_index": 7,
+      "pass_index": 7
+    },
+    {
+      "name": "cylinder_338",
+      "node_index": 8,
+      "pass_index": 8
+    },
+    {
+      "name": "cylinder_339",
+      "node_index": 9,
+      "pass_index": 9
+    },
+    {
+      "name": "cylinder_340",
+      "node_index": 10,
+      "pass_index": 10
+    },
+    {
+      "name": "cylinder_341",
+      "node_index": 11,
+      "pass_index": 11
+    },
+    {
+      "name": "cylinder_342",
+      "node_index": 12,
+      "pass_index": 12
+    },
+    {
+      "name": "cylinder_343",
+      "node_index": 13,
+      "pass_index": 13
+    },
+    {
+      "name": "box_344",
+      "node_index": 14,
+      "pass_index": 14
+    },
+    {
+      "name": "cylinder_345",
+      "node_index": 15,
+      "pass_index": 15
+    },
+    {
+      "name": "cylinder_346",
+      "node_index": 16,
+      "pass_index": 16
+    },
+    {
+      "name": "cylinder_347",
+      "node_index": 17,
+      "pass_index": 17
+    },
+    {
+      "name": "cylinder_348",
+      "node_index": 18,
+      "pass_index": 18
+    },
+    {
+      "name": "cylinder_349",
+      "node_index": 19,
+      "pass_index": 19
+    },
+    {
+      "name": "box_350",
+      "node_index": 20,
+      "pass_index": 20
+    },
+    {
+      "name": "cylinder_351",
+      "node_index": 21,
+      "pass_index": 21
+    },
+    {
+      "name": "cylinder_352",
+      "node_index": 22,
+      "pass_index": 22
+    },
+    {
+      "name": "cylinder_353",
+      "node_index": 23,
+      "pass_index": 23
+    },
+    {
+      "name": "cylinder_354",
+      "node_index": 24,
+      "pass_index": 24
+    },
+    {
+      "name": "cylinder_355",
+      "node_index": 25,
+      "pass_index": 25
+    },
+    {
+      "name": "box_356",
+      "node_index": 26,
+      "pass_index": 26
+    },
+    {
+      "name": "cylinder_357",
+      "node_index": 27,
+      "pass_index": 27
+    },
+    {
+      "name": "cylinder_358",
+      "node_index": 28,
+      "pass_index": 28
+    },
+    {
+      "name": "cylinder_359",
+      "node_index": 29,
+      "pass_index": 29
+    },
+    {
+      "name": "cylinder_360",
+      "node_index": 30,
+      "pass_index": 30
+    },
+    {
+      "name": "cylinder_361",
+      "node_index": 31,
+      "pass_index": 31
+    },
+    {
+      "name": "box_362",
+      "node_index": 32,
+      "pass_index": 32
+    },
+    {
+      "name": "cylinder_363",
+      "node_index": 33,
+      "pass_index": 33
+    },
+    {
+      "name": "cylinder_364",
+      "node_index": 34,
+      "pass_index": 34
+    },
+    {
+      "name": "cylinder_365",
+      "node_index": 35,
+      "pass_index": 35
+    },
+    {
+      "name": "cylinder_366",
+      "node_index": 36,
+      "pass_index": 36
+    },
+    {
+      "name": "cylinder_367",
+      "node_index": 37,
+      "pass_index": 37
+    },
+    {
+      "name": "box_368",
+      "node_index": 38,
+      "pass_index": 38
+    },
+    {
+      "name": "cylinder_369",
+      "node_index": 39,
+      "pass_index": 39
+    },
+    {
+      "name": "cylinder_370",
+      "node_index": 40,
+      "pass_index": 40
+    },
+    {
+      "name": "cylinder_371",
+      "node_index": 41,
+      "pass_index": 41
+    },
+    {
+      "name": "cylinder_372",
+      "node_index": 42,
+      "pass_index": 42
+    },
+    {
+      "name": "cylinder_373",
+      "node_index": 43,
+      "pass_index": 43
+    },
+    {
+      "name": "box_374",
+      "node_index": 44,
+      "pass_index": 44
+    },
+    {
+      "name": "cylinder_375",
+      "node_index": 45,
+      "pass_index": 45
+    },
+    {
+      "name": "cylinder_376",
+      "node_index": 46,
+      "pass_index": 46
+    },
+    {
+      "name": "cylinder_377",
+      "node_index": 47,
+      "pass_index": 47
+    },
+    {
+      "name": "cylinder_378",
+      "node_index": 48,
+      "pass_index": 48
+    },
+    {
+      "name": "cylinder_379",
+      "node_index": 49,
+      "pass_index": 49
+    },
+    {
+      "name": "box_380",
+      "node_index": 50,
+      "pass_index": 50
+    },
+    {
+      "name": "cylinder_381",
+      "node_index": 51,
+      "pass_index": 51
+    },
+    {
+      "name": "cylinder_382",
+      "node_index": 52,
+      "pass_index": 52
+    },
+    {
+      "name": "cylinder_383",
+      "node_index": 53,
+      "pass_index": 53
+    },
+    {
+      "name": "cylinder_384",
+      "node_index": 54,
+      "pass_index": 54
+    },
+    {
+      "name": "cylinder_385",
+      "node_index": 55,
+      "pass_index": 55
+    },
+    {
+      "name": "box_386",
+      "node_index": 56,
+      "pass_index": 56
+    },
+    {
+      "name": "cylinder_387",
+      "node_index": 57,
+      "pass_index": 57
+    },
+    {
+      "name": "cylinder_388",
+      "node_index": 58,
+      "pass_index": 58
+    },
+    {
+      "name": "cylinder_389",
+      "node_index": 59,
+      "pass_index": 59
+    },
+    {
+      "name": "cylinder_390",
+      "node_index": 60,
+      "pass_index": 60
+    },
+    {
+      "name": "cylinder_391",
+      "node_index": 61,
+      "pass_index": 61
+    },
+    {
+      "name": "box_392",
+      "node_index": 62,
+      "pass_index": 62
+    },
+    {
+      "name": "cylinder_393",
+      "node_index": 63,
+      "pass_index": 63
+    },
+    {
+      "name": "cylinder_394",
+      "node_index": 64,
+      "pass_index": 64
+    },
+    {
+      "name": "cylinder_395",
+      "node_index": 65,
+      "pass_index": 65
+    },
+    {
+      "name": "cylinder_396",
+      "node_index": 66,
+      "pass_index": 66
+    },
+    {
+      "name": "cylinder_397",
+      "node_index": 67,
+      "pass_index": 67
+    },
+    {
+      "name": "box_398",
+      "node_index": 68,
+      "pass_index": 68
+    },
+    {
+      "name": "cylinder_399",
+      "node_index": 69,
+      "pass_index": 69
+    },
+    {
+      "name": "cylinder_400",
+      "node_index": 70,
+      "pass_index": 70
+    },
+    {
+      "name": "cylinder_401",
+      "node_index": 71,
+      "pass_index": 71
+    },
+    {
+      "name": "cylinder_402",
+      "node_index": 72,
+      "pass_index": 72
+    },
+    {
+      "name": "cylinder_403",
+      "node_index": 73,
+      "pass_index": 73
+    },
+    {
+      "name": "box_404",
+      "node_index": 74,
+      "pass_index": 74
+    },
+    {
+      "name": "cylinder_405",
+      "node_index": 75,
+      "pass_index": 75
+    },
+    {
+      "name": "cylinder_406",
+      "node_index": 76,
+      "pass_index": 76
+    },
+    {
+      "name": "cylinder_407",
+      "node_index": 77,
+      "pass_index": 77
+    },
+    {
+      "name": "cylinder_408",
+      "node_index": 78,
+      "pass_index": 78
+    },
+    {
+      "name": "cylinder_409",
+      "node_index": 79,
+      "pass_index": 79
+    },
+    {
+      "name": "box_410",
+      "node_index": 80,
+      "pass_index": 80
+    },
+    {
+      "name": "cylinder_411",
+      "node_index": 81,
+      "pass_index": 81
+    },
+    {
+      "name": "cylinder_412",
+      "node_index": 82,
+      "pass_index": 82
+    },
+    {
+      "name": "cylinder_413",
+      "node_index": 83,
+      "pass_index": 83
+    },
+    {
+      "name": "cylinder_414",
+      "node_index": 84,
+      "pass_index": 84
+    },
+    {
+      "name": "cylinder_415",
+      "node_index": 85,
+      "pass_index": 85
+    },
+    {
+      "name": "box_416",
+      "node_index": 86,
+      "pass_index": 86
+    },
+    {
+      "name": "cylinder_417",
+      "node_index": 87,
+      "pass_index": 87
+    },
+    {
+      "name": "cylinder_418",
+      "node_index": 88,
+      "pass_index": 88
+    },
+    {
+      "name": "cylinder_419",
+      "node_index": 89,
+      "pass_index": 89
+    },
+    {
+      "name": "cylinder_420",
+      "node_index": 90,
+      "pass_index": 90
+    },
+    {
+      "name": "cylinder_421",
+      "node_index": 91,
+      "pass_index": 91
+    },
+    {
+      "name": "box_422",
+      "node_index": 92,
+      "pass_index": 92
+    },
+    {
+      "name": "cylinder_423",
+      "node_index": 93,
+      "pass_index": 93
+    },
+    {
+      "name": "cylinder_424",
+      "node_index": 94,
+      "pass_index": 94
+    },
+    {
+      "name": "cylinder_425",
+      "node_index": 95,
+      "pass_index": 95
+    },
+    {
+      "name": "cylinder_426",
+      "node_index": 96,
+      "pass_index": 96
+    },
+    {
+      "name": "cylinder_427",
+      "node_index": 97,
+      "pass_index": 97
+    },
+    {
+      "name": "box_428",
+      "node_index": 98,
+      "pass_index": 98
+    },
+    {
+      "name": "cylinder_429",
+      "node_index": 99,
+      "pass_index": 99
+    },
+    {
+      "name": "cylinder_430",
+      "node_index": 100,
+      "pass_index": 100
+    },
+    {
+      "name": "cylinder_431",
+      "node_index": 101,
+      "pass_index": 101
+    },
+    {
+      "name": "cylinder_432",
+      "node_index": 102,
+      "pass_index": 102
+    },
+    {
+      "name": "cylinder_433",
+      "node_index": 103,
+      "pass_index": 103
+    },
+    {
+      "name": "box_434",
+      "node_index": 104,
+      "pass_index": 104
+    },
+    {
+      "name": "cylinder_435",
+      "node_index": 105,
+      "pass_index": 105
+    },
+    {
+      "name": "cylinder_436",
+      "node_index": 106,
+      "pass_index": 106
+    },
+    {
+      "name": "cylinder_437",
+      "node_index": 107,
+      "pass_index": 107
+    },
+    {
+      "name": "cylinder_438",
+      "node_index": 108,
+      "pass_index": 108
+    },
+    {
+      "name": "cylinder_439",
+      "node_index": 109,
+      "pass_index": 109
+    },
+    {
+      "name": "box_440",
+      "node_index": 110,
+      "pass_index": 110
+    },
+    {
+      "name": "cylinder_441",
+      "node_index": 111,
+      "pass_index": 111
+    },
+    {
+      "name": "cylinder_442",
+      "node_index": 112,
+      "pass_index": 112
+    },
+    {
+      "name": "cylinder_443",
+      "node_index": 113,
+      "pass_index": 113
+    },
+    {
+      "name": "cylinder_444",
+      "node_index": 114,
+      "pass_index": 114
+    },
+    {
+      "name": "cylinder_445",
+      "node_index": 115,
+      "pass_index": 115
+    },
+    {
+      "name": "box_446",
+      "node_index": 116,
+      "pass_index": 116
+    },
+    {
+      "name": "box_447",
+      "node_index": 117,
+      "pass_index": 117
+    },
+    {
+      "name": "box_448",
+      "node_index": 118,
+      "pass_index": 118
+    },
+    {
+      "name": "box_449",
+      "node_index": 119,
+      "pass_index": 119
+    },
+    {
+      "name": "box_450",
+      "node_index": 120,
+      "pass_index": 120
+    },
+    {
+      "name": "box_451",
+      "node_index": 121,
+      "pass_index": 121
+    },
+    {
+      "name": "box_452",
+      "node_index": 122,
+      "pass_index": 122
+    },
+    {
+      "name": "box_453",
+      "node_index": 123,
+      "pass_index": 123
+    },
+    {
+      "name": "box_454",
+      "node_index": 124,
+      "pass_index": 124
+    },
+    {
+      "name": "box_455",
+      "node_index": 125,
+      "pass_index": 125
+    },
+    {
+      "name": "box_456",
+      "node_index": 126,
+      "pass_index": 126
+    },
+    {
+      "name": "box_457",
+      "node_index": 127,
+      "pass_index": 127
+    },
+    {
+      "name": "box_458",
+      "node_index": 128,
+      "pass_index": 128
+    },
+    {
+      "name": "box_459",
+      "node_index": 129,
+      "pass_index": 129
+    },
+    {
+      "name": "box_460",
+      "node_index": 130,
+      "pass_index": 130
+    },
+    {
+      "name": "box_461",
+      "node_index": 131,
+      "pass_index": 131
+    },
+    {
+      "name": "box_462",
+      "node_index": 132,
+      "pass_index": 132
+    },
+    {
+      "name": "box_463",
+      "node_index": 133,
+      "pass_index": 133
+    },
+    {
+      "name": "box_464",
+      "node_index": 134,
+      "pass_index": 134
+    },
+    {
+      "name": "box_465",
+      "node_index": 135,
+      "pass_index": 135
+    },
+    {
+      "name": "box_466",
+      "node_index": 136,
+      "pass_index": 136
+    },
+    {
+      "name": "box_467",
+      "node_index": 137,
+      "pass_index": 137
+    },
+    {
+      "name": "box_468",
+      "node_index": 138,
+      "pass_index": 138
+    },
+    {
+      "name": "box_469",
+      "node_index": 139,
+      "pass_index": 139
+    },
+    {
+      "name": "box_470",
+      "node_index": 140,
+      "pass_index": 140
+    },
+    {
+      "name": "box_471",
+      "node_index": 141,
+      "pass_index": 141
+    },
+    {
+      "name": "box_472",
+      "node_index": 142,
+      "pass_index": 142
+    },
+    {
+      "name": "box_473",
+      "node_index": 143,
+      "pass_index": 143
+    },
+    {
+      "name": "box_474",
+      "node_index": 144,
+      "pass_index": 144
+    },
+    {
+      "name": "box_475",
+      "node_index": 145,
+      "pass_index": 145
+    },
+    {
+      "name": "box_476",
+      "node_index": 146,
+      "pass_index": 146
+    },
+    {
+      "name": "box_477",
+      "node_index": 147,
+      "pass_index": 147
+    },
+    {
+      "name": "box_478",
+      "node_index": 148,
+      "pass_index": 148
+    },
+    {
+      "name": "box_479",
+      "node_index": 149,
+      "pass_index": 149
+    },
+    {
+      "name": "box_480",
+      "node_index": 150,
+      "pass_index": 150
+    },
+    {
+      "name": "box_481",
+      "node_index": 151,
+      "pass_index": 151
+    },
+    {
+      "name": "box_482",
+      "node_index": 152,
+      "pass_index": 152
+    },
+    {
+      "name": "steps",
+      "node_index": 153,
+      "pass_index": 153
+    },
+    {
+      "name": "stringer",
+      "node_index": 154,
+      "pass_index": 154
+    },
+    {
+      "name": "lanterns",
+      "node_index": 155,
+      "pass_index": 155
+    },
+    {
+      "name": "signal_lamps",
+      "node_index": 156,
+      "pass_index": 156
+    },
+    {
+      "name": "torus_488",
+      "node_index": 162,
+      "pass_index": 157
+    },
+    {
+      "name": "torus_489",
+      "node_index": 163,
+      "pass_index": 158
+    },
+    {
+      "name": "torus_490",
+      "node_index": 164,
+      "pass_index": 159
+    },
+    {
+      "name": "torus_491",
+      "node_index": 165,
+      "pass_index": 160
+    },
+    {
+      "name": "torus_492",
+      "node_index": 166,
+      "pass_index": 161
+    },
+    {
+      "name": "box_493",
+      "node_index": 167,
+      "pass_index": 162
+    },
+    {
+      "name": "box_494",
+      "node_index": 168,
+      "pass_index": 163
+    },
+    {
+      "name": "box_495",
+      "node_index": 169,
+      "pass_index": 164
+    },
+    {
+      "name": "box_496",
+      "node_index": 170,
+      "pass_index": 165
+    },
+    {
+      "name": "box_497",
+      "node_index": 171,
+      "pass_index": 166
+    },
+    {
+      "name": "box_498",
+      "node_index": 172,
+      "pass_index": 167
+    },
+    {
+      "name": "box_499",
+      "node_index": 173,
+      "pass_index": 168
+    },
+    {
+      "name": "box_500",
+      "node_index": 174,
+      "pass_index": 169
+    },
+    {
+      "name": "box_501",
+      "node_index": 175,
+      "pass_index": 170
+    },
+    {
+      "name": "box_502",
+      "node_index": 176,
+      "pass_index": 171
+    },
+    {
+      "name": "box_503",
+      "node_index": 177,
+      "pass_index": 172
+    },
+    {
+      "name": "box_504",
+      "node_index": 178,
+      "pass_index": 173
+    },
+    {
+      "name": "box_505",
+      "node_index": 179,
+      "pass_index": 174
+    },
+    {
+      "name": "box_506",
+      "node_index": 180,
+      "pass_index": 175
+    },
+    {
+      "name": "box_507",
+      "node_index": 181,
+      "pass_index": 176
+    },
+    {
+      "name": "box_508",
+      "node_index": 182,
+      "pass_index": 177
+    },
+    {
+      "name": "cylinder_511",
+      "node_index": 185,
+      "pass_index": 178
+    },
+    {
+      "name": "cylinder_512",
+      "node_index": 186,
+      "pass_index": 179
+    },
+    {
+      "name": "cylinder_513",
+      "node_index": 187,
+      "pass_index": 180
+    },
+    {
+      "name": "box_514",
+      "node_index": 188,
+      "pass_index": 181
+    },
+    {
+      "name": "box_515",
+      "node_index": 189,
+      "pass_index": 182
+    },
+    {
+      "name": "box_516",
+      "node_index": 190,
+      "pass_index": 183
+    },
+    {
+      "name": "balusters",
+      "node_index": 191,
+      "pass_index": 184
+    },
+    {
+      "name": "cylinder_517",
+      "node_index": 192,
+      "pass_index": 185
+    },
+    {
+      "name": "sphere_518",
+      "node_index": 193,
+      "pass_index": 186
+    },
+    {
+      "name": "cylinder_520",
+      "node_index": 195,
+      "pass_index": 187
+    },
+    {
+      "name": "sphere_521",
+      "node_index": 196,
+      "pass_index": 188
+    }
+  ],
+  "profile": {
+    "level": 3,
+    "name": "std/previs",
+    "version": 1
+  },
+  "settings": {
+    "denoiser": null,
+    "integrator": "path",
+    "previs": true,
+    "reconstruct": false,
+    "samples": 4,
+    "seed": 0,
+    "subsurface_method": "random_walk"
+  },
+  "version": 1,
+  "warnings": []
+}

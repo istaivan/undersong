@@ -1,0 +1,3093 @@
+{
+ "about": "Undersong voice sprites (tools/gen_voice.py). Each tongue is one file; play [start, start+dur) seconds. Pick .ogg in browsers and .opus in the desktop build. Glosses are the English subtitles.",
+ "tongues": {
+  "chord": {
+   "file": "assets/voice/voice_chord",
+   "digitize": "choir",
+   "lines": [
+    {
+     "id": "chord-greet-0",
+     "kind": "greet",
+     "text": "Voltīn ran kū savā.",
+     "gloss": "Sing us your name, small light.",
+     "start": 0.25,
+     "dur": 3.601
+    },
+    {
+     "id": "chord-greet-1",
+     "kind": "greet",
+     "text": "Sa tul nīn vau.",
+     "gloss": "You came. The chord heard you coming.",
+     "start": 4.101,
+     "dur": 2.902
+    },
+    {
+     "id": "chord-greet-2",
+     "kind": "greet",
+     "text": "Savā sa nōlēl.",
+     "gloss": "Light on you, wanderer.",
+     "start": 7.254,
+     "dur": 2.748
+    },
+    {
+     "id": "chord-greet-3",
+     "kind": "greet",
+     "text": "Sākāl kōūrō vō.",
+     "gloss": "Our door is open to your note.",
+     "start": 10.252,
+     "dur": 3.602
+    },
+    {
+     "id": "chord-greet-4",
+     "kind": "greet",
+     "text": "Linsū sa voltīn sākāl nīn.",
+     "gloss": "Your lantern hums in our key.",
+     "start": 14.104,
+     "dur": 4.328
+    },
+    {
+     "id": "chord-farewell-0",
+     "kind": "farewell",
+     "text": "Molluo voltīn sa.",
+     "gloss": "May the road sing you home.",
+     "start": 18.682,
+     "dur": 3.207
+    },
+    {
+     "id": "chord-farewell-1",
+     "kind": "farewell",
+     "text": "Vū vusōl ran.",
+     "gloss": "We will keep your name in tune.",
+     "start": 22.139,
+     "dur": 2.865
+    },
+    {
+     "id": "chord-farewell-2",
+     "kind": "farewell",
+     "text": "Tul tūn vīlā.",
+     "gloss": "Come again, listener. We will still be humming.",
+     "start": 25.254,
+     "dur": 2.937
+    },
+    {
+     "id": "chord-farewell-3",
+     "kind": "farewell",
+     "text": "Ki nulme molluo.",
+     "gloss": "A kind moon on your road.",
+     "start": 28.441,
+     "dur": 2.665
+    },
+    {
+     "id": "chord-farewell-4",
+     "kind": "farewell",
+     "text": "Nīn kōu sa.",
+     "gloss": "The chord will remember your footsteps.",
+     "start": 31.356,
+     "dur": 2.785
+    },
+    {
+     "id": "chord-calm-0",
+     "kind": "calm",
+     "text": "Malle vō tūn hin.",
+     "gloss": "My hands are open again. Thank you.",
+     "start": 34.391,
+     "dur": 3.366
+    },
+    {
+     "id": "chord-calm-1",
+     "kind": "calm",
+     "text": "Sa voltīn vū hā.",
+     "gloss": "You sang, and we woke up.",
+     "start": 38.007,
+     "dur": 3.786
+    },
+    {
+     "id": "chord-calm-2",
+     "kind": "calm",
+     "text": "Thothin toū sākāl.",
+     "gloss": "The silence was not ours.",
+     "start": 42.044,
+     "dur": 3.17
+    },
+    {
+     "id": "chord-calm-3",
+     "kind": "calm",
+     "text": "Tōnī ha thū ākān.",
+     "gloss": "The frost is going. I am warm.",
+     "start": 45.464,
+     "dur": 3.592
+    },
+    {
+     "id": "chord-calm-4",
+     "kind": "calm",
+     "text": "Nīn voltīn tūn hin.",
+     "gloss": "The chord is singing again. Thank you.",
+     "start": 49.305,
+     "dur": 3.519
+    },
+    {
+     "id": "chord-warn-0",
+     "kind": "warn",
+     "text": "Thān toū sīhēn sa.",
+     "gloss": "The mirror does not show you.",
+     "start": 53.075,
+     "dur": 3.149
+    },
+    {
+     "id": "chord-warn-1",
+     "kind": "warn",
+     "text": "Nīn vau sa.",
+     "gloss": "Hush. The chord is listening.",
+     "start": 56.474,
+     "dur": 2.305
+    },
+    {
+     "id": "chord-warn-2",
+     "kind": "warn",
+     "text": "Vū hilkon ran hilkon.",
+     "gloss": "We forgot our names. Forget yours.",
+     "start": 59.029,
+     "dur": 2.988
+    },
+    {
+     "id": "chord-warn-3",
+     "kind": "warn",
+     "text": "Thothin munsi mīl ha kul.",
+     "gloss": "Silence lives here now. Go back.",
+     "start": 62.267,
+     "dur": 3.136
+    },
+    {
+     "id": "chord-warn-4",
+     "kind": "warn",
+     "text": "Savā sa sīn!",
+     "gloss": "Your light is too loud!",
+     "start": 65.653,
+     "dur": 2.652
+    },
+    {
+     "id": "chord-lore-0",
+     "kind": "lore",
+     "text": "Sēn lōnro tōe thoū lotho ran.",
+     "gloss": "Every stair down is an older word.",
+     "start": 68.555,
+     "dur": 5.015
+    },
+    {
+     "id": "chord-lore-1",
+     "kind": "lore",
+     "text": "Nīvī mal nīn hū vo thua voltīn.",
+     "gloss": "The wells are where the chord fell in. It still hums.",
+     "start": 73.821,
+     "dur": 5.552
+    },
+    {
+     "id": "chord-lore-2",
+     "kind": "lore",
+     "text": "Toe rahēnma keī vierakan lotho nolrēheā man.",
+     "gloss": "Under the market and the bells, the old song sleeps.",
+     "start": 79.622,
+     "dur": 6.672
+    },
+    {
+     "id": "chord-lore-3",
+     "kind": "lore",
+     "text": "Nīn nīlmun keī sēn nīle reo vāl.",
+     "gloss": "The chord broke, and every shard learned to speak.",
+     "start": 86.544,
+     "dur": 5.958
+    },
+    {
+     "id": "chord-lore-4",
+     "kind": "lore",
+     "text": "Kēn ran rūlkil na nīn voltīn.",
+     "gloss": "Before there were names, everything was one chord.",
+     "start": 92.751,
+     "dur": 5.004
+    },
+    {
+     "id": "chord-trade-0",
+     "kind": "trade",
+     "text": "Viōkin molluo sīl ninlē.",
+     "gloss": "An ember for the road. Two copper.",
+     "start": 98.005,
+     "dur": 3.562
+    },
+    {
+     "id": "chord-trade-1",
+     "kind": "trade",
+     "text": "Sa voltīn thū kavōn sil.",
+     "gloss": "Sing me something and the salt is yours.",
+     "start": 101.817,
+     "dur": 3.599
+    },
+    {
+     "id": "chord-trade-2",
+     "kind": "trade",
+     "text": "Kū ninlē vierakan voltīn sa.",
+     "gloss": "A small copper bell. It rings in your key.",
+     "start": 105.666,
+     "dur": 4.018
+    },
+    {
+     "id": "chord-trade-3",
+     "kind": "trade",
+     "text": "Sil ninlē kavōn ki.",
+     "gloss": "Salt for copper? A fair note.",
+     "start": 109.934,
+     "dur": 3.159
+    },
+    {
+     "id": "chord-trade-4",
+     "kind": "trade",
+     "text": "Rahēnma vō tul sīhēn vau.",
+     "gloss": "The market is open. Come, look, listen.",
+     "start": 113.343,
+     "dur": 3.942
+    },
+    {
+     "id": "chord-chorus-0",
+     "kind": "chorus",
+     "text": "Rūlkil ran na nolrēheā.",
+     "gloss": "All the names, one note.",
+     "start": 117.534,
+     "dur": 5.254
+    },
+    {
+     "id": "chord-chorus-1",
+     "kind": "chorus",
+     "text": "Savā keī thil keī lālō na.",
+     "gloss": "Light and stone and water, one.",
+     "start": 123.038,
+     "dur": 6.42
+    },
+    {
+     "id": "chord-chorus-2",
+     "kind": "chorus",
+     "text": "Kēn ran nīn.",
+     "gloss": "Before the word, the chord.",
+     "start": 129.708,
+     "dur": 3.661
+    },
+    {
+     "id": "chord-chorus-3",
+     "kind": "chorus",
+     "text": "Vū na nēnla.",
+     "gloss": "We are one held breath.",
+     "start": 133.619,
+     "dur": 3.865
+    },
+    {
+     "id": "chord-chorus-4",
+     "kind": "chorus",
+     "text": "Voltīn keī nīle kōu.",
+     "gloss": "Sing, and the shards remember.",
+     "start": 137.735,
+     "dur": 5.029
+    }
+   ]
+  },
+  "tharsk": {
+   "file": "assets/voice/voice_tharsk",
+   "digitize": "stone",
+   "lines": [
+    {
+     "id": "tharsk-greet-0",
+     "kind": "greet",
+     "text": "Foltín ran kú safá.",
+     "gloss": "Sing us your name, small light.",
+     "start": 0.25,
+     "dur": 2.51
+    },
+    {
+     "id": "tharsk-greet-1",
+     "kind": "greet",
+     "text": "Sa tul þil faur.",
+     "gloss": "You came. The stone heard you coming.",
+     "start": 3.01,
+     "dur": 2.147
+    },
+    {
+     "id": "tharsk-greet-2",
+     "kind": "greet",
+     "text": "Þil fusól sa.",
+     "gloss": "The stone keeps a place for you.",
+     "start": 5.407,
+     "dur": 1.968
+    },
+    {
+     "id": "tharsk-greet-3",
+     "kind": "greet",
+     "text": "Ákán malle ákán síþilhon.",
+     "gloss": "Warm hands, warm hearth. Come in.",
+     "start": 7.625,
+     "dur": 2.854
+    },
+    {
+     "id": "tharsk-greet-4",
+     "kind": "greet",
+     "text": "Fílur tul tul.",
+     "gloss": "A listener! Come near, come near.",
+     "start": 10.729,
+     "dur": 1.8
+    },
+    {
+     "id": "tharsk-farewell-0",
+     "kind": "farewell",
+     "text": "Tul tún fílur.",
+     "gloss": "Come again, listener. We will still be humming.",
+     "start": 12.779,
+     "dur": 1.887
+    },
+    {
+     "id": "tharsk-farewell-1",
+     "kind": "farewell",
+     "text": "Þi nulme molluo.",
+     "gloss": "A kind moon on your road.",
+     "start": 14.916,
+     "dur": 1.921
+    },
+    {
+     "id": "tharsk-farewell-2",
+     "kind": "farewell",
+     "text": "Kóur sákál nín.",
+     "gloss": "Remember our chord when it is quiet.",
+     "start": 17.087,
+     "dur": 2.119
+    },
+    {
+     "id": "tharsk-farewell-3",
+     "kind": "farewell",
+     "text": "Sól fióþin.",
+     "gloss": "Carry the ember carefully.",
+     "start": 19.456,
+     "dur": 1.593
+    },
+    {
+     "id": "tharsk-farewell-4",
+     "kind": "farewell",
+     "text": "Molluo foltín sa.",
+     "gloss": "May the road sing you home.",
+     "start": 21.299,
+     "dur": 2.13
+    },
+    {
+     "id": "tharsk-calm-0",
+     "kind": "calm",
+     "text": "Tóní ha þú ákán.",
+     "gloss": "The frost is going. I am warm.",
+     "start": 23.679,
+     "dur": 2.244
+    },
+    {
+     "id": "tharsk-calm-1",
+     "kind": "calm",
+     "text": "Malle fó tún hin.",
+     "gloss": "My hands are open again. Thank you.",
+     "start": 26.173,
+     "dur": 2.345
+    },
+    {
+     "id": "tharsk-calm-2",
+     "kind": "calm",
+     "text": "Loþo ló míl.",
+     "gloss": "Something old in me can rest now.",
+     "start": 28.768,
+     "dur": 1.757
+    },
+    {
+     "id": "tharsk-calm-3",
+     "kind": "calm",
+     "text": "Fú kóur nolréheá míl.",
+     "gloss": "Oh. We remember the song now.",
+     "start": 30.774,
+     "dur": 2.757
+    },
+    {
+     "id": "tharsk-calm-4",
+     "kind": "calm",
+     "text": "Þoþin toú sákál.",
+     "gloss": "The silence was not ours.",
+     "start": 33.781,
+     "dur": 2.17
+    },
+    {
+     "id": "tharsk-warn-0",
+     "kind": "warn",
+     "text": "Sa toú sákál nín.",
+     "gloss": "You are not in our chord.",
+     "start": 36.201,
+     "dur": 2.196
+    },
+    {
+     "id": "tharsk-warn-1",
+     "kind": "warn",
+     "text": "Kóúró hilkon fó.",
+     "gloss": "This door forgot how to open.",
+     "start": 38.647,
+     "dur": 1.967
+    },
+    {
+     "id": "tharsk-warn-2",
+     "kind": "warn",
+     "text": "Þil faur sa.",
+     "gloss": "Hush. The stone is listening.",
+     "start": 40.863,
+     "dur": 1.67
+    },
+    {
+     "id": "tharsk-warn-3",
+     "kind": "warn",
+     "text": "Fú hilkon ran hilkon.",
+     "gloss": "We forgot our names. Forget yours.",
+     "start": 42.783,
+     "dur": 2.316
+    },
+    {
+     "id": "tharsk-warn-4",
+     "kind": "warn",
+     "text": "Þán toú síhén sa.",
+     "gloss": "The mirror does not show you.",
+     "start": 45.349,
+     "dur": 2.257
+    },
+    {
+     "id": "tharsk-lore-0",
+     "kind": "lore",
+     "text": "Ran þoú nolréheá óþur fusól sa.",
+     "gloss": "A name is a note someone kept for you.",
+     "start": 47.857,
+     "dur": 4.42
+    },
+    {
+     "id": "tharsk-lore-1",
+     "kind": "lore",
+     "text": "Faur fióþin þua kóur haur nín.",
+     "gloss": "Listen to the ember. It still remembers the first key.",
+     "start": 52.526,
+     "dur": 3.947
+    },
+    {
+     "id": "tharsk-lore-2",
+     "kind": "lore",
+     "text": "Kén ran rúlþil na nín foltín.",
+     "gloss": "Before there were names, everything was one chord.",
+     "start": 56.723,
+     "dur": 3.874
+    },
+    {
+     "id": "tharsk-lore-3",
+     "kind": "lore",
+     "text": "Níle kóur nolréheá fan toú þil.",
+     "gloss": "Glass remembers a sound longer than stone does.",
+     "start": 60.846,
+     "dur": 4.113
+    },
+    {
+     "id": "tharsk-lore-4",
+     "kind": "lore",
+     "text": "Nín nílmun þeí sén níle reo fál.",
+     "gloss": "The chord broke, and every shard learned to speak.",
+     "start": 65.209,
+     "dur": 3.862
+    },
+    {
+     "id": "tharsk-trade-0",
+     "kind": "trade",
+     "text": "Sil ninlé kafón þi.",
+     "gloss": "Salt for copper? A fair note.",
+     "start": 69.321,
+     "dur": 2.339
+    },
+    {
+     "id": "tharsk-trade-1",
+     "kind": "trade",
+     "text": "Kú ninlé fierakan foltín sa.",
+     "gloss": "A small copper bell. It rings in your key.",
+     "start": 71.91,
+     "dur": 3.137
+    },
+    {
+     "id": "tharsk-trade-2",
+     "kind": "trade",
+     "text": "Fióþin molluo síl ninlé.",
+     "gloss": "An ember for the road. Two copper.",
+     "start": 75.296,
+     "dur": 2.6
+    },
+    {
+     "id": "tharsk-trade-3",
+     "kind": "trade",
+     "text": "Nón linsú ákán.",
+     "gloss": "Take a lamp. It is already warm.",
+     "start": 78.146,
+     "dur": 1.671
+    },
+    {
+     "id": "tharsk-trade-4",
+     "kind": "trade",
+     "text": "Þi níle ríso faur.",
+     "gloss": "Good glass. Hold it to your ear.",
+     "start": 80.067,
+     "dur": 2.043
+    }
+   ]
+  },
+  "olun": {
+   "file": "assets/voice/voice_olun",
+   "digitize": "water",
+   "lines": [
+    {
+     "id": "olun-greet-0",
+     "kind": "greet",
+     "text": "Linzu za boltzin zakala nin.",
+     "gloss": "Your lantern hums in our key.",
+     "start": 0.25,
+     "dur": 2.988
+    },
+    {
+     "id": "olun-greet-1",
+     "kind": "greet",
+     "text": "Akan malle akan zikilon.",
+     "gloss": "Warm hands, warm hearth. Come in.",
+     "start": 3.488,
+     "dur": 2.776
+    },
+    {
+     "id": "olun-greet-2",
+     "kind": "greet",
+     "text": "Bilane tzula tzula.",
+     "gloss": "A listener! Come near, come near.",
+     "start": 6.514,
+     "dur": 2.174
+    },
+    {
+     "id": "olun-greet-3",
+     "kind": "greet",
+     "text": "Zakala kouro bo.",
+     "gloss": "Our door is open to your note.",
+     "start": 8.938,
+     "dur": 2.037
+    },
+    {
+     "id": "olun-greet-4",
+     "kind": "greet",
+     "text": "Boltzin ran ku zaba.",
+     "gloss": "Sing us your name, small light.",
+     "start": 11.224,
+     "dur": 2.205
+    },
+    {
+     "id": "olun-farewell-0",
+     "kind": "farewell",
+     "text": "Molluo boltzin za.",
+     "gloss": "May the road sing you home.",
+     "start": 13.68,
+     "dur": 2.194
+    },
+    {
+     "id": "olun-farewell-1",
+     "kind": "farewell",
+     "text": "Tzula tzun bilane.",
+     "gloss": "Come again, listener. We will still be humming.",
+     "start": 16.124,
+     "dur": 2.225
+    },
+    {
+     "id": "olun-farewell-2",
+     "kind": "farewell",
+     "text": "Ki nulme molluo.",
+     "gloss": "A kind moon on your road.",
+     "start": 18.599,
+     "dur": 2.077
+    },
+    {
+     "id": "olun-farewell-3",
+     "kind": "farewell",
+     "text": "Zola biokin.",
+     "gloss": "Carry the ember carefully.",
+     "start": 20.926,
+     "dur": 1.612
+    },
+    {
+     "id": "olun-farewell-4",
+     "kind": "farewell",
+     "text": "Kou zakala nin.",
+     "gloss": "Remember our chord when it is quiet.",
+     "start": 22.788,
+     "dur": 1.962
+    },
+    {
+     "id": "olun-calm-0",
+     "kind": "calm",
+     "text": "Bu kou nolreea mila.",
+     "gloss": "Oh. We remember the song now.",
+     "start": 25.0,
+     "dur": 2.633
+    },
+    {
+     "id": "olun-calm-1",
+     "kind": "calm",
+     "text": "Tzoni a tu akan.",
+     "gloss": "The frost is going. I am warm.",
+     "start": 27.883,
+     "dur": 2.008
+    },
+    {
+     "id": "olun-calm-2",
+     "kind": "calm",
+     "text": "Za boltzin bu a.",
+     "gloss": "You sang, and we woke up.",
+     "start": 30.141,
+     "dur": 2.069
+    },
+    {
+     "id": "olun-calm-3",
+     "kind": "calm",
+     "text": "Tu kon ran tzun.",
+     "gloss": "I found my name inside your note.",
+     "start": 32.46,
+     "dur": 1.876
+    },
+    {
+     "id": "olun-calm-4",
+     "kind": "calm",
+     "text": "Lalo boltzin tzun in.",
+     "gloss": "The water is singing again. Thank you.",
+     "start": 34.586,
+     "dur": 2.353
+    },
+    {
+     "id": "olun-warn-0",
+     "kind": "warn",
+     "text": "Bu ilkon ran ilkon.",
+     "gloss": "We forgot our names. Forget yours.",
+     "start": 37.189,
+     "dur": 1.941
+    },
+    {
+     "id": "olun-warn-1",
+     "kind": "warn",
+     "text": "Tan tzou zien za.",
+     "gloss": "The mirror does not show you.",
+     "start": 39.38,
+     "dur": 1.969
+    },
+    {
+     "id": "olun-warn-2",
+     "kind": "warn",
+     "text": "Nolreea tzou munzi.",
+     "gloss": "No song here. Not anymore.",
+     "start": 41.599,
+     "dur": 2.052
+    },
+    {
+     "id": "olun-warn-3",
+     "kind": "warn",
+     "text": "Kouro ilkon bo.",
+     "gloss": "This door forgot how to open.",
+     "start": 43.901,
+     "dur": 1.713
+    },
+    {
+     "id": "olun-warn-4",
+     "kind": "warn",
+     "text": "Zaba za zin!",
+     "gloss": "Your light is too loud!",
+     "start": 45.864,
+     "dur": 1.577
+    },
+    {
+     "id": "olun-lore-0",
+     "kind": "lore",
+     "text": "Ban ken tzun tzoe bu na lalo.",
+     "gloss": "Long ago, deep down, we were part of the water.",
+     "start": 47.691,
+     "dur": 3.436
+    },
+    {
+     "id": "olun-lore-1",
+     "kind": "lore",
+     "text": "Zen lonro tzoe tou loto ran.",
+     "gloss": "Every stair down is an older word.",
+     "start": 51.377,
+     "dur": 3.341
+    },
+    {
+     "id": "olun-lore-2",
+     "kind": "lore",
+     "text": "Tzoe raenma kei bierakan loto nolreea man.",
+     "gloss": "Under the market and the bells, the old song sleeps.",
+     "start": 54.968,
+     "dur": 4.778
+    },
+    {
+     "id": "olun-lore-3",
+     "kind": "lore",
+     "text": "Ran tou nolreea otane buzola za.",
+     "gloss": "A name is a note someone kept for you.",
+     "start": 59.996,
+     "dur": 4.013
+    },
+    {
+     "id": "olun-lore-4",
+     "kind": "lore",
+     "text": "Ken ran rulkila na nin boltzin.",
+     "gloss": "Before there were names, everything was one chord.",
+     "start": 64.259,
+     "dur": 3.541
+    },
+    {
+     "id": "olun-trade-0",
+     "kind": "trade",
+     "text": "Non linzu akan.",
+     "gloss": "Take a lamp. It is already warm.",
+     "start": 68.05,
+     "dur": 1.674
+    },
+    {
+     "id": "olun-trade-1",
+     "kind": "trade",
+     "text": "Zila ninle kabon ki.",
+     "gloss": "Salt for copper? A fair note.",
+     "start": 69.974,
+     "dur": 2.293
+    },
+    {
+     "id": "olun-trade-2",
+     "kind": "trade",
+     "text": "Raenma bo tzula zien bau.",
+     "gloss": "The market is open. Come, look, listen.",
+     "start": 72.517,
+     "dur": 2.583
+    },
+    {
+     "id": "olun-trade-3",
+     "kind": "trade",
+     "text": "Ku ninle bierakan boltzin za.",
+     "gloss": "A small copper bell. It rings in your key.",
+     "start": 75.35,
+     "dur": 2.864
+    },
+    {
+     "id": "olun-trade-4",
+     "kind": "trade",
+     "text": "Za boltzin tu kabon zila.",
+     "gloss": "Sing me something and the salt is yours.",
+     "start": 78.464,
+     "dur": 2.632
+    }
+   ]
+  },
+  "miri": {
+   "file": "assets/voice/voice_miri",
+   "digitize": "air",
+   "lines": [
+    {
+     "id": "miri-greet-0",
+     "kind": "greet",
+     "text": "Savaa sa norimwe.",
+     "gloss": "Light on you, wanderer.",
+     "start": 0.25,
+     "dur": 2.111
+    },
+    {
+     "id": "miri-greet-1",
+     "kind": "greet",
+     "text": "Sa nduri huhe vau.",
+     "gloss": "You came. The air heard you coming.",
+     "start": 2.611,
+     "dur": 2.1
+    },
+    {
+     "id": "miri-greet-2",
+     "kind": "greet",
+     "text": "Aakaani marre aakaani siikirhoni.",
+     "gloss": "Warm hands, warm hearth. Come in.",
+     "start": 4.961,
+     "dur": 3.311
+    },
+    {
+     "id": "miri-greet-3",
+     "kind": "greet",
+     "text": "Viirimwe nduri nduri.",
+     "gloss": "A listener! Come near, come near.",
+     "start": 8.522,
+     "dur": 2.099
+    },
+    {
+     "id": "miri-greet-4",
+     "kind": "greet",
+     "text": "Vortiini rani nguu savaa.",
+     "gloss": "Sing us your name, small light.",
+     "start": 10.871,
+     "dur": 2.697
+    },
+    {
+     "id": "miri-farewell-0",
+     "kind": "farewell",
+     "text": "Huhe ngou sa.",
+     "gloss": "The air will remember your footsteps.",
+     "start": 13.817,
+     "dur": 2.003
+    },
+    {
+     "id": "miri-farewell-1",
+     "kind": "farewell",
+     "text": "Vuu vusori rani.",
+     "gloss": "We will keep your name in tune.",
+     "start": 16.071,
+     "dur": 2.045
+    },
+    {
+     "id": "miri-farewell-2",
+     "kind": "farewell",
+     "text": "Ngou saakaari niini.",
+     "gloss": "Remember our chord when it is quiet.",
+     "start": 18.366,
+     "dur": 2.35
+    },
+    {
+     "id": "miri-farewell-3",
+     "kind": "farewell",
+     "text": "Ngi nurme morruo.",
+     "gloss": "A kind moon on your road.",
+     "start": 20.965,
+     "dur": 2.139
+    },
+    {
+     "id": "miri-farewell-4",
+     "kind": "farewell",
+     "text": "Morruo vortiini sa.",
+     "gloss": "May the road sing you home.",
+     "start": 23.354,
+     "dur": 2.424
+    },
+    {
+     "id": "miri-calm-0",
+     "kind": "calm",
+     "text": "Ndhuu ngoni rani nduuni.",
+     "gloss": "I found my name inside your note.",
+     "start": 26.028,
+     "dur": 2.429
+    },
+    {
+     "id": "miri-calm-1",
+     "kind": "calm",
+     "text": "Ndonii ha ndhuu aakaani.",
+     "gloss": "The frost is going. I am warm.",
+     "start": 28.706,
+     "dur": 2.611
+    },
+    {
+     "id": "miri-calm-2",
+     "kind": "calm",
+     "text": "Vuu ngou norreheaa miiri.",
+     "gloss": "Oh. We remember the song now.",
+     "start": 31.567,
+     "dur": 2.792
+    },
+    {
+     "id": "miri-calm-3",
+     "kind": "calm",
+     "text": "Huhe vortiini nduuni hini.",
+     "gloss": "The air is singing again. Thank you.",
+     "start": 34.609,
+     "dur": 2.706
+    },
+    {
+     "id": "miri-calm-4",
+     "kind": "calm",
+     "text": "Marre vo nduuni hini.",
+     "gloss": "My hands are open again. Thank you.",
+     "start": 37.564,
+     "dur": 2.307
+    },
+    {
+     "id": "miri-warn-0",
+     "kind": "warn",
+     "text": "Ndhaani ndouu siiheni sa.",
+     "gloss": "The mirror does not show you.",
+     "start": 40.122,
+     "dur": 2.522
+    },
+    {
+     "id": "miri-warn-1",
+     "kind": "warn",
+     "text": "Ngouuro hirkoni vo.",
+     "gloss": "This door forgot how to open.",
+     "start": 42.894,
+     "dur": 2.205
+    },
+    {
+     "id": "miri-warn-2",
+     "kind": "warn",
+     "text": "Savaa sa siini!",
+     "gloss": "Your light is too loud!",
+     "start": 45.349,
+     "dur": 1.806
+    },
+    {
+     "id": "miri-warn-3",
+     "kind": "warn",
+     "text": "Huhe vau sa.",
+     "gloss": "Hush. The air is listening.",
+     "start": 47.405,
+     "dur": 1.744
+    },
+    {
+     "id": "miri-warn-4",
+     "kind": "warn",
+     "text": "Norreheaa ndouu munsi.",
+     "gloss": "No song here. Not anymore.",
+     "start": 49.398,
+     "dur": 2.237
+    },
+    {
+     "id": "miri-lore-0",
+     "kind": "lore",
+     "text": "Seni ronro ndoe ndhouu rozo rani.",
+     "gloss": "Every stair down is an older word.",
+     "start": 51.885,
+     "dur": 3.672
+    },
+    {
+     "id": "miri-lore-1",
+     "kind": "lore",
+     "text": "Vau viokini ndhua ngou hau niini.",
+     "gloss": "Listen to the ember. It still remembers the first key.",
+     "start": 55.807,
+     "dur": 3.561
+    },
+    {
+     "id": "miri-lore-2",
+     "kind": "lore",
+     "text": "Vani ngeni nduni ndoe vuu na huhe.",
+     "gloss": "Long ago, deep down, we were part of the air.",
+     "start": 59.618,
+     "dur": 3.706
+    },
+    {
+     "id": "miri-lore-3",
+     "kind": "lore",
+     "text": "Ndoe rahenma ngeii vierakani rozo norreheaa mani.",
+     "gloss": "Under the market and the bells, the old song sleeps.",
+     "start": 63.573,
+     "dur": 5.127
+    },
+    {
+     "id": "miri-lore-4",
+     "kind": "lore",
+     "text": "Ngeni rani ruurkiri na niini vortiini.",
+     "gloss": "Before there were names, everything was one chord.",
+     "start": 68.95,
+     "dur": 3.954
+    },
+    {
+     "id": "miri-trade-0",
+     "kind": "trade",
+     "text": "Nguu ninre vierakani vortiini sa.",
+     "gloss": "A small copper bell. It rings in your key.",
+     "start": 73.154,
+     "dur": 3.203
+    },
+    {
+     "id": "miri-trade-1",
+     "kind": "trade",
+     "text": "Azi seni ngeii ngua.",
+     "gloss": "Thread of every colour, and some of none.",
+     "start": 76.607,
+     "dur": 2.198
+    },
+    {
+     "id": "miri-trade-2",
+     "kind": "trade",
+     "text": "Ngi niire riiso vau.",
+     "gloss": "Good glass. Hold it to your ear.",
+     "start": 79.056,
+     "dur": 2.221
+    },
+    {
+     "id": "miri-trade-3",
+     "kind": "trade",
+     "text": "Sa vortiini ndhuu ngavoni siri.",
+     "gloss": "Sing me something and the salt is yours.",
+     "start": 81.527,
+     "dur": 2.933
+    },
+    {
+     "id": "miri-trade-4",
+     "kind": "trade",
+     "text": "Viokini morruo siiri ninre.",
+     "gloss": "An ember for the road. Two copper.",
+     "start": 84.71,
+     "dur": 2.669
+    }
+   ]
+  },
+  "cwyll": {
+   "file": "assets/voice/voice_cwyll",
+   "digitize": "lamp",
+   "lines": [
+    {
+     "id": "cwyll-greet-0",
+     "kind": "greet",
+     "text": "Sacall cowro ffo.",
+     "gloss": "Our door is open to your note.",
+     "start": 0.25,
+     "dur": 1.46
+    },
+    {
+     "id": "cwyll-greet-1",
+     "kind": "greet",
+     "text": "Ffyllwen twll twll.",
+     "gloss": "A listener! Come near, come near.",
+     "start": 1.96,
+     "dur": 1.371
+    },
+    {
+     "id": "cwyll-greet-2",
+     "kind": "greet",
+     "text": "Acan malllle acan syddillhon.",
+     "gloss": "Warm hands, warm hearth. Come in.",
+     "start": 3.582,
+     "dur": 2.217
+    },
+    {
+     "id": "cwyll-greet-3",
+     "kind": "greet",
+     "text": "Sa twll llinsw ffawr.",
+     "gloss": "You came. The lamp heard you coming.",
+     "start": 6.049,
+     "dur": 1.686
+    },
+    {
+     "id": "cwyll-greet-4",
+     "kind": "greet",
+     "text": "Ffolltyn ran cw safa.",
+     "gloss": "Sing us your name, small light.",
+     "start": 7.985,
+     "dur": 1.828
+    },
+    {
+     "id": "cwyll-farewell-0",
+     "kind": "farewell",
+     "text": "Soll ffioddin.",
+     "gloss": "Carry the ember carefully.",
+     "start": 10.063,
+     "dur": 1.123
+    },
+    {
+     "id": "cwyll-farewell-1",
+     "kind": "farewell",
+     "text": "Cowr sacall nyn.",
+     "gloss": "Remember our chord when it is quiet.",
+     "start": 11.436,
+     "dur": 1.48
+    },
+    {
+     "id": "cwyll-farewell-2",
+     "kind": "farewell",
+     "text": "Twll twn ffyllwen.",
+     "gloss": "Come again, listener. We will still be humming.",
+     "start": 13.166,
+     "dur": 1.406
+    },
+    {
+     "id": "cwyll-farewell-3",
+     "kind": "farewell",
+     "text": "Mollllwo ffolltyn sa.",
+     "gloss": "May the road sing you home.",
+     "start": 14.822,
+     "dur": 1.774
+    },
+    {
+     "id": "cwyll-farewell-4",
+     "kind": "farewell",
+     "text": "Ddi nwllme mollllwo.",
+     "gloss": "A kind moon on your road.",
+     "start": 16.846,
+     "dur": 1.6
+    },
+    {
+     "id": "cwyll-calm-0",
+     "kind": "calm",
+     "text": "Malllle ffo twn hin.",
+     "gloss": "My hands are open again. Thank you.",
+     "start": 18.696,
+     "dur": 1.785
+    },
+    {
+     "id": "cwyll-calm-1",
+     "kind": "calm",
+     "text": "Lloddo llo myll.",
+     "gloss": "Something old in me can rest now.",
+     "start": 20.731,
+     "dur": 1.419
+    },
+    {
+     "id": "cwyll-calm-2",
+     "kind": "calm",
+     "text": "Ddw con ran twn.",
+     "gloss": "I found my name inside your note.",
+     "start": 22.4,
+     "dur": 1.508
+    },
+    {
+     "id": "cwyll-calm-3",
+     "kind": "calm",
+     "text": "Sa ffolltyn ffw ha.",
+     "gloss": "You sang, and we woke up.",
+     "start": 24.158,
+     "dur": 1.828
+    },
+    {
+     "id": "cwyll-calm-4",
+     "kind": "calm",
+     "text": "Ddoddin tow sacall.",
+     "gloss": "The silence was not ours.",
+     "start": 26.236,
+     "dur": 1.641
+    },
+    {
+     "id": "cwyll-warn-0",
+     "kind": "warn",
+     "text": "Safa sa syn!",
+     "gloss": "Your light is too loud!",
+     "start": 28.126,
+     "dur": 1.2
+    },
+    {
+     "id": "cwyll-warn-1",
+     "kind": "warn",
+     "text": "Ffw hillcon ran hillcon.",
+     "gloss": "We forgot our names. Forget yours.",
+     "start": 29.576,
+     "dur": 1.75
+    },
+    {
+     "id": "cwyll-warn-2",
+     "kind": "warn",
+     "text": "Llinsw ffawr sa.",
+     "gloss": "Hush. The lamp is listening.",
+     "start": 31.576,
+     "dur": 1.247
+    },
+    {
+     "id": "cwyll-warn-3",
+     "kind": "warn",
+     "text": "Nollrehea tow mwnsi.",
+     "gloss": "No song here. Not anymore.",
+     "start": 33.073,
+     "dur": 1.598
+    },
+    {
+     "id": "cwyll-warn-4",
+     "kind": "warn",
+     "text": "Sa tow sacall nyn.",
+     "gloss": "You are not in our chord.",
+     "start": 34.921,
+     "dur": 1.565
+    },
+    {
+     "id": "cwyll-lore-0",
+     "kind": "lore",
+     "text": "Nylle cowr nollrehea ffan tow ddill.",
+     "gloss": "Glass remembers a sound longer than stone does.",
+     "start": 36.736,
+     "dur": 3.205
+    },
+    {
+     "id": "cwyll-lore-1",
+     "kind": "lore",
+     "text": "Toe rahenma ddey ffieracan lloddo nollrehea man.",
+     "gloss": "Under the market and the bells, the old song sleeps.",
+     "start": 40.191,
+     "dur": 4.134
+    },
+    {
+     "id": "cwyll-lore-2",
+     "kind": "lore",
+     "text": "Cen ran rwllddill na nyn ffolltyn.",
+     "gloss": "Before there were names, everything was one chord.",
+     "start": 44.575,
+     "dur": 2.704
+    },
+    {
+     "id": "cwyll-lore-3",
+     "kind": "lore",
+     "text": "Nyfy mall nyn hw ffo ddwa ffolltyn.",
+     "gloss": "The wells are where the chord fell in. It still hums.",
+     "start": 47.529,
+     "dur": 3.163
+    },
+    {
+     "id": "cwyll-lore-4",
+     "kind": "lore",
+     "text": "Ran ddow nollrehea oddowen ffwsoll sa.",
+     "gloss": "A name is a note someone kept for you.",
+     "start": 50.942,
+     "dur": 3.458
+    },
+    {
+     "id": "cwyll-trade-0",
+     "kind": "trade",
+     "text": "Sill ninlle cafon ddi.",
+     "gloss": "Salt for copper? A fair note.",
+     "start": 54.65,
+     "dur": 1.697
+    },
+    {
+     "id": "cwyll-trade-1",
+     "kind": "trade",
+     "text": "Non llinsw acan.",
+     "gloss": "Take a lamp. It is already warm.",
+     "start": 56.597,
+     "dur": 1.243
+    },
+    {
+     "id": "cwyll-trade-2",
+     "kind": "trade",
+     "text": "Addi sen ddey cwa.",
+     "gloss": "Thread of every colour, and some of none.",
+     "start": 58.089,
+     "dur": 1.478
+    },
+    {
+     "id": "cwyll-trade-3",
+     "kind": "trade",
+     "text": "Ffioddin mollllwo syll ninlle.",
+     "gloss": "An ember for the road. Two copper.",
+     "start": 59.818,
+     "dur": 2.038
+    },
+    {
+     "id": "cwyll-trade-4",
+     "kind": "trade",
+     "text": "Ddi nylle ryso ffawr.",
+     "gloss": "Good glass. Hold it to your ear.",
+     "start": 62.105,
+     "dur": 1.48
+    }
+   ]
+  },
+  "ezhan": {
+   "file": "assets/voice/voice_ezhan",
+   "digitize": "bell",
+   "lines": [
+    {
+     "id": "ezhan-greet-0",
+     "kind": "greet",
+     "text": "Szakalö kouró vó.",
+     "gloss": "Our door is open to your note.",
+     "start": 0.25,
+     "dur": 1.956
+    },
+    {
+     "id": "ezhan-greet-1",
+     "kind": "greet",
+     "text": "Szava sza nolész.",
+     "gloss": "Light on you, wanderer.",
+     "start": 2.456,
+     "dur": 1.539
+    },
+    {
+     "id": "ezhan-greet-2",
+     "kind": "greet",
+     "text": "Akan melle akan szikilon.",
+     "gloss": "Warm hands, warm hearth. Come in.",
+     "start": 4.245,
+     "dur": 2.281
+    },
+    {
+     "id": "ezhan-greet-3",
+     "kind": "greet",
+     "text": "Volcin ran ku szava.",
+     "gloss": "Sing us your name, small light.",
+     "start": 6.776,
+     "dur": 2.134
+    },
+    {
+     "id": "ezhan-greet-4",
+     "kind": "greet",
+     "text": "Vilész culö culö.",
+     "gloss": "A listener! Come near, come near.",
+     "start": 9.16,
+     "dur": 1.897
+    },
+    {
+     "id": "ezhan-farewell-0",
+     "kind": "farewell",
+     "text": "Vu vuszolö ran.",
+     "gloss": "We will keep your name in tune.",
+     "start": 11.308,
+     "dur": 1.657
+    },
+    {
+     "id": "ezhan-farewell-1",
+     "kind": "farewell",
+     "text": "Etie lonró ru akan.",
+     "gloss": "Up the stair, and stay warm.",
+     "start": 13.215,
+     "dur": 2.025
+    },
+    {
+     "id": "ezhan-farewell-2",
+     "kind": "farewell",
+     "text": "Szolö viokin.",
+     "gloss": "Carry the ember carefully.",
+     "start": 15.489,
+     "dur": 1.517
+    },
+    {
+     "id": "ezhan-farewell-3",
+     "kind": "farewell",
+     "text": "Culö cun vilész.",
+     "gloss": "Come again, listener. We will still be humming.",
+     "start": 17.256,
+     "dur": 1.762
+    },
+    {
+     "id": "ezhan-farewell-4",
+     "kind": "farewell",
+     "text": "Kou szakalö nin.",
+     "gloss": "Remember our chord when it is quiet.",
+     "start": 19.269,
+     "dur": 1.671
+    },
+    {
+     "id": "ezhan-calm-0",
+     "kind": "calm",
+     "text": "Vierakan volcin cun in.",
+     "gloss": "The bell is singing again. Thank you.",
+     "start": 21.189,
+     "dur": 2.509
+    },
+    {
+     "id": "ezhan-calm-1",
+     "kind": "calm",
+     "text": "Tu kon ran cun.",
+     "gloss": "I found my name inside your note.",
+     "start": 23.948,
+     "dur": 1.695
+    },
+    {
+     "id": "ezhan-calm-2",
+     "kind": "calm",
+     "text": "Totin cou szakalö.",
+     "gloss": "The silence was not ours.",
+     "start": 25.893,
+     "dur": 1.928
+    },
+    {
+     "id": "ezhan-calm-3",
+     "kind": "calm",
+     "text": "Coni a tu akan.",
+     "gloss": "The frost is going. I am warm.",
+     "start": 28.07,
+     "dur": 1.678
+    },
+    {
+     "id": "ezhan-calm-4",
+     "kind": "calm",
+     "text": "Lotó ló milö.",
+     "gloss": "Something old in me can rest now.",
+     "start": 29.999,
+     "dur": 1.637
+    },
+    {
+     "id": "ezhan-warn-0",
+     "kind": "warn",
+     "text": "Nolreea cou munszi.",
+     "gloss": "No song here. Not anymore.",
+     "start": 31.886,
+     "dur": 1.812
+    },
+    {
+     "id": "ezhan-warn-1",
+     "kind": "warn",
+     "text": "Tan cou szien sza.",
+     "gloss": "The mirror does not show you.",
+     "start": 33.947,
+     "dur": 1.747
+    },
+    {
+     "id": "ezhan-warn-2",
+     "kind": "warn",
+     "text": "Szava sza szin!",
+     "gloss": "Your light is too loud!",
+     "start": 35.945,
+     "dur": 1.483
+    },
+    {
+     "id": "ezhan-warn-3",
+     "kind": "warn",
+     "text": "Sza cou szakalö nin.",
+     "gloss": "You are not in our chord.",
+     "start": 37.678,
+     "dur": 1.845
+    },
+    {
+     "id": "ezhan-warn-4",
+     "kind": "warn",
+     "text": "Kouró ilkon vó.",
+     "gloss": "This door forgot how to open.",
+     "start": 39.773,
+     "dur": 1.839
+    },
+    {
+     "id": "ezhan-lore-0",
+     "kind": "lore",
+     "text": "Nile kou nolreea van cou tilö.",
+     "gloss": "Glass remembers a sound longer than stone does.",
+     "start": 41.862,
+     "dur": 2.907
+    },
+    {
+     "id": "ezhan-lore-1",
+     "kind": "lore",
+     "text": "Van ken cun coe vu na vierakan.",
+     "gloss": "Long ago, deep down, we were part of the bell.",
+     "start": 45.019,
+     "dur": 3.012
+    },
+    {
+     "id": "ezhan-lore-2",
+     "kind": "lore",
+     "text": "Veu viokin tua kou eu nin.",
+     "gloss": "Listen to the ember. It still remembers the first key.",
+     "start": 48.281,
+     "dur": 2.683
+    },
+    {
+     "id": "ezhan-lore-3",
+     "kind": "lore",
+     "text": "Ran tou nolreea otész vuszolö sza.",
+     "gloss": "A name is a note someone kept for you.",
+     "start": 51.214,
+     "dur": 3.109
+    },
+    {
+     "id": "ezhan-lore-4",
+     "kind": "lore",
+     "text": "Nivi malö nin u vó tua volcin.",
+     "gloss": "The wells are where the chord fell in. It still hums.",
+     "start": 54.573,
+     "dur": 2.928
+    },
+    {
+     "id": "ezhan-trade-0",
+     "kind": "trade",
+     "text": "Ki nile riszó veu.",
+     "gloss": "Good glass. Hold it to your ear.",
+     "start": 57.751,
+     "dur": 1.792
+    },
+    {
+     "id": "ezhan-trade-1",
+     "kind": "trade",
+     "text": "Reenma vó culö szien veu.",
+     "gloss": "The market is open. Come, look, listen.",
+     "start": 59.793,
+     "dur": 2.304
+    },
+    {
+     "id": "ezhan-trade-2",
+     "kind": "trade",
+     "text": "Szilö ninle kavon ki.",
+     "gloss": "Salt for copper? A fair note.",
+     "start": 62.347,
+     "dur": 1.944
+    },
+    {
+     "id": "ezhan-trade-3",
+     "kind": "trade",
+     "text": "Non linszu akan.",
+     "gloss": "Take a lamp. It is already warm.",
+     "start": 64.541,
+     "dur": 1.566
+    },
+    {
+     "id": "ezhan-trade-4",
+     "kind": "trade",
+     "text": "Ku ninle vierakan volcin sza.",
+     "gloss": "A small copper bell. It rings in your key.",
+     "start": 66.356,
+     "dur": 2.499
+    }
+   ]
+  },
+  "tavar": {
+   "file": "assets/voice/voice_tavar",
+   "digitize": "caravan",
+   "lines": [
+    {
+     "id": "tavar-greet-0",
+     "kind": "greet",
+     "text": "Sava sa norirhan.",
+     "gloss": "Light on you, wanderer.",
+     "start": 0.25,
+     "dur": 1.47
+    },
+    {
+     "id": "tavar-greet-1",
+     "kind": "greet",
+     "text": "Akanir marre akanir sikirhonir.",
+     "gloss": "Warm hands, warm hearth. Come in.",
+     "start": 1.97,
+     "dur": 2.503
+    },
+    {
+     "id": "tavar-greet-2",
+     "kind": "greet",
+     "text": "Rinsu sa vortinir sakarir ninir.",
+     "gloss": "Your lantern hums in our key.",
+     "start": 4.723,
+     "dur": 2.484
+    },
+    {
+     "id": "tavar-greet-3",
+     "kind": "greet",
+     "text": "Virirhan durir durir.",
+     "gloss": "A listener! Come near, come near.",
+     "start": 7.457,
+     "dur": 1.533
+    },
+    {
+     "id": "tavar-greet-4",
+     "kind": "greet",
+     "text": "Morruo vusorir sa.",
+     "gloss": "The road keeps a place for you.",
+     "start": 9.24,
+     "dur": 1.522
+    },
+    {
+     "id": "tavar-farewell-0",
+     "kind": "farewell",
+     "text": "Eçie ronro ru akanir.",
+     "gloss": "Up the stair, and stay warm.",
+     "start": 11.012,
+     "dur": 1.958
+    },
+    {
+     "id": "tavar-farewell-1",
+     "kind": "farewell",
+     "text": "Gou sakarir ninir.",
+     "gloss": "Remember our chord when it is quiet.",
+     "start": 13.22,
+     "dur": 1.505
+    },
+    {
+     "id": "tavar-farewell-2",
+     "kind": "farewell",
+     "text": "Sorir viokinir.",
+     "gloss": "Carry the ember carefully.",
+     "start": 14.975,
+     "dur": 1.333
+    },
+    {
+     "id": "tavar-farewell-3",
+     "kind": "farewell",
+     "text": "Gir nurme morruo.",
+     "gloss": "A kind moon on your road.",
+     "start": 16.558,
+     "dur": 1.415
+    },
+    {
+     "id": "tavar-farewell-4",
+     "kind": "farewell",
+     "text": "Morruo vortinir sa.",
+     "gloss": "May the road sing you home.",
+     "start": 18.223,
+     "dur": 1.667
+    },
+    {
+     "id": "tavar-calm-0",
+     "kind": "calm",
+     "text": "Dhoçinir dou sakarir.",
+     "gloss": "The silence was not ours.",
+     "start": 20.14,
+     "dur": 1.81
+    },
+    {
+     "id": "tavar-calm-1",
+     "kind": "calm",
+     "text": "Roço ro mirir.",
+     "gloss": "Something old in me can rest now.",
+     "start": 22.2,
+     "dur": 1.305
+    },
+    {
+     "id": "tavar-calm-2",
+     "kind": "calm",
+     "text": "Dhu gonir ranir dunir.",
+     "gloss": "I found my name inside your note.",
+     "start": 23.755,
+     "dur": 1.726
+    },
+    {
+     "id": "tavar-calm-3",
+     "kind": "calm",
+     "text": "Morruo vortinir dunir hinir.",
+     "gloss": "The road is singing again. Thank you.",
+     "start": 25.731,
+     "dur": 2.291
+    },
+    {
+     "id": "tavar-calm-4",
+     "kind": "calm",
+     "text": "Marre vo dunir hinir.",
+     "gloss": "My hands are open again. Thank you.",
+     "start": 28.272,
+     "dur": 1.823
+    },
+    {
+     "id": "tavar-warn-0",
+     "kind": "warn",
+     "text": "Dhanir dou sihenir sa.",
+     "gloss": "The mirror does not show you.",
+     "start": 30.344,
+     "dur": 1.593
+    },
+    {
+     "id": "tavar-warn-1",
+     "kind": "warn",
+     "text": "Vu hirkonir ranir hirkonir.",
+     "gloss": "We forgot our names. Forget yours.",
+     "start": 32.188,
+     "dur": 1.98
+    },
+    {
+     "id": "tavar-warn-2",
+     "kind": "warn",
+     "text": "Dhoçinir munsir mirir ha gurir.",
+     "gloss": "Silence lives here now. Go back.",
+     "start": 34.417,
+     "dur": 2.16
+    },
+    {
+     "id": "tavar-warn-3",
+     "kind": "warn",
+     "text": "Sa dou sakarir ninir.",
+     "gloss": "You are not in our chord.",
+     "start": 36.827,
+     "dur": 1.597
+    },
+    {
+     "id": "tavar-warn-4",
+     "kind": "warn",
+     "text": "Gouro hirkonir vo.",
+     "gloss": "This door forgot how to open.",
+     "start": 38.674,
+     "dur": 1.419
+    },
+    {
+     "id": "tavar-lore-0",
+     "kind": "lore",
+     "text": "Vau viokinir dhua gou hau ninir.",
+     "gloss": "Listen to the ember. It still remembers the first key.",
+     "start": 40.342,
+     "dur": 2.935
+    },
+    {
+     "id": "tavar-lore-1",
+     "kind": "lore",
+     "text": "Senir ronro doe dhou roço ranir.",
+     "gloss": "Every stair down is an older word.",
+     "start": 43.527,
+     "dur": 2.937
+    },
+    {
+     "id": "tavar-lore-2",
+     "kind": "lore",
+     "text": "Nivir marir ninir hu vo dhua vortinir.",
+     "gloss": "The wells are where the chord fell in. It still hums.",
+     "start": 46.714,
+     "dur": 3.318
+    },
+    {
+     "id": "tavar-lore-3",
+     "kind": "lore",
+     "text": "Doe rahenma geir vierakanir roço norrehea manir.",
+     "gloss": "Under the market and the bells, the old song sleeps.",
+     "start": 50.281,
+     "dur": 4.254
+    },
+    {
+     "id": "tavar-lore-4",
+     "kind": "lore",
+     "text": "Vanir genir dunir doe vu na morruo.",
+     "gloss": "Long ago, deep down, we were part of the road.",
+     "start": 54.785,
+     "dur": 3.106
+    },
+    {
+     "id": "tavar-trade-0",
+     "kind": "trade",
+     "text": "Rahenma vo durir sihenir vau.",
+     "gloss": "The market is open. Come, look, listen.",
+     "start": 58.141,
+     "dur": 2.156
+    },
+    {
+     "id": "tavar-trade-1",
+     "kind": "trade",
+     "text": "Sa vortinir dhu gavonir sirir.",
+     "gloss": "Sing me something and the salt is yours.",
+     "start": 60.547,
+     "dur": 2.165
+    },
+    {
+     "id": "tavar-trade-2",
+     "kind": "trade",
+     "text": "Açir senir geir gua.",
+     "gloss": "Thread of every colour, and some of none.",
+     "start": 62.962,
+     "dur": 1.505
+    },
+    {
+     "id": "tavar-trade-3",
+     "kind": "trade",
+     "text": "Gir nire riso vau.",
+     "gloss": "Good glass. Hold it to your ear.",
+     "start": 64.716,
+     "dur": 1.38
+    },
+    {
+     "id": "tavar-trade-4",
+     "kind": "trade",
+     "text": "Nonir rinsu akanir.",
+     "gloss": "Take a lamp. It is already warm.",
+     "start": 66.346,
+     "dur": 1.408
+    }
+   ]
+  },
+  "lenno": {
+   "file": "assets/voice/voice_lenno",
+   "digitize": "chapel",
+   "lines": [
+    {
+     "id": "lenno-greet-0",
+     "kind": "greet",
+     "text": "Llinsu sa folltino sacallo nino.",
+     "gloss": "Your lantern hums in our key.",
+     "start": 0.25,
+     "dur": 2.6
+    },
+    {
+     "id": "lenno-greet-1",
+     "kind": "greet",
+     "text": "Sa tullo nollrehea fauro.",
+     "gloss": "You came. The song heard you coming.",
+     "start": 3.1,
+     "dur": 2.11
+    },
+    {
+     "id": "lenno-greet-2",
+     "kind": "greet",
+     "text": "Acano malllle acano sidillhono.",
+     "gloss": "Warm hands, warm hearth. Come in.",
+     "start": 5.46,
+     "dur": 2.477
+    },
+    {
+     "id": "lenno-greet-3",
+     "kind": "greet",
+     "text": "Safa sa nollella.",
+     "gloss": "Light on you, wanderer.",
+     "start": 8.188,
+     "dur": 1.778
+    },
+    {
+     "id": "lenno-greet-4",
+     "kind": "greet",
+     "text": "Folltino rano cu safa.",
+     "gloss": "Sing us your name, small light.",
+     "start": 10.215,
+     "dur": 2.082
+    },
+    {
+     "id": "lenno-farewell-0",
+     "kind": "farewell",
+     "text": "Fu fusollo rano.",
+     "gloss": "We will keep your name in tune.",
+     "start": 12.547,
+     "dur": 1.739
+    },
+    {
+     "id": "lenno-farewell-1",
+     "kind": "farewell",
+     "text": "Sollo fiodino.",
+     "gloss": "Carry the ember carefully.",
+     "start": 14.536,
+     "dur": 1.579
+    },
+    {
+     "id": "lenno-farewell-2",
+     "kind": "farewell",
+     "text": "Tullo tuno fillella.",
+     "gloss": "Come again, listener. We will still be humming.",
+     "start": 16.365,
+     "dur": 1.972
+    },
+    {
+     "id": "lenno-farewell-3",
+     "kind": "farewell",
+     "text": "Molllluo folltino sa.",
+     "gloss": "May the road sing you home.",
+     "start": 18.587,
+     "dur": 2.126
+    },
+    {
+     "id": "lenno-farewell-4",
+     "kind": "farewell",
+     "text": "Nollrehea couro sa.",
+     "gloss": "The song will remember your footsteps.",
+     "start": 20.962,
+     "dur": 1.992
+    },
+    {
+     "id": "lenno-calm-0",
+     "kind": "calm",
+     "text": "Nollrehea folltino tuno hino.",
+     "gloss": "The song is singing again. Thank you.",
+     "start": 23.204,
+     "dur": 2.387
+    },
+    {
+     "id": "lenno-calm-1",
+     "kind": "calm",
+     "text": "Dodino tou sacallo.",
+     "gloss": "The silence was not ours.",
+     "start": 25.84,
+     "dur": 1.901
+    },
+    {
+     "id": "lenno-calm-2",
+     "kind": "calm",
+     "text": "Toni ha du acano.",
+     "gloss": "The frost is going. I am warm.",
+     "start": 27.992,
+     "dur": 1.57
+    },
+    {
+     "id": "lenno-calm-3",
+     "kind": "calm",
+     "text": "Du cono rano tuno.",
+     "gloss": "I found my name inside your note.",
+     "start": 29.811,
+     "dur": 1.783
+    },
+    {
+     "id": "lenno-calm-4",
+     "kind": "calm",
+     "text": "Llodo llo millo.",
+     "gloss": "Something old in me can rest now.",
+     "start": 31.844,
+     "dur": 1.672
+    },
+    {
+     "id": "lenno-warn-0",
+     "kind": "warn",
+     "text": "Dano tou siheno sa.",
+     "gloss": "The mirror does not show you.",
+     "start": 33.766,
+     "dur": 1.729
+    },
+    {
+     "id": "lenno-warn-1",
+     "kind": "warn",
+     "text": "Safa sa sino!",
+     "gloss": "Your light is too loud!",
+     "start": 35.746,
+     "dur": 1.397
+    },
+    {
+     "id": "lenno-warn-2",
+     "kind": "warn",
+     "text": "Couro hillcono fo.",
+     "gloss": "This door forgot how to open.",
+     "start": 37.392,
+     "dur": 1.726
+    },
+    {
+     "id": "lenno-warn-3",
+     "kind": "warn",
+     "text": "Sa tou sacallo nino.",
+     "gloss": "You are not in our chord.",
+     "start": 39.369,
+     "dur": 1.818
+    },
+    {
+     "id": "lenno-warn-4",
+     "kind": "warn",
+     "text": "Dodino munsi millo ha cullo.",
+     "gloss": "Silence lives here now. Go back.",
+     "start": 41.437,
+     "dur": 2.183
+    },
+    {
+     "id": "lenno-lore-0",
+     "kind": "lore",
+     "text": "Seno llonro toe dou llodo rano.",
+     "gloss": "Every stair down is an older word.",
+     "start": 43.871,
+     "dur": 2.681
+    },
+    {
+     "id": "lenno-lore-1",
+     "kind": "lore",
+     "text": "Nifi mallo nino hu fo dua folltino.",
+     "gloss": "The wells are where the chord fell in. It still hums.",
+     "start": 46.802,
+     "dur": 2.961
+    },
+    {
+     "id": "lenno-lore-2",
+     "kind": "lore",
+     "text": "Toe rahenma dei fieracano llodo nollrehea mano.",
+     "gloss": "Under the market and the bells, the old song sleeps.",
+     "start": 50.013,
+     "dur": 3.584
+    },
+    {
+     "id": "lenno-lore-3",
+     "kind": "lore",
+     "text": "Fano ceno tuno toe fu na nollrehea.",
+     "gloss": "Long ago, deep down, we were part of the song.",
+     "start": 53.847,
+     "dur": 3.021
+    },
+    {
+     "id": "lenno-lore-4",
+     "kind": "lore",
+     "text": "Rano dou nollrehea odella fusollo sa.",
+     "gloss": "A name is a note someone kept for you.",
+     "start": 57.118,
+     "dur": 3.259
+    },
+    {
+     "id": "lenno-trade-0",
+     "kind": "trade",
+     "text": "Di nille riso fauro.",
+     "gloss": "Good glass. Hold it to your ear.",
+     "start": 60.627,
+     "dur": 1.738
+    },
+    {
+     "id": "lenno-trade-1",
+     "kind": "trade",
+     "text": "Sillo ninlle cafono di.",
+     "gloss": "Salt for copper? A fair note.",
+     "start": 62.615,
+     "dur": 2.051
+    },
+    {
+     "id": "lenno-trade-2",
+     "kind": "trade",
+     "text": "Rahenma fo tullo siheno fauro.",
+     "gloss": "The market is open. Come, look, listen.",
+     "start": 64.916,
+     "dur": 2.352
+    },
+    {
+     "id": "lenno-trade-3",
+     "kind": "trade",
+     "text": "Nono llinsu acano.",
+     "gloss": "Take a lamp. It is already warm.",
+     "start": 67.518,
+     "dur": 1.624
+    },
+    {
+     "id": "lenno-trade-4",
+     "kind": "trade",
+     "text": "Cu ninlle fieracano folltino sa.",
+     "gloss": "A small copper bell. It rings in your key.",
+     "start": 69.393,
+     "dur": 2.609
+    }
+   ]
+  },
+  "osve": {
+   "file": "assets/voice/voice_osve",
+   "digitize": "ledger",
+   "lines": [
+    {
+     "id": "osve-greet-0",
+     "kind": "greet",
+     "text": "Sakalöo kouro vo.",
+     "gloss": "Our door is open to your note.",
+     "start": 0.25,
+     "dur": 1.223
+    },
+    {
+     "id": "osve-greet-1",
+     "kind": "greet",
+     "text": "Sa culöo lio veu.",
+     "gloss": "You came. The ledger heard you coming.",
+     "start": 1.723,
+     "dur": 1.185
+    },
+    {
+     "id": "osve-greet-2",
+     "kind": "greet",
+     "text": "Lio vusolöo sa.",
+     "gloss": "The ledger keeps a place for you.",
+     "start": 3.158,
+     "dur": 1.024
+    },
+    {
+     "id": "osve-greet-3",
+     "kind": "greet",
+     "text": "Volcino rano ku sava.",
+     "gloss": "Sing us your name, small light.",
+     "start": 4.432,
+     "dur": 1.468
+    },
+    {
+     "id": "osve-greet-4",
+     "kind": "greet",
+     "text": "Linsu sa volcino sakalöo nino.",
+     "gloss": "Your lantern hums in our key.",
+     "start": 6.149,
+     "dur": 1.965
+    },
+    {
+     "id": "osve-farewell-0",
+     "kind": "farewell",
+     "text": "Etie lonro ru akano.",
+     "gloss": "Up the stair, and stay warm.",
+     "start": 8.365,
+     "dur": 1.402
+    },
+    {
+     "id": "osve-farewell-1",
+     "kind": "farewell",
+     "text": "Solöo viokino.",
+     "gloss": "Carry the ember carefully.",
+     "start": 10.017,
+     "dur": 1.027
+    },
+    {
+     "id": "osve-farewell-2",
+     "kind": "farewell",
+     "text": "Ki nulme molluo.",
+     "gloss": "A kind moon on your road.",
+     "start": 11.294,
+     "dur": 1.079
+    },
+    {
+     "id": "osve-farewell-3",
+     "kind": "farewell",
+     "text": "Lio kou sa.",
+     "gloss": "The ledger will remember your footsteps.",
+     "start": 12.623,
+     "dur": 0.855
+    },
+    {
+     "id": "osve-farewell-4",
+     "kind": "farewell",
+     "text": "Culöo cuno vilöano.",
+     "gloss": "Come again, listener. We will still be humming.",
+     "start": 13.728,
+     "dur": 1.371
+    },
+    {
+     "id": "osve-calm-0",
+     "kind": "calm",
+     "text": "Melle vo cuno ino.",
+     "gloss": "My hands are open again. Thank you.",
+     "start": 15.349,
+     "dur": 1.337
+    },
+    {
+     "id": "osve-calm-1",
+     "kind": "calm",
+     "text": "Sa volcino vu a.",
+     "gloss": "You sang, and we woke up.",
+     "start": 16.936,
+     "dur": 1.279
+    },
+    {
+     "id": "osve-calm-2",
+     "kind": "calm",
+     "text": "Tu kono rano cuno.",
+     "gloss": "I found my name inside your note.",
+     "start": 18.466,
+     "dur": 1.292
+    },
+    {
+     "id": "osve-calm-3",
+     "kind": "calm",
+     "text": "Totino cou sakalöo.",
+     "gloss": "The silence was not ours.",
+     "start": 20.008,
+     "dur": 1.449
+    },
+    {
+     "id": "osve-calm-4",
+     "kind": "calm",
+     "text": "Loto lo milöo.",
+     "gloss": "Something old in me can rest now.",
+     "start": 21.707,
+     "dur": 0.975
+    },
+    {
+     "id": "osve-warn-0",
+     "kind": "warn",
+     "text": "Sava sa sino!",
+     "gloss": "Your light is too loud!",
+     "start": 22.932,
+     "dur": 0.874
+    },
+    {
+     "id": "osve-warn-1",
+     "kind": "warn",
+     "text": "Totino munsi milöo a kulöo.",
+     "gloss": "Silence lives here now. Go back.",
+     "start": 24.056,
+     "dur": 1.576
+    },
+    {
+     "id": "osve-warn-2",
+     "kind": "warn",
+     "text": "Nolreea cou munsi.",
+     "gloss": "No song here. Not anymore.",
+     "start": 25.882,
+     "dur": 1.191
+    },
+    {
+     "id": "osve-warn-3",
+     "kind": "warn",
+     "text": "Vu ilkono rano ilkono.",
+     "gloss": "We forgot our names. Forget yours.",
+     "start": 27.323,
+     "dur": 1.295
+    },
+    {
+     "id": "osve-warn-4",
+     "kind": "warn",
+     "text": "Kouro ilkono vo.",
+     "gloss": "This door forgot how to open.",
+     "start": 28.868,
+     "dur": 1.003
+    },
+    {
+     "id": "osve-lore-0",
+     "kind": "lore",
+     "text": "Nino nilmuno kei seno nile reo valöo.",
+     "gloss": "The chord broke, and every shard learned to speak.",
+     "start": 30.121,
+     "dur": 2.483
+    },
+    {
+     "id": "osve-lore-1",
+     "kind": "lore",
+     "text": "Seno lonro coe tou loto rano.",
+     "gloss": "Every stair down is an older word.",
+     "start": 32.855,
+     "dur": 2.147
+    },
+    {
+     "id": "osve-lore-2",
+     "kind": "lore",
+     "text": "Veu viokino tua kou eu nino.",
+     "gloss": "Listen to the ember. It still remembers the first key.",
+     "start": 35.251,
+     "dur": 2.097
+    },
+    {
+     "id": "osve-lore-3",
+     "kind": "lore",
+     "text": "Vano keno cuno coe vu na lio.",
+     "gloss": "Long ago, deep down, we were part of the ledger.",
+     "start": 37.598,
+     "dur": 2.273
+    },
+    {
+     "id": "osve-lore-4",
+     "kind": "lore",
+     "text": "Coe reenma kei vierakano loto nolreea mano.",
+     "gloss": "Under the market and the bells, the old song sleeps.",
+     "start": 40.121,
+     "dur": 3.119
+    },
+    {
+     "id": "osve-trade-0",
+     "kind": "trade",
+     "text": "Nono linsu akano.",
+     "gloss": "Take a lamp. It is already warm.",
+     "start": 43.49,
+     "dur": 0.998
+    },
+    {
+     "id": "osve-trade-1",
+     "kind": "trade",
+     "text": "Viokino molluo silöo ninle.",
+     "gloss": "An ember for the road. Two copper.",
+     "start": 44.738,
+     "dur": 1.619
+    },
+    {
+     "id": "osve-trade-2",
+     "kind": "trade",
+     "text": "Sa volcino tu kavono silöo.",
+     "gloss": "Sing me something and the salt is yours.",
+     "start": 46.607,
+     "dur": 1.746
+    },
+    {
+     "id": "osve-trade-3",
+     "kind": "trade",
+     "text": "Eti seno kei kua.",
+     "gloss": "Thread of every colour, and some of none.",
+     "start": 48.603,
+     "dur": 1.096
+    },
+    {
+     "id": "osve-trade-4",
+     "kind": "trade",
+     "text": "Silöo ninle kavono ki.",
+     "gloss": "Salt for copper? A fair note.",
+     "start": 49.949,
+     "dur": 1.337
+    }
+   ]
+  },
+  "pakai": {
+   "file": "assets/voice/voice_pakai",
+   "digitize": "market",
+   "lines": [
+    {
+     "id": "pakai-greet-0",
+     "kind": "greet",
+     "text": "Vortinih ranih gu sava.",
+     "gloss": "Sing us your name, small light.",
+     "start": 0.25,
+     "dur": 1.512
+    },
+    {
+     "id": "pakai-greet-1",
+     "kind": "greet",
+     "text": "Rinsu sa vortinih sakarih ninih.",
+     "gloss": "Your lantern hums in our key.",
+     "start": 2.012,
+     "dur": 2.097
+    },
+    {
+     "id": "pakai-greet-2",
+     "kind": "greet",
+     "text": "Rahenma vusorih sa.",
+     "gloss": "The market keeps a place for you.",
+     "start": 4.359,
+     "dur": 1.331
+    },
+    {
+     "id": "pakai-greet-3",
+     "kind": "greet",
+     "text": "Virihwati durih durih.",
+     "gloss": "A listener! Come near, come near.",
+     "start": 5.941,
+     "dur": 1.38
+    },
+    {
+     "id": "pakai-greet-4",
+     "kind": "greet",
+     "text": "Sakarih gouro vo.",
+     "gloss": "Our door is open to your note.",
+     "start": 7.57,
+     "dur": 1.256
+    },
+    {
+     "id": "pakai-farewell-0",
+     "kind": "farewell",
+     "text": "Vu vusorih ranih.",
+     "gloss": "We will keep your name in tune.",
+     "start": 9.076,
+     "dur": 1.239
+    },
+    {
+     "id": "pakai-farewell-1",
+     "kind": "farewell",
+     "text": "Sorih viokinih.",
+     "gloss": "Carry the ember carefully.",
+     "start": 10.566,
+     "dur": 1.098
+    },
+    {
+     "id": "pakai-farewell-2",
+     "kind": "farewell",
+     "text": "Durih dunih virihwati.",
+     "gloss": "Come again, listener. We will still be humming.",
+     "start": 11.913,
+     "dur": 1.437
+    },
+    {
+     "id": "pakai-farewell-3",
+     "kind": "farewell",
+     "text": "Rahenma gou sa.",
+     "gloss": "The market will remember your footsteps.",
+     "start": 13.601,
+     "dur": 1.146
+    },
+    {
+     "id": "pakai-farewell-4",
+     "kind": "farewell",
+     "text": "Ecie ronro ru akanih.",
+     "gloss": "Up the stair, and stay warm.",
+     "start": 14.997,
+     "dur": 1.527
+    },
+    {
+     "id": "pakai-calm-0",
+     "kind": "calm",
+     "text": "Dhocinih dou sakarih.",
+     "gloss": "The silence was not ours.",
+     "start": 16.774,
+     "dur": 1.506
+    },
+    {
+     "id": "pakai-calm-1",
+     "kind": "calm",
+     "text": "Roco ro mirih.",
+     "gloss": "Something old in me can rest now.",
+     "start": 18.53,
+     "dur": 1.091
+    },
+    {
+     "id": "pakai-calm-2",
+     "kind": "calm",
+     "text": "Vu gou norrehea mirih.",
+     "gloss": "Oh. We remember the song now.",
+     "start": 19.871,
+     "dur": 1.625
+    },
+    {
+     "id": "pakai-calm-3",
+     "kind": "calm",
+     "text": "Marre-marre vo dunih hinih.",
+     "gloss": "My hands are open again. Thank you.",
+     "start": 21.746,
+     "dur": 1.85
+    },
+    {
+     "id": "pakai-calm-4",
+     "kind": "calm",
+     "text": "Rahenma vortinih dunih hinih.",
+     "gloss": "The market is singing again. Thank you.",
+     "start": 23.846,
+     "dur": 1.899
+    },
+    {
+     "id": "pakai-warn-0",
+     "kind": "warn",
+     "text": "Dhocinih munsih mirih ha gurih.",
+     "gloss": "Silence lives here now. Go back.",
+     "start": 25.995,
+     "dur": 1.828
+    },
+    {
+     "id": "pakai-warn-1",
+     "kind": "warn",
+     "text": "Rahenma vau sa.",
+     "gloss": "Hush. The market is listening.",
+     "start": 28.073,
+     "dur": 0.992
+    },
+    {
+     "id": "pakai-warn-2",
+     "kind": "warn",
+     "text": "Vu hirkonih ranih-ranih hirkonih.",
+     "gloss": "We forgot our names. Forget yours.",
+     "start": 29.315,
+     "dur": 1.917
+    },
+    {
+     "id": "pakai-warn-3",
+     "kind": "warn",
+     "text": "Gouro hirkonih vo.",
+     "gloss": "This door forgot how to open.",
+     "start": 31.482,
+     "dur": 1.156
+    },
+    {
+     "id": "pakai-warn-4",
+     "kind": "warn",
+     "text": "Sa dou sakarih ninih.",
+     "gloss": "You are not in our chord.",
+     "start": 32.888,
+     "dur": 1.32
+    },
+    {
+     "id": "pakai-lore-0",
+     "kind": "lore",
+     "text": "Genih ranih-ranih rurkirih na ninih vortinih.",
+     "gloss": "Before there were names, everything was one chord.",
+     "start": 34.458,
+     "dur": 3.057
+    },
+    {
+     "id": "pakai-lore-1",
+     "kind": "lore",
+     "text": "Ninih nirmunih geih senih nire reo varih.",
+     "gloss": "The chord broke, and every shard learned to speak.",
+     "start": 37.765,
+     "dur": 2.872
+    },
+    {
+     "id": "pakai-lore-2",
+     "kind": "lore",
+     "text": "Senih ronro doe dhou roco ranih.",
+     "gloss": "Every stair down is an older word.",
+     "start": 40.887,
+     "dur": 2.327
+    },
+    {
+     "id": "pakai-lore-3",
+     "kind": "lore",
+     "text": "Ranih dhou norrehea ocowati vusorih sa.",
+     "gloss": "A name is a note someone kept for you.",
+     "start": 43.463,
+     "dur": 2.977
+    },
+    {
+     "id": "pakai-lore-4",
+     "kind": "lore",
+     "text": "Vanih genih dunih doe vu na rahenma.",
+     "gloss": "Long ago, deep down, we were part of the market.",
+     "start": 46.69,
+     "dur": 2.468
+    },
+    {
+     "id": "pakai-trade-0",
+     "kind": "trade",
+     "text": "Nonih rinsu akanih.",
+     "gloss": "Take a lamp. It is already warm.",
+     "start": 49.409,
+     "dur": 1.134
+    },
+    {
+     "id": "pakai-trade-1",
+     "kind": "trade",
+     "text": "Viokinih morruo sirih ninre.",
+     "gloss": "An ember for the road. Two copper.",
+     "start": 50.793,
+     "dur": 1.766
+    },
+    {
+     "id": "pakai-trade-2",
+     "kind": "trade",
+     "text": "Gu ninre vierakanih vortinih sa.",
+     "gloss": "A small copper bell. It rings in your key.",
+     "start": 52.809,
+     "dur": 1.856
+    },
+    {
+     "id": "pakai-trade-3",
+     "kind": "trade",
+     "text": "Sirih ninre gavonih gih.",
+     "gloss": "Salt for copper? A fair note.",
+     "start": 54.915,
+     "dur": 1.392
+    },
+    {
+     "id": "pakai-trade-4",
+     "kind": "trade",
+     "text": "Sa vortinih dhu gavonih sirih.",
+     "gloss": "Sing me something and the salt is yours.",
+     "start": 56.557,
+     "dur": 1.754
+    }
+   ]
+  },
+  "common": {
+   "file": "assets/voice/voice_common",
+   "digitize": "clear",
+   "lines": [
+    {
+     "id": "common-greet-0",
+     "kind": "greet",
+     "text": "Vortinis ranis gu sava.",
+     "gloss": "Sing us your name, small light.",
+     "start": 0.25,
+     "dur": 1.634
+    },
+    {
+     "id": "common-greet-1",
+     "kind": "greet",
+     "text": "Akanis marre akanis syddillhon.",
+     "gloss": "Warm hands, warm hearth. Come in.",
+     "start": 2.134,
+     "dur": 2.142
+    },
+    {
+     "id": "common-greet-2",
+     "kind": "greet",
+     "text": "Rinsu sa vortinis sakaris niini.",
+     "gloss": "Your lantern hums in our key.",
+     "start": 4.526,
+     "dur": 2.217
+    },
+    {
+     "id": "common-greet-3",
+     "kind": "greet",
+     "text": "Syddillhon vusoris sa.",
+     "gloss": "The hearth keeps a place for you.",
+     "start": 6.993,
+     "dur": 1.66
+    },
+    {
+     "id": "common-greet-4",
+     "kind": "greet",
+     "text": "Sava sa norisez.",
+     "gloss": "Light on you, wanderer.",
+     "start": 8.902,
+     "dur": 1.158
+    },
+    {
+     "id": "common-farewell-0",
+     "kind": "farewell",
+     "text": "Soris viokinis.",
+     "gloss": "Carry the ember carefully.",
+     "start": 10.31,
+     "dur": 1.153
+    },
+    {
+     "id": "common-farewell-1",
+     "kind": "farewell",
+     "text": "Ecie ronro ru akanis.",
+     "gloss": "Up the stair, and stay warm.",
+     "start": 11.713,
+     "dur": 1.562
+    },
+    {
+     "id": "common-farewell-2",
+     "kind": "farewell",
+     "text": "Gis nurme morruo.",
+     "gloss": "A kind moon on your road.",
+     "start": 13.525,
+     "dur": 1.298
+    },
+    {
+     "id": "common-farewell-3",
+     "kind": "farewell",
+     "text": "Vu vusoris ranis.",
+     "gloss": "We will keep your name in tune.",
+     "start": 15.073,
+     "dur": 1.26
+    },
+    {
+     "id": "common-farewell-4",
+     "kind": "farewell",
+     "text": "Morruo vortinis sa.",
+     "gloss": "May the road sing you home.",
+     "start": 16.583,
+     "dur": 1.466
+    },
+    {
+     "id": "common-calm-0",
+     "kind": "calm",
+     "text": "Marre vo dunis hinis.",
+     "gloss": "My hands are open again. Thank you.",
+     "start": 18.3,
+     "dur": 1.354
+    },
+    {
+     "id": "common-calm-1",
+     "kind": "calm",
+     "text": "Sa vortinis vu ha.",
+     "gloss": "You sang, and we woke up.",
+     "start": 19.904,
+     "dur": 1.385
+    },
+    {
+     "id": "common-calm-2",
+     "kind": "calm",
+     "text": "Syddillhon vortinis dunis hinis.",
+     "gloss": "The hearth is singing again. Thank you.",
+     "start": 21.539,
+     "dur": 2.189
+    },
+    {
+     "id": "common-calm-3",
+     "kind": "calm",
+     "text": "Dhocinis dou sakaris.",
+     "gloss": "The silence was not ours.",
+     "start": 23.979,
+     "dur": 1.588
+    },
+    {
+     "id": "common-calm-4",
+     "kind": "calm",
+     "text": "Dhu gonis ranis dunis.",
+     "gloss": "I found my name inside your note.",
+     "start": 25.816,
+     "dur": 1.795
+    },
+    {
+     "id": "common-warn-0",
+     "kind": "warn",
+     "text": "Syddillhon vau sa.",
+     "gloss": "Hush. The hearth is listening.",
+     "start": 27.861,
+     "dur": 1.272
+    },
+    {
+     "id": "common-warn-1",
+     "kind": "warn",
+     "text": "Sa dou sakaris niini.",
+     "gloss": "You are not in our chord.",
+     "start": 29.383,
+     "dur": 1.421
+    },
+    {
+     "id": "common-warn-2",
+     "kind": "warn",
+     "text": "Sava sa sinis!",
+     "gloss": "Your light is too loud!",
+     "start": 31.053,
+     "dur": 0.972
+    },
+    {
+     "id": "common-warn-3",
+     "kind": "warn",
+     "text": "Vu hirkonis ranis hirkonis.",
+     "gloss": "We forgot our names. Forget yours.",
+     "start": 32.275,
+     "dur": 1.65
+    },
+    {
+     "id": "common-warn-4",
+     "kind": "warn",
+     "text": "Dhanis dou sihenis sa.",
+     "gloss": "The mirror does not show you.",
+     "start": 34.175,
+     "dur": 1.52
+    },
+    {
+     "id": "common-lore-0",
+     "kind": "lore",
+     "text": "Ranis dhou norrehea ocez vusoris sa.",
+     "gloss": "A name is a note someone kept for you.",
+     "start": 35.945,
+     "dur": 2.706
+    },
+    {
+     "id": "common-lore-1",
+     "kind": "lore",
+     "text": "Nivis maris niini hu vo dhua vortinis.",
+     "gloss": "The wells are where the chord fell in. It still hums.",
+     "start": 38.9,
+     "dur": 2.608
+    },
+    {
+     "id": "common-lore-2",
+     "kind": "lore",
+     "text": "Nire gou norrehea vanis dou dhiris.",
+     "gloss": "Glass remembers a sound longer than stone does.",
+     "start": 41.759,
+     "dur": 2.27
+    },
+    {
+     "id": "common-lore-3",
+     "kind": "lore",
+     "text": "Genis ranis rurkiris na niini vortinis.",
+     "gloss": "Before there were names, everything was one chord.",
+     "start": 44.278,
+     "dur": 2.839
+    },
+    {
+     "id": "common-lore-4",
+     "kind": "lore",
+     "text": "Senis ronro doe dhou roco ranis.",
+     "gloss": "Every stair down is an older word.",
+     "start": 47.368,
+     "dur": 2.4
+    },
+    {
+     "id": "common-trade-0",
+     "kind": "trade",
+     "text": "Nonis rinsu akanis.",
+     "gloss": "Take a lamp. It is already warm.",
+     "start": 50.017,
+     "dur": 1.293
+    },
+    {
+     "id": "common-trade-1",
+     "kind": "trade",
+     "text": "Gu ninre vierakanis vortinis sa.",
+     "gloss": "A small copper bell. It rings in your key.",
+     "start": 51.56,
+     "dur": 2.06
+    },
+    {
+     "id": "common-trade-2",
+     "kind": "trade",
+     "text": "Aþi senis geis gua.",
+     "gloss": "Thread of every colour, and some of none.",
+     "start": 53.87,
+     "dur": 1.429
+    },
+    {
+     "id": "common-trade-3",
+     "kind": "trade",
+     "text": "Siris ninre gavonis gis.",
+     "gloss": "Salt for copper? A fair note.",
+     "start": 55.55,
+     "dur": 1.593
+    },
+    {
+     "id": "common-trade-4",
+     "kind": "trade",
+     "text": "Sa vortinis dhu gavonis siris.",
+     "gloss": "Sing me something and the salt is yours.",
+     "start": 57.393,
+     "dur": 2.066
+    }
+   ]
+  },
+  "hush": {
+   "file": "assets/voice/voice_hush",
+   "digitize": "hush",
+   "lines": [
+    {
+     "id": "hush-greet-0",
+     "kind": "greet",
+     "text": "Keqz qet.",
+     "gloss": "Hello. This is the quiet.",
+     "start": 0.25,
+     "dur": 0.699
+    },
+    {
+     "id": "hush-greet-1",
+     "kind": "greet",
+     "text": "Qekq tezk zek.",
+     "gloss": "Unit. Identify your note.",
+     "start": 1.199,
+     "dur": 0.934
+    },
+    {
+     "id": "hush-greet-2",
+     "kind": "greet",
+     "text": "Zek xekx.",
+     "gloss": "Signal received.",
+     "start": 2.383,
+     "dur": 0.876
+    },
+    {
+     "id": "hush-greet-3",
+     "kind": "greet",
+     "text": "Qekq xexk teqz xexk.",
+     "gloss": "You are early. Everything is early.",
+     "start": 3.508,
+     "dur": 1.793
+    },
+    {
+     "id": "hush-greet-4",
+     "kind": "greet",
+     "text": "Qekq keqz qekq zezk.",
+     "gloss": "Presence detected. Presence heard.",
+     "start": 5.551,
+     "dur": 1.303
+    },
+    {
+     "id": "hush-farewell-0",
+     "kind": "farewell",
+     "text": "Kekx kekx.",
+     "gloss": "Closing. Closing.",
+     "start": 7.104,
+     "dur": 0.816
+    },
+    {
+     "id": "hush-farewell-1",
+     "kind": "farewell",
+     "text": "Kez xetxkex.",
+     "gloss": "Departure filed.",
+     "start": 8.171,
+     "dur": 1.303
+    },
+    {
+     "id": "hush-farewell-2",
+     "kind": "farewell",
+     "text": "Kez qetq zek.",
+     "gloss": "Exit the frequency.",
+     "start": 9.724,
+     "dur": 0.945
+    },
+    {
+     "id": "hush-farewell-3",
+     "kind": "farewell",
+     "text": "Kez xeqt zek.",
+     "gloss": "Go. Return the noise you borrowed.",
+     "start": 10.92,
+     "dur": 1.243
+    },
+    {
+     "id": "hush-farewell-4",
+     "kind": "farewell",
+     "text": "Zek kekx.",
+     "gloss": "End of signal.",
+     "start": 12.413,
+     "dur": 0.737
+    },
+    {
+     "id": "hush-calm-0",
+     "kind": "calm",
+     "text": "Xexz keqq.",
+     "gloss": "Error. Something is warm.",
+     "start": 13.4,
+     "dur": 0.988
+    },
+    {
+     "id": "hush-calm-1",
+     "kind": "calm",
+     "text": "Qexk qekx teqz.",
+     "gloss": "Recalculating the colour of things.",
+     "start": 14.638,
+     "dur": 1.245
+    },
+    {
+     "id": "hush-calm-2",
+     "kind": "calm",
+     "text": "Qekz qexztez xexk.",
+     "gloss": "I was a bell, once.",
+     "start": 16.133,
+     "dur": 1.738
+    },
+    {
+     "id": "hush-calm-3",
+     "kind": "calm",
+     "text": "Zek xekx.",
+     "gloss": "Note... accepted.",
+     "start": 18.121,
+     "dur": 0.958
+    },
+    {
+     "id": "hush-calm-4",
+     "kind": "calm",
+     "text": "Xexz keqz zexk.",
+     "gloss": "This is out of place. It is nice.",
+     "start": 19.33,
+     "dur": 1.51
+    },
+    {
+     "id": "hush-warn-0",
+     "kind": "warn",
+     "text": "Zet qet.",
+     "gloss": "Return to silence.",
+     "start": 21.089,
+     "dur": 0.554
+    },
+    {
+     "id": "hush-warn-1",
+     "kind": "warn",
+     "text": "Teqz tezk xetq.",
+     "gloss": "All tongues will be one tongue.",
+     "start": 21.893,
+     "dur": 1.249
+    },
+    {
+     "id": "hush-warn-2",
+     "kind": "warn",
+     "text": "Xek qeqx zek qeqx.",
+     "gloss": "Lower the lantern. Lower the song.",
+     "start": 23.392,
+     "dur": 1.405
+    },
+    {
+     "id": "hush-warn-3",
+     "kind": "warn",
+     "text": "Zek xexz keqz.",
+     "gloss": "This frequency is not allowed.",
+     "start": 25.047,
+     "dur": 1.255
+    },
+    {
+     "id": "hush-warn-4",
+     "kind": "warn",
+     "text": "Zek zekq xexz!",
+     "gloss": "Volume exceeds the permitted level!",
+     "start": 26.553,
+     "dur": 1.155
+    },
+    {
+     "id": "hush-lore-0",
+     "kind": "lore",
+     "text": "Xetxkex xetq xetk zeq xetk qeqk.",
+     "gloss": "A ledger with one line, and the line is blank.",
+     "start": 27.958,
+     "dur": 3.477
+    },
+    {
+     "id": "hush-lore-1",
+     "kind": "lore",
+     "text": "Xexk xez qeqk zeq qeqk zexk.",
+     "gloss": "Before the chord there was nothing, and nothing was tidy.",
+     "start": 31.685,
+     "dur": 2.564
+    },
+    {
+     "id": "hush-lore-2",
+     "kind": "lore",
+     "text": "Xex zek kekx qeqt keqz zez.",
+     "gloss": "Every song ends. We are what is left after.",
+     "start": 34.499,
+     "dur": 2.564
+    },
+    {
+     "id": "hush-lore-3",
+     "kind": "lore",
+     "text": "Qet keqz qezx qet keqz xexq.",
+     "gloss": "Quiet was here first. Quiet will be here last.",
+     "start": 37.314,
+     "dur": 2.619
+    },
+    {
+     "id": "hush-lore-4",
+     "kind": "lore",
+     "text": "Qeqt texz tet qeqt texz tet.",
+     "gloss": "We file the echoes. We file the echoes of echoes.",
+     "start": 40.182,
+     "dur": 2.391
+    },
+    {
+     "id": "hush-trade-0",
+     "kind": "trade",
+     "text": "Xeqt xezt.",
+     "gloss": "Payment is a held breath.",
+     "start": 42.823,
+     "dur": 1.127
+    },
+    {
+     "id": "hush-trade-1",
+     "kind": "trade",
+     "text": "Xeqt qet xekx qet.",
+     "gloss": "Exchange: one silence for one silence.",
+     "start": 44.2,
+     "dur": 1.63
+    },
+    {
+     "id": "hush-trade-2",
+     "kind": "trade",
+     "text": "Xetxkex qet qet qet.",
+     "gloss": "Inventory: quiet, quiet, quiet.",
+     "start": 46.08,
+     "dur": 1.673
+    },
+    {
+     "id": "hush-trade-3",
+     "kind": "trade",
+     "text": "Zek xeqt qeqk zexk.",
+     "gloss": "Your note, for nothing. A fair rate.",
+     "start": 48.003,
+     "dur": 1.469
+    },
+    {
+     "id": "hush-trade-4",
+     "kind": "trade",
+     "text": "Qeqk xeqt qeqk.",
+     "gloss": "Nothing for sale. Nothing on offer.",
+     "start": 49.722,
+     "dur": 1.053
+    },
+    {
+     "id": "hush-decree-0",
+     "kind": "decree",
+     "text": "Zett qext zett qext.",
+     "gloss": "Remain level. Remain still.",
+     "start": 51.026,
+     "dur": 1.47
+    },
+    {
+     "id": "hush-decree-1",
+     "kind": "decree",
+     "text": "Xetq zek texk qeqk.",
+     "gloss": "There is one sound now, and it is none.",
+     "start": 52.745,
+     "dur": 1.651
+    },
+    {
+     "id": "hush-decree-2",
+     "kind": "decree",
+     "text": "Tezk kekx xez kekx.",
+     "gloss": "Name withdrawn. Key withdrawn.",
+     "start": 54.646,
+     "dur": 1.794
+    },
+    {
+     "id": "hush-decree-3",
+     "kind": "decree",
+     "text": "Teqz zek xetq zek.",
+     "gloss": "All notes will be the same note.",
+     "start": 56.69,
+     "dur": 1.619
+    },
+    {
+     "id": "hush-decree-4",
+     "kind": "decree",
+     "text": "Xez xetxkex kekx.",
+     "gloss": "The chord is filed and closed.",
+     "start": 58.56,
+     "dur": 1.934
+    },
+    {
+     "id": "hush-decree-5",
+     "kind": "decree",
+     "text": "Qet zexk qet teqz.",
+     "gloss": "Quiet is correct. Quiet is complete.",
+     "start": 60.743,
+     "dur": 1.423
+    },
+    {
+     "id": "hush-fade-0",
+     "kind": "fade",
+     "text": "Zek qekx.",
+     "gloss": "Something... was tuned.",
+     "start": 62.416,
+     "dur": 0.872
+    },
+    {
+     "id": "hush-fade-1",
+     "kind": "fade",
+     "text": "Qekz zezk tekz zek.",
+     "gloss": "I hear... a second note.",
+     "start": 63.538,
+     "dur": 1.792
+    },
+    {
+     "id": "hush-fade-2",
+     "kind": "fade",
+     "text": "Xeq xeq.",
+     "gloss": "Unfiling. Unfiling.",
+     "start": 65.58,
+     "dur": 1.249
+    },
+    {
+     "id": "hush-fade-3",
+     "kind": "fade",
+     "text": "Qexk teq.",
+     "gloss": "Oh. That was a colour.",
+     "start": 67.08,
+     "dur": 0.825
+    },
+    {
+     "id": "hush-fade-4",
+     "kind": "fade",
+     "text": "Qet ketx.",
+     "gloss": "The quiet is thinning.",
+     "start": 68.155,
+     "dur": 0.967
+    },
+    {
+     "id": "hush-fade-5",
+     "kind": "fade",
+     "text": "Tezt tezt.",
+     "gloss": "Let it ring. Let it ring.",
+     "start": 69.371,
+     "dur": 1.021
+    }
+   ]
+  }
+ }
+}

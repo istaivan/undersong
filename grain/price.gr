@@ -1,0 +1,37 @@
+module Price
+
+// =============================================================================
+// Undersong — what a shopkeeper of the strata asks. (c) 2026 Douglas P. Stoothoff.
+//
+// Grain's job: exact integer arithmetic with no float in sight. Grain's Numbers are exact (and `/` is exact
+// RATIONAL division, so a price would cross the ABI as a heap pointer), so the floor of the division is done by
+// doubling and subtracting, never with `/`.
+//   scarcity = 100 + depth * 6 + rarity * 35     (deeper strata and rarer goods cost more)
+//   haggle   = max(60, 100 - charm * 2)          (a charming cantor talks the price down, never past 60%)
+//   price    = max(1, floor(base * scarcity * haggle / 10000))
+// Numbers cross the ABI tagged ((n << 1) | 1). JS twin: live/src/polyglot.js price. Boot gate: a grid of bases,
+// depths 0..27, charm 0..20, rarity 0..4, equal.
+// =============================================================================
+
+// floor(p / q) for p >= 0, q > 0: take the largest q * 2^k that fits, subtract, repeat
+let rec divDown = (p: Number, q: Number) => {
+  if (p < q) {
+    0
+  } else {
+    let rec grow = (d: Number, k: Number) => if (d + d > p) (d, k) else grow(d + d, k + k)
+    let (d, k) = grow(q, 1)
+    k + divDown(p - d, q)
+  }
+}
+
+let haggleOf = (charm: Number) => {
+  let h = 100 - charm * 2
+  if (h > 60) h else 60
+}
+
+provide let price = (base: Number, depth: Number, charm: Number, rarity: Number) => {
+  let scarcity = 100 + depth * 6 + rarity * 35
+  let p = base * scarcity * haggleOf(charm)
+  // anything under one coin's worth (including a negative product) is one coin
+  if (p < 10000) 1 else divDown(p, 10000)
+}

@@ -1,0 +1,121 @@
+[
+  {
+    "id": "ng-resolving-psaltery",
+    "cat": "instrument",
+    "slot": "instrument",
+    "name": "psaltery of the Resolving Chord",
+    "depth": 12,
+    "value": 1500,
+    "voice": 12,
+    "range": 4,
+    "resists": ["discord"]
+  },
+  {
+    "id": "ng-unblurred-cowl",
+    "cat": "vestment",
+    "slot": "vestment",
+    "name": "cowl of the Unblurred Page",
+    "depth": 13,
+    "value": 1400,
+    "ward": 5,
+    "resists": ["forgetting"]
+  },
+  {
+    "id": "ng-true-left",
+    "cat": "vestment",
+    "slot": "vestment",
+    "name": "gloves of the True Left",
+    "depth": 14,
+    "value": 1500,
+    "ward": 4,
+    "resists": ["mirror"]
+  },
+  {
+    "id": "ng-kept-wick",
+    "cat": "lantern",
+    "slot": "lantern",
+    "name": "lantern of the Kept Wick",
+    "depth": 15,
+    "value": 1700,
+    "light": 9,
+    "resists": ["gutter"]
+  },
+  {
+    "id": "ng-anchored-hood",
+    "cat": "vestment",
+    "slot": "vestment",
+    "name": "hood of the Anchored Foot",
+    "depth": 16,
+    "value": 2100,
+    "ward": 6,
+    "resists": ["drift", "vertigo"]
+  },
+  {
+    "id": "ng-closed-crack",
+    "cat": "ring",
+    "slot": "ring",
+    "name": "ring of the Closed Crack",
+    "depth": 17,
+    "value": 1800,
+    "resists": ["scatter"]
+  },
+  {
+    "id": "ng-spare-breath",
+    "cat": "amulet",
+    "slot": "amulet",
+    "name": "amulet of the Spare Breath",
+    "depth": 18,
+    "value": 1900,
+    "resists": ["static"]
+  },
+  {
+    "id": "ng-light-step",
+    "cat": "vestment",
+    "slot": "vestment",
+    "name": "boots of the Light Step",
+    "depth": 19,
+    "value": 2000,
+    "ward": 5,
+    "resists": ["weariness"]
+  },
+  {
+    "id": "ng-held-verse",
+    "cat": "instrument",
+    "slot": "instrument",
+    "name": "shawm of the Held Verse",
+    "depth": 20,
+    "value": 2600,
+    "voice": 14,
+    "range": 3,
+    "resists": ["unsinging"]
+  },
+  {
+    "id": "ng-unwoken-hall",
+    "cat": "ring",
+    "slot": "ring",
+    "name": "ring of the Unwoken Hall",
+    "depth": 21,
+    "value": 2200,
+    "resists": ["clamour"]
+  },
+  {
+    "id": "ng-second-supper",
+    "cat": "vestment",
+    "slot": "vestment",
+    "name": "stole of the Second Supper",
+    "depth": 22,
+    "value": 2400,
+    "ward": 6,
+    "resists": ["cold"]
+  },
+  {
+    "id": "ng-three-movements",
+    "cat": "vestment",
+    "slot": "vestment",
+    "name": "mantle of the Three Movements",
+    "depth": 24,
+    "value": 4200,
+    "ward": 9,
+    "resists": ["muting", "cold", "discord"]
+  }
+]

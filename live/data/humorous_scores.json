@@ -1,0 +1,37 @@
+{
+  "note": "Four quests read from the shape of humorous music that is public domain in the United States. The task lines are original. No lyric is quoted.",
+  "quests": [
+    {
+      "id": "false-bow",
+      "title": "The Bow That Will Not Sit",
+      "piece": "Joseph Haydn, String Quartet in E-flat major, Op. 33 No. 2, finale (The Joke), published 1782",
+      "whyPublicDomain": "Published in 1782 with the Op. 33 quartets. Haydn died in 1809. The music is public domain in the United States.",
+      "structure": "A rondo presto. The theme is cut into short bows by rests, and any of those rests can be mistaken for the end. The real close is one last fragment, after the room has already started to bow.",
+      "task": "In the east gallery, wait out every silence that pretends to be the end, and bow only after the last two notes."
+    },
+    {
+      "id": "four-keys",
+      "title": "Four Keys, One Breath",
+      "piece": "Wolfgang Amadeus Mozart, Ein musikalischer Spaß, K. 522 (A Musical Joke), 1787",
+      "whyPublicDomain": "Composed in 1787 and published long before 1930. Mozart died in 1791. The music is public domain in the United States.",
+      "structure": "Four movements of a village band playing a little wrong: a bright allegro, a minuet with a clumsy trio, a slow movement that wanders, and a presto whose last chord is split across keys after the first fiddle scrapes a whole-tone run.",
+      "task": "Gather four singers, have each land a different final chord on the same breath, and announce that the close was perfect."
+    },
+    {
+      "id": "one-syllable",
+      "title": "Treaty of One Syllable",
+      "piece": "Duetto buffo di due gatti, issued in 1825 under the name G. Berthold, quilted from tunes of Rossini and C. E. F. Weyse",
+      "whyPublicDomain": "The 1825 edition and its source tunes are nineteenth-century at the latest. Weyse died in 1842 and Rossini in 1868. The music is public domain in the United States.",
+      "structure": "Two voices and no story-words. It opens as a slow, courtly exchange, tightens into overlapping calls, and ends with both voices on the same figure. The whole argument is one animal syllable, shaped by rhythm and by which voice sits on top.",
+      "task": "Stand with one other singer and settle the quarrel with a single repeated call, until both of you land on the same note."
+    },
+    {
+      "id": "one-thump",
+      "title": "The Soft Theme's One Thump",
+      "piece": "Joseph Haydn, Symphony No. 94 in G major, second movement (Surprise), first heard in London in 1792",
+      "whyPublicDomain": "Written in 1791 and first heard in 1792. Haydn died in 1809. The music is public domain in the United States.",
+      "structure": "An andante in variations. A plain theme is stated very softly, one loud chord with drums breaks the hush, and the variations go on as if the hall had only coughed.",
+      "task": "Hum the soft theme in the well-room, sound one bright chord on the second phrase, and finish the rest no louder than a lamp."
+    }
+  ]
+}

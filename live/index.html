@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover" />
+    <title>Undersong</title>
+    <meta name="description" content="A first-person descent through the birth of every tongue: 27 strata built out of music, where you calm the muted by singing in key. Made for thatgamejam #02." />
+    <meta name="theme-color" content="#0b0a14" />
+    <meta name="color-scheme" content="dark" />
+    <!--
+      SELF-CONTAINED BUILD. Nothing is fetched from a CDN: Three.js is vendored under vendor/, every asset is
+      local, and the game boots with the network unplugged. All paths are relative, lowercase and
+      forward-slashed: itch.io serves from Linux and its lookups are case-sensitive.
+    -->
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230b0a14'/%3E%3Crect x='22' y='26' width='20' height='14' fill='%23e8b45a'/%3E%3Crect x='38' y='8' width='4' height='20' fill='%23e8b45a'/%3E%3Cpath d='M10 48h44M10 54h44' stroke='%234fb3a3' stroke-width='2'/%3E%3C/svg%3E" />
+    <script type="importmap">
+      { "imports": { "three": "./vendor/three.js" } }
+    </script>
+    <style>
+      @font-face {
+        font-family: 'Undersong Neume';
+        src: url('assets/fonts/undersong-neume.woff2') format('woff2'), url('assets/fonts/undersong-neume.ttf') format('truetype');
+        font-display: swap;
+      }
+      html, body { margin: 0; padding: 0; width: 100%; height: 100%; background: #0b0a14; overflow: hidden; color: #e9e2cf; }
+      body { touch-action: none; user-select: none; -webkit-user-select: none; }
+      canvas { position: fixed; inset: 0; width: 100vw; height: 100vh; display: block; }
+      #ui { pointer-events: none; }
+      #boot { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; font: 20px Georgia, serif; color: #e8b45a; letter-spacing: 0.08em; background: #0b0a14; z-index: 5; }
+      #fontwarm { position: absolute; left: -9999px; font-family: 'Undersong Neume'; }
+    </style>
+  </head>
+  <body>
+    <canvas id="gl"></canvas>
+    <canvas id="ui"></canvas>
+    <div id="boot">waking…</div>
+    <span id="fontwarm">Undersong</span>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

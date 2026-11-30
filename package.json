@@ -1,0 +1,52 @@
+{
+  "name": "undersong",
+  "version": "0.68.0",
+  "private": true,
+  "type": "module",
+  "description": "Undersong: a thatgamejam #02 entry, made from the theme track by Jason Grace. The playable version is live/src/version.js.",
+  "author": "Douglas P. Stoothoff",
+  "license": "UNLICENSED",
+  "main": "desktop/main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "lines": "python tools/linecount.py",
+    "zip": "python tools/package_zips.py",
+    "dist": "electron-builder --win portable dir",
+    "ship": "python tools/ship_release.py"
+  },
+  "build": {
+    "appId": "com.stoothoff.undersong",
+    "productName": "Undersong",
+    "copyright": "Copyright \u00a9 2026 Douglas P. Stoothoff",
+    "files": [
+      "desktop/**",
+      "live/**",
+      "!live/**/*.ogg",
+      "!live/**/*.mp3",
+      "!live/**/*.wav",
+      "!live/**/*.flac"
+    ],
+    "directories": {
+      "output": "dist-desktop"
+    },
+    "win": {
+      "target": [
+        "portable",
+        "dir"
+      ],
+      "icon": "desktop/icon.png",
+      "requestedExecutionLevel": "asInvoker"
+    },
+    "portable": {
+      "artifactName": "undersong-v${version}-win64.exe"
+    },
+    "asarUnpack": [
+      "**/*.opus",
+      "**/*.wasm"
+    ]
+  },
+  "devDependencies": {
+    "electron": "43.8.4",
+    "electron-builder": "26.18.0"
+  }
+}

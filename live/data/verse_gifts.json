@@ -1,0 +1,82 @@
+[
+  {
+    "id": "cellar-honey",
+    "name": "tincture of cellar honey",
+    "cat": "tincture",
+    "slot": null,
+    "depth": 8,
+    "effect": "A sip that clears the weariness of the descent and lets the shoulders drop."
+  },
+  {
+    "id": "spare-wick",
+    "name": "verse-scroll of the spare wick",
+    "cat": "scroll",
+    "slot": null,
+    "depth": 9,
+    "effect": "For a short while the lamp burns brighter, as if the wick had just been trimmed."
+  },
+  {
+    "id": "market-pace",
+    "name": "ring of the market pace",
+    "cat": "ring",
+    "slot": "ring",
+    "depth": 10,
+    "effect": "While worn, your step quickens, the way a late errand quickens through the town above."
+  },
+  {
+    "id": "second-landing",
+    "name": "tincture of the second landing",
+    "cat": "tincture",
+    "slot": null,
+    "depth": 12,
+    "effect": "A sip that lengthens the next few breaths, enough for a steep stair."
+  },
+  {
+    "id": "open-collar",
+    "name": "amulet of the open collar",
+    "cat": "amulet",
+    "slot": "amulet",
+    "depth": 14,
+    "effect": "While worn, each breath comes a little longer and sits easy in the throat."
+  },
+  {
+    "id": "even-sole",
+    "name": "ring of the even sole",
+    "cat": "ring",
+    "slot": "ring",
+    "depth": 16,
+    "effect": "While worn, your step stays level and sure on the wet copper underfoot."
+  },
+  {
+    "id": "organ-glass",
+    "name": "tuning fork of the organ glass",
+    "cat": "fork",
+    "slot": "instrument",
+    "depth": 17,
+    "effect": "Sounding it brightens the lamp for as long as the glass sings, and the next landing comes clear."
+  },
+  {
+    "id": "kept-threshold",
+    "name": "verse-scroll of the kept threshold",
+    "cat": "scroll",
+    "slot": null,
+    "depth": 18,
+    "effect": "Reciting it keeps a mark on the threshold where you stand, so that step can be found again."
+  },
+  {
+    "id": "shared-pitch",
+    "name": "amulet of the shared pitch",
+    "cat": "amulet",
+    "slot": "amulet",
+    "depth": 20,
+    "effect": "While worn, a note you choose stays as a mark that every tongue under the town can still hear."
+  },
+  {
+    "id": "far-welcome",
+    "name": "tuning fork of the far welcome",
+    "cat": "fork",
+    "slot": "instrument",
+    "depth": 22,
+    "effect": "Sounding it holds one calm note that settles a single person farther down the gallery than your voice reaches."
+  }
+]

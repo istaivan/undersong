@@ -1,0 +1,476 @@
+{
+  "denoiser": null,
+  "exposure": {
+    "clipped": 0.04370225694444444,
+    "coverage": 1.0,
+    "frames": 1,
+    "mean": 0.27177701747581867,
+    "near_black": 0.001171875,
+    "worst_clipped": {
+      "frame": 0,
+      "share": 0.04370225694444444
+    },
+    "worst_near_black": {
+      "frame": 0,
+      "share": 0.001171875
+    }
+  },
+  "fps": 24.0,
+  "frames": [
+    {
+      "camera": "cam",
+      "depth_unit_m": 0.015259021893143654,
+      "exposure": {
+        "clipped": 0.04370225694444444,
+        "coverage": 1.0,
+        "mean": 0.27177701747581867,
+        "near_black": 0.001171875
+      },
+      "index": 0,
+      "time": 0.0
+    }
+  ],
+  "object_ids": [
+    {
+      "name": "cylinder_245",
+      "node_index": 1,
+      "pass_index": 1
+    },
+    {
+      "name": "cylinder_246",
+      "node_index": 2,
+      "pass_index": 2
+    },
+    {
+      "name": "cylinder_247",
+      "node_index": 3,
+      "pass_index": 3
+    },
+    {
+      "name": "cylinder_248",
+      "node_index": 4,
+      "pass_index": 4
+    },
+    {
+      "name": "sphere_249",
+      "node_index": 5,
+      "pass_index": 5
+    },
+    {
+      "name": "torus_250",
+      "node_index": 6,
+      "pass_index": 6
+    },
+    {
+      "name": "torus_251",
+      "node_index": 7,
+      "pass_index": 7
+    },
+    {
+      "name": "lanterns_up",
+      "node_index": 8,
+      "pass_index": 8
+    },
+    {
+      "name": "revolve_252",
+      "node_index": 10,
+      "pass_index": 9
+    },
+    {
+      "name": "sphere_253",
+      "node_index": 11,
+      "pass_index": 10
+    },
+    {
+      "name": "revolve_254",
+      "node_index": 12,
+      "pass_index": 11
+    },
+    {
+      "name": "sphere_255",
+      "node_index": 13,
+      "pass_index": 12
+    },
+    {
+      "name": "capsule_256",
+      "node_index": 14,
+      "pass_index": 13
+    },
+    {
+      "name": "cone_257",
+      "node_index": 15,
+      "pass_index": 14
+    },
+    {
+      "name": "capsule_258",
+      "node_index": 16,
+      "pass_index": 15
+    },
+    {
+      "name": "cone_259",
+      "node_index": 17,
+      "pass_index": 16
+    },
+    {
+      "name": "sphere_260",
+      "node_index": 18,
+      "pass_index": 17
+    },
+    {
+      "name": "box_261",
+      "node_index": 19,
+      "pass_index": 18
+    },
+    {
+      "name": "torus_262",
+      "node_index": 20,
+      "pass_index": 19
+    },
+    {
+      "name": "revolve_263",
+      "node_index": 22,
+      "pass_index": 20
+    },
+    {
+      "name": "sphere_264",
+      "node_index": 23,
+      "pass_index": 21
+    },
+    {
+      "name": "revolve_265",
+      "node_index": 24,
+      "pass_index": 22
+    },
+    {
+      "name": "sphere_266",
+      "node_index": 25,
+      "pass_index": 23
+    },
+    {
+      "name": "capsule_267",
+      "node_index": 26,
+      "pass_index": 24
+    },
+    {
+      "name": "cone_268",
+      "node_index": 27,
+      "pass_index": 25
+    },
+    {
+      "name": "capsule_269",
+      "node_index": 28,
+      "pass_index": 26
+    },
+    {
+      "name": "cone_270",
+      "node_index": 29,
+      "pass_index": 27
+    },
+    {
+      "name": "sphere_271",
+      "node_index": 30,
+      "pass_index": 28
+    },
+    {
+      "name": "box_272",
+      "node_index": 31,
+      "pass_index": 29
+    },
+    {
+      "name": "torus_273",
+      "node_index": 32,
+      "pass_index": 30
+    },
+    {
+      "name": "revolve_274",
+      "node_index": 34,
+      "pass_index": 31
+    },
+    {
+      "name": "sphere_275",
+      "node_index": 35,
+      "pass_index": 32
+    },
+    {
+      "name": "revolve_276",
+      "node_index": 36,
+      "pass_index": 33
+    },
+    {
+      "name": "sphere_277",
+      "node_index": 37,
+      "pass_index": 34
+    },
+    {
+      "name": "capsule_278",
+      "node_index": 38,
+      "pass_index": 35
+    },
+    {
+      "name": "cone_279",
+      "node_index": 39,
+      "pass_index": 36
+    },
+    {
+      "name": "capsule_280",
+      "node_index": 40,
+      "pass_index": 37
+    },
+    {
+      "name": "cone_281",
+      "node_index": 41,
+      "pass_index": 38
+    },
+    {
+      "name": "sphere_282",
+      "node_index": 42,
+      "pass_index": 39
+    },
+    {
+      "name": "box_283",
+      "node_index": 43,
+      "pass_index": 40
+    },
+    {
+      "name": "torus_284",
+      "node_index": 44,
+      "pass_index": 41
+    },
+    {
+      "name": "revolve_285",
+      "node_index": 46,
+      "pass_index": 42
+    },
+    {
+      "name": "sphere_286",
+      "node_index": 47,
+      "pass_index": 43
+    },
+    {
+      "name": "revolve_287",
+      "node_index": 48,
+      "pass_index": 44
+    },
+    {
+      "name": "sphere_288",
+      "node_index": 49,
+      "pass_index": 45
+    },
+    {
+      "name": "capsule_289",
+      "node_index": 50,
+      "pass_index": 46
+    },
+    {
+      "name": "cone_290",
+      "node_index": 51,
+      "pass_index": 47
+    },
+    {
+      "name": "capsule_291",
+      "node_index": 52,
+      "pass_index": 48
+    },
+    {
+      "name": "cone_292",
+      "node_index": 53,
+      "pass_index": 49
+    },
+    {
+      "name": "sphere_293",
+      "node_index": 54,
+      "pass_index": 50
+    },
+    {
+      "name": "box_294",
+      "node_index": 55,
+      "pass_index": 51
+    },
+    {
+      "name": "torus_295",
+      "node_index": 56,
+      "pass_index": 52
+    },
+    {
+      "name": "revolve_296",
+      "node_index": 58,
+      "pass_index": 53
+    },
+    {
+      "name": "sphere_297",
+      "node_index": 59,
+      "pass_index": 54
+    },
+    {
+      "name": "revolve_298",
+      "node_index": 60,
+      "pass_index": 55
+    },
+    {
+      "name": "sphere_299",
+      "node_index": 61,
+      "pass_index": 56
+    },
+    {
+      "name": "capsule_300",
+      "node_index": 62,
+      "pass_index": 57
+    },
+    {
+      "name": "cone_301",
+      "node_index": 63,
+      "pass_index": 58
+    },
+    {
+      "name": "capsule_302",
+      "node_index": 64,
+      "pass_index": 59
+    },
+    {
+      "name": "cone_303",
+      "node_index": 65,
+      "pass_index": 60
+    },
+    {
+      "name": "sphere_304",
+      "node_index": 66,
+      "pass_index": 61
+    },
+    {
+      "name": "box_305",
+      "node_index": 67,
+      "pass_index": 62
+    },
+    {
+      "name": "torus_306",
+      "node_index": 68,
+      "pass_index": 63
+    },
+    {
+      "name": "revolve_307",
+      "node_index": 70,
+      "pass_index": 64
+    },
+    {
+      "name": "sphere_308",
+      "node_index": 71,
+      "pass_index": 65
+    },
+    {
+      "name": "revolve_309",
+      "node_index": 72,
+      "pass_index": 66
+    },
+    {
+      "name": "sphere_310",
+      "node_index": 73,
+      "pass_index": 67
+    },
+    {
+      "name": "capsule_311",
+      "node_index": 74,
+      "pass_index": 68
+    },
+    {
+      "name": "cone_312",
+      "node_index": 75,
+      "pass_index": 69
+    },
+    {
+      "name": "capsule_313",
+      "node_index": 76,
+      "pass_index": 70
+    },
+    {
+      "name": "cone_314",
+      "node_index": 77,
+      "pass_index": 71
+    },
+    {
+      "name": "sphere_315",
+      "node_index": 78,
+      "pass_index": 72
+    },
+    {
+      "name": "box_316",
+      "node_index": 79,
+      "pass_index": 73
+    },
+    {
+      "name": "torus_317",
+      "node_index": 80,
+      "pass_index": 74
+    },
+    {
+      "name": "revolve_318",
+      "node_index": 82,
+      "pass_index": 75
+    },
+    {
+      "name": "sphere_319",
+      "node_index": 83,
+      "pass_index": 76
+    },
+    {
+      "name": "revolve_320",
+      "node_index": 84,
+      "pass_index": 77
+    },
+    {
+      "name": "sphere_321",
+      "node_index": 85,
+      "pass_index": 78
+    },
+    {
+      "name": "capsule_322",
+      "node_index": 86,
+      "pass_index": 79
+    },
+    {
+      "name": "cone_323",
+      "node_index": 87,
+      "pass_index": 80
+    },
+    {
+      "name": "capsule_324",
+      "node_index": 88,
+      "pass_index": 81
+    },
+    {
+      "name": "cone_325",
+      "node_index": 89,
+      "pass_index": 82
+    },
+    {
+      "name": "sphere_326",
+      "node_index": 90,
+      "pass_index": 83
+    },
+    {
+      "name": "box_327",
+      "node_index": 91,
+      "pass_index": 84
+    },
+    {
+      "name": "torus_328",
+      "node_index": 92,
+      "pass_index": 85
+    }
+  ],
+  "profile": {
+    "level": 3,
+    "name": "std/previs",
+    "version": 1
+  },
+  "settings": {
+    "denoiser": null,
+    "integrator": "path",
+    "previs": true,
+    "reconstruct": false,
+    "samples": 4,
+    "seed": 0,
+    "subsurface_method": "random_walk"
+  },
+  "version": 1,
+  "warnings": []
+}

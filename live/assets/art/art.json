@@ -1,0 +1,155 @@
+{
+ "game": "Undersong",
+ "version": "0.50",
+ "folder": "live/assets/art",
+ "files": [
+  {
+   "file": "fig_beast.png",
+   "w": 1536,
+   "h": 256,
+   "kind": "figure strip (8 directions)",
+   "worldH": 2.2,
+   "cells": 8
+  },
+  {
+   "file": "fig_construct.png",
+   "w": 1536,
+   "h": 256,
+   "kind": "figure strip (8 directions)",
+   "worldH": 2.95,
+   "cells": 8
+  },
+  {
+   "file": "fig_robed.png",
+   "w": 1536,
+   "h": 256,
+   "kind": "figure strip (8 directions)",
+   "worldH": 2.25,
+   "cells": 8
+  },
+  {
+   "file": "fig_winged.png",
+   "w": 1536,
+   "h": 256,
+   "kind": "figure strip (8 directions)",
+   "worldH": 2.6,
+   "cells": 8
+  },
+  {
+   "file": "plate_01.webp",
+   "w": 1280,
+   "h": 720,
+   "kind": "splash plate",
+   "subject": "First Choir"
+  },
+  {
+   "file": "plate_02.webp",
+   "w": 1280,
+   "h": 720,
+   "kind": "splash plate",
+   "subject": "Breaking"
+  },
+  {
+   "file": "plate_03.webp",
+   "w": 1280,
+   "h": 720,
+   "kind": "splash plate",
+   "subject": "Tongues"
+  },
+  {
+   "file": "plate_04.webp",
+   "w": 1280,
+   "h": 720,
+   "kind": "splash plate",
+   "subject": "Town at dusk"
+  },
+  {
+   "file": "plate_05.webp",
+   "w": 1280,
+   "h": 720,
+   "kind": "splash plate",
+   "subject": "Strata cutaway"
+  },
+  {
+   "file": "plate_06.webp",
+   "w": 1280,
+   "h": 720,
+   "kind": "splash plate",
+   "subject": "Hush"
+  },
+  {
+   "file": "plate_07.webp",
+   "w": 1280,
+   "h": 720,
+   "kind": "splash plate",
+   "subject": "Lantern-Cantor"
+  },
+  {
+   "file": "plate_08.webp",
+   "w": 1280,
+   "h": 720,
+   "kind": "splash plate",
+   "subject": "Last Cadence"
+  },
+  {
+   "file": "tex_hearth_ceil.webp",
+   "w": 1024,
+   "h": 256,
+   "kind": "texture strip"
+  },
+  {
+   "file": "tex_hearth_floor.webp",
+   "w": 1024,
+   "h": 256,
+   "kind": "texture strip"
+  },
+  {
+   "file": "tex_hearth_wall.webp",
+   "w": 1024,
+   "h": 256,
+   "kind": "texture strip"
+  },
+  {
+   "file": "tex_signal_ceil.webp",
+   "w": 1024,
+   "h": 256,
+   "kind": "texture strip"
+  },
+  {
+   "file": "tex_signal_floor.webp",
+   "w": 1024,
+   "h": 256,
+   "kind": "texture strip"
+  },
+  {
+   "file": "tex_signal_wall.webp",
+   "w": 1024,
+   "h": 256,
+   "kind": "texture strip"
+  },
+  {
+   "file": "tex_verdigris_ceil.webp",
+   "w": 1024,
+   "h": 256,
+   "kind": "texture strip"
+  },
+  {
+   "file": "tex_verdigris_floor.webp",
+   "w": 1024,
+   "h": 256,
+   "kind": "texture strip"
+  },
+  {
+   "file": "tex_verdigris_wall.webp",
+   "w": 1024,
+   "h": 256,
+   "kind": "texture strip"
+  },
+  {
+   "file": "title_backdrop.webp",
+   "w": 1920,
+   "h": 1080,
+   "kind": "title backdrop"
+  }
+ ]
+}

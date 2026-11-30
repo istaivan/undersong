@@ -1,0 +1,578 @@
+{
+ "version": 2,
+ "nodes": [
+  {
+   "type": "light",
+   "name": "world",
+   "shape": "environment",
+   "color": [
+    0.02,
+    0.018,
+    0.04
+   ],
+   "energy": 0.6
+  },
+  {
+   "type": "light",
+   "name": "key",
+   "shape": "point",
+   "translation": [
+    0,
+    3.2,
+    1.4
+   ],
+   "energy": 280,
+   "color": [
+    1.0,
+    0.78,
+    0.45
+   ],
+   "radius": 1.2
+  },
+  {
+   "type": "light",
+   "name": "seam",
+   "shape": "point",
+   "translation": [
+    0,
+    1.4,
+    -2.2
+   ],
+   "energy": 160,
+   "color": [
+    0.95,
+    0.35,
+    0.55
+   ],
+   "radius": 0.6
+  },
+  {
+   "type": "light",
+   "name": "fill",
+   "shape": "point",
+   "translation": [
+    -2.2,
+    2.4,
+    0.4
+   ],
+   "energy": 70,
+   "color": [
+    0.35,
+    0.85,
+    0.75
+   ],
+   "radius": 0.8
+  },
+  {
+   "type": "mesh",
+   "name": "floor",
+   "geometry": {
+    "std": "box",
+    "size": [
+     8,
+     0.2,
+     6
+    ]
+   },
+   "materials": [
+    {
+     "inputs": {
+      "base_color": [
+       0.08,
+       0.07,
+       0.09
+      ],
+      "specular_roughness": 0.85,
+      "base_metalness": 0.0,
+      "specular_weight": 0.2
+     }
+    }
+   ],
+   "translation": [
+    0,
+    -0.1,
+    -1
+   ]
+  },
+  {
+   "type": "mesh",
+   "name": "door_l",
+   "geometry": {
+    "std": "box",
+    "size": [
+     1.15,
+     3.2,
+     0.16
+    ]
+   },
+   "materials": [
+    {
+     "inputs": {
+      "base_color": [
+       0.04,
+       0.012,
+       0.028
+      ],
+      "specular_roughness": 0.55,
+      "base_metalness": 0.15,
+      "specular_weight": 0.35,
+      "emission_color": [
+       0.7454,
+       0.0513,
+       0.2542
+      ],
+      "emission_luminance": 0.6
+     }
+    }
+   ],
+   "translation": [
+    -0.62,
+    1.6,
+    -2.2
+   ]
+  },
+  {
+   "type": "mesh",
+   "name": "door_r",
+   "geometry": {
+    "std": "box",
+    "size": [
+     1.15,
+     3.2,
+     0.16
+    ]
+   },
+   "materials": [
+    {
+     "inputs": {
+      "base_color": [
+       0.04,
+       0.012,
+       0.028
+      ],
+      "specular_roughness": 0.55,
+      "base_metalness": 0.15,
+      "specular_weight": 0.35,
+      "emission_color": [
+       0.7454,
+       0.0513,
+       0.2542
+      ],
+      "emission_luminance": 0.6
+     }
+    }
+   ],
+   "translation": [
+    0.62,
+    1.6,
+    -2.2
+   ]
+  },
+  {
+   "type": "mesh",
+   "name": "stair",
+   "geometry": {
+    "std": "torus",
+    "radius": 0.85,
+    "tube": 0.07,
+    "segments": 64,
+    "rings": 12
+   },
+   "materials": [
+    {
+     "inputs": {
+      "base_color": [
+       0.807,
+       0.4564,
+       0.1022
+      ],
+      "specular_roughness": 0.35,
+      "base_metalness": 0.4,
+      "specular_weight": 0.6,
+      "emission_color": [
+       0.807,
+       0.4564,
+       0.1022
+      ],
+      "emission_luminance": 4.0
+     }
+    }
+   ],
+   "translation": [
+    0,
+    0.08,
+    -0.4
+   ],
+   "rotation": {
+    "euler": [
+     1.5707963267948966,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "type": "mesh",
+   "name": "hush",
+   "geometry": {
+    "std": "sphere",
+    "radius": 0.42,
+    "segments": 24,
+    "rings": 16
+   },
+   "materials": [
+    {
+     "inputs": {
+      "base_color": [
+       0.02,
+       0.01,
+       0.03
+      ],
+      "specular_roughness": 0.4,
+      "base_metalness": 0.0,
+      "specular_weight": 0.5,
+      "emission_color": [
+       0.7454,
+       0.0513,
+       0.2542
+      ],
+      "emission_luminance": 6.0
+     }
+    }
+   ],
+   "translation": [
+    0,
+    1.7,
+    -2.05
+   ]
+  },
+  {
+   "type": "mesh",
+   "name": "title",
+   "geometry": {
+    "std": "text",
+    "body": "the last cadence",
+    "font": "../../../live/assets/fonts/undersong-neume.ttf",
+    "size": 0.34,
+    "extrude": 0.025,
+    "bevel_depth": 0.006,
+    "bevel_resolution": 1,
+    "align_x": "center",
+    "align_y": "center"
+   },
+   "materials": [
+    {
+     "inputs": {
+      "base_color": [
+       0.8148,
+       0.7605,
+       0.624
+      ],
+      "specular_roughness": 0.4,
+      "base_metalness": 0.0,
+      "specular_weight": 0.45,
+      "emission_color": [
+       0.807,
+       0.4564,
+       0.1022
+      ],
+      "emission_luminance": 0.4
+     }
+    }
+   ],
+   "translation": [
+    0,
+    2.55,
+    -1.6
+   ]
+  },
+  {
+   "type": "camera",
+   "name": "cam",
+   "translation": [
+    0.2,
+    1.7,
+    4.6
+   ],
+   "target": "aim",
+   "material": {
+    "program": "std/camera",
+    "inputs": {
+     "lens": 32
+    }
+   }
+  },
+  {
+   "type": "mesh",
+   "name": "aim",
+   "geometry": {
+    "std": "box",
+    "size": [
+     0.05,
+     0.05,
+     0.05
+    ]
+   },
+   "materials": [
+    {
+     "inputs": {
+      "base_color": [
+       0.0033,
+       0.003,
+       0.007
+      ],
+      "specular_roughness": 0.7,
+      "base_metalness": 0.0,
+      "specular_weight": 0.5,
+      "geometry_opacity": 0.0
+     }
+    }
+   ],
+   "translation": [
+    0,
+    1.2,
+    -2.4
+   ]
+  }
+ ],
+ "animation": [
+  {
+   "tracks": [
+    {
+     "path": [
+      "nodes",
+      "cam",
+      "translation"
+     ],
+     "keys": [
+      [
+       0,
+       [
+        0.35,
+        1.85,
+        5.1
+       ]
+      ],
+      [
+       1.5,
+       [
+        0.1,
+        1.55,
+        4.2
+       ]
+      ],
+      [
+       3,
+       [
+        0.0,
+        1.35,
+        3.35
+       ]
+      ]
+     ]
+    },
+    {
+     "path": [
+      "nodes",
+      "aim",
+      "translation"
+     ],
+     "keys": [
+      [
+       0,
+       [
+        0,
+        1.45,
+        -2.2
+       ]
+      ],
+      [
+       3,
+       [
+        0,
+        1.15,
+        -1.2
+       ]
+      ]
+     ]
+    },
+    {
+     "path": [
+      "nodes",
+      "door_l",
+      "translation"
+     ],
+     "keys": [
+      [
+       0,
+       [
+        -0.62,
+        1.6,
+        -2.2
+       ]
+      ],
+      [
+       1.2,
+       [
+        -1.15,
+        1.6,
+        -2.2
+       ]
+      ],
+      [
+       3,
+       [
+        -2.05,
+        1.6,
+        -2.2
+       ]
+      ]
+     ]
+    },
+    {
+     "path": [
+      "nodes",
+      "door_r",
+      "translation"
+     ],
+     "keys": [
+      [
+       0,
+       [
+        0.62,
+        1.6,
+        -2.2
+       ]
+      ],
+      [
+       1.2,
+       [
+        1.15,
+        1.6,
+        -2.2
+       ]
+      ],
+      [
+       3,
+       [
+        2.05,
+        1.6,
+        -2.2
+       ]
+      ]
+     ]
+    },
+    {
+     "path": [
+      "nodes",
+      "hush",
+      "translation"
+     ],
+     "keys": [
+      [
+       0,
+       [
+        0,
+        1.7,
+        -2.05
+       ]
+      ],
+      [
+       1.6,
+       [
+        0,
+        2.3,
+        -2.05
+       ]
+      ],
+      [
+       3,
+       [
+        0,
+        3.4,
+        -2.05
+       ]
+      ]
+     ]
+    },
+    {
+     "path": [
+      "nodes",
+      "hush",
+      "scale"
+     ],
+     "keys": [
+      [
+       0,
+       [
+        1,
+        1,
+        1
+       ]
+      ],
+      [
+       1.6,
+       [
+        0.45,
+        1.4,
+        0.45
+       ]
+      ],
+      [
+       3,
+       [
+        0.02,
+        0.02,
+        0.02
+       ]
+      ]
+     ]
+    },
+    {
+     "path": [
+      "nodes",
+      "stair",
+      "translation"
+     ],
+     "keys": [
+      [
+       0,
+       [
+        0,
+        0.06,
+        -0.4
+       ]
+      ],
+      [
+       3,
+       [
+        0,
+        0.22,
+        0.15
+       ]
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "render": {
+  "resolution": [
+   960,
+   540
+  ],
+  "fps": 8,
+  "duration": 3.0,
+  "background": [
+   0.012,
+   0.01,
+   0.028
+  ],
+  "display": {
+   "program": "std/agx",
+   "inputs": {
+    "exposure": 0.05
+   }
+  }
+ }
+}

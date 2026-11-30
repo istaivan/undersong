@@ -1,0 +1,462 @@
+{
+ "version": 2,
+ "nodes": [
+  {
+   "type": "light",
+   "name": "world",
+   "shape": "environment",
+   "color": [
+    0.03,
+    0.025,
+    0.05
+   ],
+   "energy": 0.8
+  },
+  {
+   "type": "light",
+   "name": "soft",
+   "shape": "rectangle",
+   "translation": [
+    0,
+    0.4,
+    3.2
+   ],
+   "energy": 90,
+   "color": [
+    1,
+    0.94,
+    0.82
+   ],
+   "target": [
+    0,
+    0.2,
+    0
+   ],
+   "size": 4.0
+  },
+  {
+   "type": "mesh",
+   "name": "roll",
+   "geometry": {
+    "std": "box",
+    "size": [
+     0.02,
+     0.02,
+     0.02
+    ]
+   },
+   "materials": [
+    {
+     "inputs": {
+      "base_color": [
+       0.0033,
+       0.003,
+       0.007
+      ],
+      "specular_roughness": 0.7,
+      "base_metalness": 0.0,
+      "specular_weight": 0.5,
+      "geometry_opacity": 0.0
+     }
+    }
+   ],
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "children": [
+    {
+     "type": "mesh",
+     "name": "line0",
+     "geometry": {
+      "std": "text",
+      "body": "The Last Cadence",
+      "font": "../../../live/assets/fonts/undersong-neume.ttf",
+      "size": 0.42,
+      "extrude": 0.03,
+      "bevel_depth": 0.008,
+      "bevel_resolution": 1,
+      "align_x": "center",
+      "align_y": "center"
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.807,
+         0.4564,
+         0.1022
+        ],
+        "specular_roughness": 0.45,
+        "base_metalness": 0.05,
+        "specular_weight": 0.4,
+        "emission_color": [
+         0.807,
+         0.4564,
+         0.1022
+        ],
+        "emission_luminance": 2.4
+       }
+      }
+     ],
+     "translation": [
+      0,
+      1.6,
+      0
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "line1",
+     "geometry": {
+      "std": "text",
+      "body": "Douglas P. Stoothoff",
+      "font": "../../../live/assets/fonts/undersong-neume.ttf",
+      "size": 0.28,
+      "extrude": 0.03,
+      "bevel_depth": 0.008,
+      "bevel_resolution": 1,
+      "align_x": "center",
+      "align_y": "center"
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.8148,
+         0.7605,
+         0.624
+        ],
+        "specular_roughness": 0.45,
+        "base_metalness": 0.05,
+        "specular_weight": 0.4,
+        "emission_color": [
+         0.8148,
+         0.7605,
+         0.624
+        ],
+        "emission_luminance": 1.1
+       }
+      }
+     ],
+     "translation": [
+      0,
+      0.9800000000000001,
+      0
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "line2",
+     "geometry": {
+      "std": "text",
+      "body": "design, direction, and the music",
+      "font": "../../../live/assets/fonts/undersong-neume.ttf",
+      "size": 0.16,
+      "extrude": 0.03,
+      "bevel_depth": 0.008,
+      "bevel_resolution": 1,
+      "align_x": "center",
+      "align_y": "center"
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.0782,
+         0.4508,
+         0.3663
+        ],
+        "specular_roughness": 0.45,
+        "base_metalness": 0.05,
+        "specular_weight": 0.4,
+        "emission_color": [
+         0.0782,
+         0.4508,
+         0.3663
+        ],
+        "emission_luminance": 0.7
+       }
+      }
+     ],
+     "translation": [
+      0,
+      0.3600000000000001,
+      0
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "line3",
+     "geometry": {
+      "std": "text",
+      "body": "Jason Grace",
+      "font": "../../../live/assets/fonts/undersong-neume.ttf",
+      "size": 0.26,
+      "extrude": 0.03,
+      "bevel_depth": 0.008,
+      "bevel_resolution": 1,
+      "align_x": "center",
+      "align_y": "center"
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.8148,
+         0.7605,
+         0.624
+        ],
+        "specular_roughness": 0.45,
+        "base_metalness": 0.05,
+        "specular_weight": 0.4,
+        "emission_color": [
+         0.8148,
+         0.7605,
+         0.624
+        ],
+        "emission_luminance": 1.1
+       }
+      }
+     ],
+     "translation": [
+      0,
+      -0.05999999999999989,
+      0
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "line4",
+     "geometry": {
+      "std": "text",
+      "body": "the jam theme, played whole",
+      "font": "../../../live/assets/fonts/undersong-neume.ttf",
+      "size": 0.16,
+      "extrude": 0.03,
+      "bevel_depth": 0.008,
+      "bevel_resolution": 1,
+      "align_x": "center",
+      "align_y": "center"
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.0782,
+         0.4508,
+         0.3663
+        ],
+        "specular_roughness": 0.45,
+        "base_metalness": 0.05,
+        "specular_weight": 0.4,
+        "emission_color": [
+         0.0782,
+         0.4508,
+         0.3663
+        ],
+        "emission_luminance": 0.7
+       }
+      }
+     ],
+     "translation": [
+      0,
+      -0.6799999999999999,
+      0
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "line5",
+     "geometry": {
+      "std": "text",
+      "body": "thatgamejam #02",
+      "font": "../../../live/assets/fonts/undersong-neume.ttf",
+      "size": 0.24,
+      "extrude": 0.03,
+      "bevel_depth": 0.008,
+      "bevel_resolution": 1,
+      "align_x": "center",
+      "align_y": "center"
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.807,
+         0.4564,
+         0.1022
+        ],
+        "specular_roughness": 0.45,
+        "base_metalness": 0.05,
+        "specular_weight": 0.4,
+        "emission_color": [
+         0.807,
+         0.4564,
+         0.1022
+        ],
+        "emission_luminance": 1.3
+       }
+      }
+     ],
+     "translation": [
+      0,
+      -1.0999999999999999,
+      0
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "line6",
+     "geometry": {
+      "std": "text",
+      "body": "hosted by thatgamecompany",
+      "font": "../../../live/assets/fonts/undersong-neume.ttf",
+      "size": 0.16,
+      "extrude": 0.03,
+      "bevel_depth": 0.008,
+      "bevel_resolution": 1,
+      "align_x": "center",
+      "align_y": "center"
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.0782,
+         0.4508,
+         0.3663
+        ],
+        "specular_roughness": 0.45,
+        "base_metalness": 0.05,
+        "specular_weight": 0.4,
+        "emission_color": [
+         0.0782,
+         0.4508,
+         0.3663
+        ],
+        "emission_luminance": 0.7
+       }
+      }
+     ],
+     "translation": [
+      0,
+      -1.7199999999999998,
+      0
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "line7",
+     "geometry": {
+      "std": "text",
+      "body": "the Undersong resolves",
+      "font": "../../../live/assets/fonts/undersong-neume.ttf",
+      "size": 0.22,
+      "extrude": 0.03,
+      "bevel_depth": 0.008,
+      "bevel_resolution": 1,
+      "align_x": "center",
+      "align_y": "center"
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.8148,
+         0.7605,
+         0.624
+        ],
+        "specular_roughness": 0.45,
+        "base_metalness": 0.05,
+        "specular_weight": 0.4,
+        "emission_color": [
+         0.8148,
+         0.7605,
+         0.624
+        ],
+        "emission_luminance": 1.4
+       }
+      }
+     ],
+     "translation": [
+      0,
+      -2.1399999999999997,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "type": "camera",
+   "name": "cam",
+   "translation": [
+    0,
+    0.15,
+    5.4
+   ],
+   "target": [
+    0,
+    0.15,
+    0
+   ],
+   "material": {
+    "program": "std/camera",
+    "inputs": {
+     "lens": 42
+    }
+   }
+  }
+ ],
+ "animation": [
+  {
+   "tracks": [
+    {
+     "path": [
+      "nodes",
+      "roll",
+      "translation"
+     ],
+     "keys": [
+      [
+       0,
+       [
+        0,
+        -1.35,
+        0
+       ]
+      ],
+      [
+       4,
+       [
+        0,
+        3.15,
+        0
+       ]
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "render": {
+  "resolution": [
+   960,
+   540
+  ],
+  "fps": 8,
+  "duration": 4.0,
+  "background": [
+   0.015,
+   0.012,
+   0.03
+  ],
+  "display": {
+   "program": "std/agx",
+   "inputs": {
+    "exposure": -0.15
+   }
+  }
+ }
+}

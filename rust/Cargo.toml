@@ -1,0 +1,15 @@
+[package]
+name = "undersong_fov"
+version = "0.1.0"
+edition = "2021"
+description = "Undersong: what the Lantern-Cantor can see (polyitch Rust module, wasm32-unknown-unknown, no wasm-bindgen)"
+
+[lib]
+crate-type = ["cdylib"]
+path = "src/lib.rs"
+
+[profile.release]
+opt-level = "s"
+lto = true
+panic = "abort"
+codegen-units = 1

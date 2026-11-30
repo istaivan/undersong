@@ -1,0 +1,7141 @@
+{
+ "version": 2,
+ "nodes": [
+  {
+   "type": "light",
+   "name": "world",
+   "shape": "environment",
+   "color": [
+    0.012,
+    0.012,
+    0.028
+   ],
+   "energy": 1.0
+  },
+  {
+   "type": "mesh",
+   "name": "cylinder_50",
+   "geometry": {
+    "std": "cylinder",
+    "radius": 16,
+    "height": 0.4,
+    "segments": 48
+   },
+   "materials": [
+    {
+     "inputs": {
+      "base_color": [
+       0.05,
+       0.05,
+       0.07
+      ],
+      "specular_roughness": 0.5,
+      "base_metalness": 0.0,
+      "specular_weight": 0.4
+     }
+    }
+   ],
+   "translation": [
+    0,
+    -0.2,
+    0
+   ]
+  },
+  {
+   "type": "mesh",
+   "name": "box_51",
+   "geometry": {
+    "std": "box",
+    "size": [
+     30,
+     14,
+     1.0
+    ]
+   },
+   "materials": [
+    {
+     "inputs": {
+      "base_color": [
+       0.04,
+       0.04,
+       0.06
+      ],
+      "specular_roughness": 0.7,
+      "base_metalness": 0.0,
+      "specular_weight": 0.3
+     }
+    }
+   ],
+   "translation": [
+    0,
+    7,
+    -7
+   ]
+  },
+  {
+   "type": "mesh",
+   "name": "box_52",
+   "geometry": {
+    "std": "box",
+    "size": [
+     28,
+     0.09,
+     0.06
+    ]
+   },
+   "materials": [
+    {
+     "inputs": {
+      "base_color": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "specular_roughness": 1.0,
+      "base_metalness": 0.0,
+      "specular_weight": 0.0,
+      "emission_color": [
+       0.7454,
+       0.0513,
+       0.2542
+      ],
+      "emission_luminance": 20.0
+     }
+    }
+   ],
+   "translation": [
+    0,
+    9.5,
+    -6.4
+   ]
+  },
+  {
+   "type": "mesh",
+   "name": "box_53",
+   "geometry": {
+    "std": "box",
+    "size": [
+     28,
+     0.09,
+     0.06
+    ]
+   },
+   "materials": [
+    {
+     "inputs": {
+      "base_color": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "specular_roughness": 1.0,
+      "base_metalness": 0.0,
+      "specular_weight": 0.0,
+      "emission_color": [
+       0.0497,
+       0.6724,
+       0.7913
+      ],
+      "emission_luminance": 12.0
+     }
+    }
+   ],
+   "translation": [
+    0,
+    7.5,
+    -6.4
+   ]
+  },
+  {
+   "type": "mesh",
+   "name": "box_54",
+   "geometry": {
+    "std": "box",
+    "size": [
+     28,
+     0.09,
+     0.06
+    ]
+   },
+   "materials": [
+    {
+     "inputs": {
+      "base_color": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "specular_roughness": 1.0,
+      "base_metalness": 0.0,
+      "specular_weight": 0.0,
+      "emission_color": [
+       0.7454,
+       0.0513,
+       0.2542
+      ],
+      "emission_luminance": 16.0
+     }
+    }
+   ],
+   "translation": [
+    0,
+    5.5,
+    -6.4
+   ]
+  },
+  {
+   "type": "mesh",
+   "name": "box_55",
+   "geometry": {
+    "std": "box",
+    "size": [
+     28,
+     0.09,
+     0.06
+    ]
+   },
+   "materials": [
+    {
+     "inputs": {
+      "base_color": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "specular_roughness": 1.0,
+      "base_metalness": 0.0,
+      "specular_weight": 0.0,
+      "emission_color": [
+       0.7454,
+       0.0513,
+       0.2542
+      ],
+      "emission_luminance": 10.0
+     }
+    }
+   ],
+   "translation": [
+    0,
+    3.5,
+    -6.4
+   ]
+  },
+  {
+   "type": "mesh",
+   "name": "box_56",
+   "geometry": {
+    "std": "box",
+    "size": [
+     0.09,
+     10,
+     0.06
+    ]
+   },
+   "materials": [
+    {
+     "inputs": {
+      "base_color": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "specular_roughness": 1.0,
+      "base_metalness": 0.0,
+      "specular_weight": 0.0,
+      "emission_color": [
+       0.7454,
+       0.0513,
+       0.2542
+      ],
+      "emission_luminance": 8.0
+     }
+    }
+   ],
+   "translation": [
+    -10,
+    6.5,
+    -6.4
+   ]
+  },
+  {
+   "type": "mesh",
+   "name": "box_57",
+   "geometry": {
+    "std": "box",
+    "size": [
+     0.09,
+     10,
+     0.06
+    ]
+   },
+   "materials": [
+    {
+     "inputs": {
+      "base_color": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "specular_roughness": 1.0,
+      "base_metalness": 0.0,
+      "specular_weight": 0.0,
+      "emission_color": [
+       0.7454,
+       0.0513,
+       0.2542
+      ],
+      "emission_luminance": 8.0
+     }
+    }
+   ],
+   "translation": [
+    -6,
+    6.5,
+    -6.4
+   ]
+  },
+  {
+   "type": "mesh",
+   "name": "box_58",
+   "geometry": {
+    "std": "box",
+    "size": [
+     0.09,
+     10,
+     0.06
+    ]
+   },
+   "materials": [
+    {
+     "inputs": {
+      "base_color": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "specular_roughness": 1.0,
+      "base_metalness": 0.0,
+      "specular_weight": 0.0,
+      "emission_color": [
+       0.7454,
+       0.0513,
+       0.2542
+      ],
+      "emission_luminance": 8.0
+     }
+    }
+   ],
+   "translation": [
+    -2,
+    6.5,
+    -6.4
+   ]
+  },
+  {
+   "type": "mesh",
+   "name": "box_59",
+   "geometry": {
+    "std": "box",
+    "size": [
+     0.09,
+     10,
+     0.06
+    ]
+   },
+   "materials": [
+    {
+     "inputs": {
+      "base_color": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "specular_roughness": 1.0,
+      "base_metalness": 0.0,
+      "specular_weight": 0.0,
+      "emission_color": [
+       0.7454,
+       0.0513,
+       0.2542
+      ],
+      "emission_luminance": 8.0
+     }
+    }
+   ],
+   "translation": [
+    2,
+    6.5,
+    -6.4
+   ]
+  },
+  {
+   "type": "mesh",
+   "name": "box_60",
+   "geometry": {
+    "std": "box",
+    "size": [
+     0.09,
+     10,
+     0.06
+    ]
+   },
+   "materials": [
+    {
+     "inputs": {
+      "base_color": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "specular_roughness": 1.0,
+      "base_metalness": 0.0,
+      "specular_weight": 0.0,
+      "emission_color": [
+       0.7454,
+       0.0513,
+       0.2542
+      ],
+      "emission_luminance": 8.0
+     }
+    }
+   ],
+   "translation": [
+    6,
+    6.5,
+    -6.4
+   ]
+  },
+  {
+   "type": "mesh",
+   "name": "box_61",
+   "geometry": {
+    "std": "box",
+    "size": [
+     0.09,
+     10,
+     0.06
+    ]
+   },
+   "materials": [
+    {
+     "inputs": {
+      "base_color": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "specular_roughness": 1.0,
+      "base_metalness": 0.0,
+      "specular_weight": 0.0,
+      "emission_color": [
+       0.7454,
+       0.0513,
+       0.2542
+      ],
+      "emission_luminance": 8.0
+     }
+    }
+   ],
+   "translation": [
+    10,
+    6.5,
+    -6.4
+   ]
+  },
+  {
+   "type": "node",
+   "name": "hush_f0",
+   "translation": [
+    -6.0,
+    0,
+    0.5
+   ],
+   "rotation": {
+    "euler": [
+     0,
+     0.24,
+     0
+    ]
+   },
+   "scale": [
+    1.15,
+    1.15,
+    1.15
+   ],
+   "children": [
+    {
+     "type": "mesh",
+     "name": "cone_62",
+     "geometry": {
+      "std": "cone",
+      "radius": 0.55,
+      "height": 1.45,
+      "segments": 4
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0,
+      0.72,
+      0
+     ],
+     "rotation": {
+      "euler": [
+       0,
+       0.7853981633974483,
+       0
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "box_63",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.5,
+       0.75,
+       0.32
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0,
+      1.75,
+      0
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "cone_64",
+     "geometry": {
+      "std": "cone",
+      "radius": 0.36,
+      "height": 0.5,
+      "segments": 4
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0,
+      1.32,
+      0
+     ],
+     "rotation": {
+      "euler": [
+       3.141592653589793,
+       0.7853981633974483,
+       0
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "box_65",
+     "geometry": {
+      "std": "box",
+      "size": [
+       1.15,
+       0.14,
+       0.42
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0,
+      2.18,
+      0
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "cone_66",
+     "geometry": {
+      "std": "cone",
+      "radius": 0.2,
+      "height": 0.42,
+      "segments": 3
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      -0.56,
+      2.32,
+      0
+     ],
+     "rotation": {
+      "euler": [
+       0,
+       0,
+       0.5
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "box_67",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.11,
+       1.15,
+       0.13
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      -0.53,
+      1.55,
+      0.02
+     ],
+     "rotation": {
+      "euler": [
+       0.08,
+       0,
+       -0.06
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "cone_68",
+     "geometry": {
+      "std": "cone",
+      "radius": 0.08,
+      "height": 0.28,
+      "segments": 3
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      -0.56,
+      0.84,
+      0.06
+     ],
+     "rotation": {
+      "euler": [
+       3.141592653589793,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "box_69",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.025,
+       1.0,
+       0.025
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "specular_roughness": 1.0,
+        "base_metalness": 0.0,
+        "specular_weight": 0.0,
+        "emission_color": [
+         0.7454,
+         0.0513,
+         0.2542
+        ],
+        "emission_luminance": 40.0
+       }
+      }
+     ],
+     "translation": [
+      -0.235,
+      1.76,
+      0.165
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "cone_70",
+     "geometry": {
+      "std": "cone",
+      "radius": 0.2,
+      "height": 0.42,
+      "segments": 3
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0.56,
+      2.32,
+      0
+     ],
+     "rotation": {
+      "euler": [
+       0,
+       0,
+       -0.5
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "box_71",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.11,
+       1.15,
+       0.13
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0.53,
+      1.55,
+      0.02
+     ],
+     "rotation": {
+      "euler": [
+       0.08,
+       0,
+       0.06
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "cone_72",
+     "geometry": {
+      "std": "cone",
+      "radius": 0.08,
+      "height": 0.28,
+      "segments": 3
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0.56,
+      0.84,
+      0.06
+     ],
+     "rotation": {
+      "euler": [
+       3.141592653589793,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "box_73",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.025,
+       1.0,
+       0.025
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "specular_roughness": 1.0,
+        "base_metalness": 0.0,
+        "specular_weight": 0.0,
+        "emission_color": [
+         0.7454,
+         0.0513,
+         0.2542
+        ],
+        "emission_luminance": 40.0
+       }
+      }
+     ],
+     "translation": [
+      0.235,
+      1.76,
+      0.165
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "box_74",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.025,
+       0.55,
+       0.025
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "specular_roughness": 1.0,
+        "base_metalness": 0.0,
+        "specular_weight": 0.0,
+        "emission_color": [
+         0.7454,
+         0.0513,
+         0.2542
+        ],
+        "emission_luminance": 40.0
+       }
+      }
+     ],
+     "translation": [
+      0,
+      0.95,
+      0.27
+     ],
+     "rotation": {
+      "euler": [
+       -0.36,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "cylinder_75",
+     "geometry": {
+      "std": "cylinder",
+      "radius": 0.07,
+      "height": 0.25,
+      "segments": 8
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0,
+      2.3,
+      0
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "box_76",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.32,
+       0.4,
+       0.3
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0,
+      2.6,
+      -0.04
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "sphere_77",
+     "geometry": {
+      "std": "sphere",
+      "radius": 0.2,
+      "segments": 24,
+      "rings": 12
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.85,
+         0.83,
+         0.78
+        ],
+        "specular_roughness": 0.4,
+        "base_metalness": 0.0,
+        "specular_weight": 0.5
+       }
+      }
+     ],
+     "translation": [
+      0,
+      2.6,
+      0.13
+     ],
+     "scale": [
+      0.85,
+      1.15,
+      0.38
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "box_78",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.1,
+       0.025,
+       0.03
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "specular_roughness": 1.0,
+        "base_metalness": 0.0,
+        "specular_weight": 0.0,
+        "emission_color": [
+         0.7454,
+         0.0513,
+         0.2542
+        ],
+        "emission_luminance": 60.0
+       }
+      }
+     ],
+     "translation": [
+      -0.075,
+      2.64,
+      0.205
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "box_79",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.1,
+       0.025,
+       0.03
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "specular_roughness": 1.0,
+        "base_metalness": 0.0,
+        "specular_weight": 0.0,
+        "emission_color": [
+         0.7454,
+         0.0513,
+         0.2542
+        ],
+        "emission_luminance": 60.0
+       }
+      }
+     ],
+     "translation": [
+      0.075,
+      2.64,
+      0.205
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "box_80",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.02,
+       0.12,
+       0.03
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.1,
+         0.1,
+         0.1
+        ],
+        "specular_roughness": 0.5,
+        "base_metalness": 0.0,
+        "specular_weight": 0.5
+       }
+      }
+     ],
+     "translation": [
+      0,
+      2.5,
+      0.2
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "box_81",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.02,
+       0.1,
+       0.03
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "specular_roughness": 1.0,
+        "base_metalness": 0.0,
+        "specular_weight": 0.0,
+        "emission_color": [
+         0.0497,
+         0.6724,
+         0.7913
+        ],
+        "emission_luminance": 50.0
+       }
+      }
+     ],
+     "translation": [
+      0,
+      2.79,
+      0.18
+     ]
+    }
+   ]
+  },
+  {
+   "type": "node",
+   "name": "hush_f1",
+   "translation": [
+    -3.0,
+    0,
+    0.5
+   ],
+   "rotation": {
+    "euler": [
+     0,
+     0.12,
+     0
+    ]
+   },
+   "scale": [
+    1.15,
+    1.15,
+    1.15
+   ],
+   "children": [
+    {
+     "type": "mesh",
+     "name": "cone_82",
+     "geometry": {
+      "std": "cone",
+      "radius": 0.55,
+      "height": 1.45,
+      "segments": 4
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0,
+      0.72,
+      0
+     ],
+     "rotation": {
+      "euler": [
+       0,
+       0.7853981633974483,
+       0
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "box_83",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.5,
+       0.75,
+       0.32
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0,
+      1.75,
+      0
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "cone_84",
+     "geometry": {
+      "std": "cone",
+      "radius": 0.36,
+      "height": 0.5,
+      "segments": 4
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0,
+      1.32,
+      0
+     ],
+     "rotation": {
+      "euler": [
+       3.141592653589793,
+       0.7853981633974483,
+       0
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "box_85",
+     "geometry": {
+      "std": "box",
+      "size": [
+       1.15,
+       0.14,
+       0.42
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0,
+      2.18,
+      0
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "cone_86",
+     "geometry": {
+      "std": "cone",
+      "radius": 0.2,
+      "height": 0.42,
+      "segments": 3
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      -0.56,
+      2.32,
+      0
+     ],
+     "rotation": {
+      "euler": [
+       0,
+       0,
+       0.5
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "box_87",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.11,
+       1.15,
+       0.13
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      -0.53,
+      1.55,
+      0.02
+     ],
+     "rotation": {
+      "euler": [
+       0.08,
+       0,
+       -0.06
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "cone_88",
+     "geometry": {
+      "std": "cone",
+      "radius": 0.08,
+      "height": 0.28,
+      "segments": 3
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      -0.56,
+      0.84,
+      0.06
+     ],
+     "rotation": {
+      "euler": [
+       3.141592653589793,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "box_89",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.025,
+       1.0,
+       0.025
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "specular_roughness": 1.0,
+        "base_metalness": 0.0,
+        "specular_weight": 0.0,
+        "emission_color": [
+         0.7454,
+         0.0513,
+         0.2542
+        ],
+        "emission_luminance": 40.0
+       }
+      }
+     ],
+     "translation": [
+      -0.235,
+      1.76,
+      0.165
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "cone_90",
+     "geometry": {
+      "std": "cone",
+      "radius": 0.2,
+      "height": 0.42,
+      "segments": 3
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0.56,
+      2.32,
+      0
+     ],
+     "rotation": {
+      "euler": [
+       0,
+       0,
+       -0.5
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "box_91",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.11,
+       1.15,
+       0.13
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0.53,
+      1.55,
+      0.02
+     ],
+     "rotation": {
+      "euler": [
+       0.08,
+       0,
+       0.06
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "cone_92",
+     "geometry": {
+      "std": "cone",
+      "radius": 0.08,
+      "height": 0.28,
+      "segments": 3
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0.56,
+      0.84,
+      0.06
+     ],
+     "rotation": {
+      "euler": [
+       3.141592653589793,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "box_93",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.025,
+       1.0,
+       0.025
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "specular_roughness": 1.0,
+        "base_metalness": 0.0,
+        "specular_weight": 0.0,
+        "emission_color": [
+         0.7454,
+         0.0513,
+         0.2542
+        ],
+        "emission_luminance": 40.0
+       }
+      }
+     ],
+     "translation": [
+      0.235,
+      1.76,
+      0.165
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "box_94",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.025,
+       0.55,
+       0.025
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "specular_roughness": 1.0,
+        "base_metalness": 0.0,
+        "specular_weight": 0.0,
+        "emission_color": [
+         0.7454,
+         0.0513,
+         0.2542
+        ],
+        "emission_luminance": 40.0
+       }
+      }
+     ],
+     "translation": [
+      0,
+      0.95,
+      0.27
+     ],
+     "rotation": {
+      "euler": [
+       -0.36,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "cylinder_95",
+     "geometry": {
+      "std": "cylinder",
+      "radius": 0.07,
+      "height": 0.25,
+      "segments": 8
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0,
+      2.3,
+      0
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "box_96",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.32,
+       0.4,
+       0.3
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0,
+      2.6,
+      -0.04
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "sphere_97",
+     "geometry": {
+      "std": "sphere",
+      "radius": 0.2,
+      "segments": 24,
+      "rings": 12
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.85,
+         0.83,
+         0.78
+        ],
+        "specular_roughness": 0.4,
+        "base_metalness": 0.0,
+        "specular_weight": 0.5
+       }
+      }
+     ],
+     "translation": [
+      0,
+      2.6,
+      0.13
+     ],
+     "scale": [
+      0.85,
+      1.15,
+      0.38
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "box_98",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.1,
+       0.025,
+       0.03
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "specular_roughness": 1.0,
+        "base_metalness": 0.0,
+        "specular_weight": 0.0,
+        "emission_color": [
+         0.7454,
+         0.0513,
+         0.2542
+        ],
+        "emission_luminance": 60.0
+       }
+      }
+     ],
+     "translation": [
+      -0.075,
+      2.64,
+      0.205
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "box_99",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.1,
+       0.025,
+       0.03
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "specular_roughness": 1.0,
+        "base_metalness": 0.0,
+        "specular_weight": 0.0,
+        "emission_color": [
+         0.7454,
+         0.0513,
+         0.2542
+        ],
+        "emission_luminance": 60.0
+       }
+      }
+     ],
+     "translation": [
+      0.075,
+      2.64,
+      0.205
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "box_100",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.02,
+       0.12,
+       0.03
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.1,
+         0.1,
+         0.1
+        ],
+        "specular_roughness": 0.5,
+        "base_metalness": 0.0,
+        "specular_weight": 0.5
+       }
+      }
+     ],
+     "translation": [
+      0,
+      2.5,
+      0.2
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "box_101",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.02,
+       0.1,
+       0.03
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "specular_roughness": 1.0,
+        "base_metalness": 0.0,
+        "specular_weight": 0.0,
+        "emission_color": [
+         0.0497,
+         0.6724,
+         0.7913
+        ],
+        "emission_luminance": 50.0
+       }
+      }
+     ],
+     "translation": [
+      0,
+      2.79,
+      0.18
+     ]
+    }
+   ]
+  },
+  {
+   "type": "node",
+   "name": "hush_f2",
+   "translation": [
+    0.0,
+    0,
+    0.5
+   ],
+   "rotation": {
+    "euler": [
+     0,
+     -0.0,
+     0
+    ]
+   },
+   "scale": [
+    1.15,
+    1.15,
+    1.15
+   ],
+   "children": [
+    {
+     "type": "mesh",
+     "name": "cone_102",
+     "geometry": {
+      "std": "cone",
+      "radius": 0.55,
+      "height": 1.45,
+      "segments": 4
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0,
+      0.72,
+      0
+     ],
+     "rotation": {
+      "euler": [
+       0,
+       0.7853981633974483,
+       0
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "box_103",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.5,
+       0.75,
+       0.32
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0,
+      1.75,
+      0
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "cone_104",
+     "geometry": {
+      "std": "cone",
+      "radius": 0.36,
+      "height": 0.5,
+      "segments": 4
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0,
+      1.32,
+      0
+     ],
+     "rotation": {
+      "euler": [
+       3.141592653589793,
+       0.7853981633974483,
+       0
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "box_105",
+     "geometry": {
+      "std": "box",
+      "size": [
+       1.15,
+       0.14,
+       0.42
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0,
+      2.18,
+      0
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "cone_106",
+     "geometry": {
+      "std": "cone",
+      "radius": 0.2,
+      "height": 0.42,
+      "segments": 3
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      -0.56,
+      2.32,
+      0
+     ],
+     "rotation": {
+      "euler": [
+       0,
+       0,
+       0.5
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "box_107",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.11,
+       1.15,
+       0.13
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      -0.53,
+      1.55,
+      0.02
+     ],
+     "rotation": {
+      "euler": [
+       0.08,
+       0,
+       -0.06
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "cone_108",
+     "geometry": {
+      "std": "cone",
+      "radius": 0.08,
+      "height": 0.28,
+      "segments": 3
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      -0.56,
+      0.84,
+      0.06
+     ],
+     "rotation": {
+      "euler": [
+       3.141592653589793,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "box_109",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.025,
+       1.0,
+       0.025
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "specular_roughness": 1.0,
+        "base_metalness": 0.0,
+        "specular_weight": 0.0,
+        "emission_color": [
+         0.7454,
+         0.0513,
+         0.2542
+        ],
+        "emission_luminance": 40.0
+       }
+      }
+     ],
+     "translation": [
+      -0.235,
+      1.76,
+      0.165
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "cone_110",
+     "geometry": {
+      "std": "cone",
+      "radius": 0.2,
+      "height": 0.42,
+      "segments": 3
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0.56,
+      2.32,
+      0
+     ],
+     "rotation": {
+      "euler": [
+       0,
+       0,
+       -0.5
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "box_111",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.11,
+       1.15,
+       0.13
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0.53,
+      1.55,
+      0.02
+     ],
+     "rotation": {
+      "euler": [
+       0.08,
+       0,
+       0.06
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "cone_112",
+     "geometry": {
+      "std": "cone",
+      "radius": 0.08,
+      "height": 0.28,
+      "segments": 3
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0.56,
+      0.84,
+      0.06
+     ],
+     "rotation": {
+      "euler": [
+       3.141592653589793,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "box_113",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.025,
+       1.0,
+       0.025
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "specular_roughness": 1.0,
+        "base_metalness": 0.0,
+        "specular_weight": 0.0,
+        "emission_color": [
+         0.7454,
+         0.0513,
+         0.2542
+        ],
+        "emission_luminance": 40.0
+       }
+      }
+     ],
+     "translation": [
+      0.235,
+      1.76,
+      0.165
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "box_114",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.025,
+       0.55,
+       0.025
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "specular_roughness": 1.0,
+        "base_metalness": 0.0,
+        "specular_weight": 0.0,
+        "emission_color": [
+         0.7454,
+         0.0513,
+         0.2542
+        ],
+        "emission_luminance": 40.0
+       }
+      }
+     ],
+     "translation": [
+      0,
+      0.95,
+      0.27
+     ],
+     "rotation": {
+      "euler": [
+       -0.36,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "cylinder_115",
+     "geometry": {
+      "std": "cylinder",
+      "radius": 0.07,
+      "height": 0.25,
+      "segments": 8
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0,
+      2.3,
+      0
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "box_116",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.32,
+       0.4,
+       0.3
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0,
+      2.6,
+      -0.04
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "sphere_117",
+     "geometry": {
+      "std": "sphere",
+      "radius": 0.2,
+      "segments": 24,
+      "rings": 12
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.85,
+         0.83,
+         0.78
+        ],
+        "specular_roughness": 0.4,
+        "base_metalness": 0.0,
+        "specular_weight": 0.5
+       }
+      }
+     ],
+     "translation": [
+      0,
+      2.6,
+      0.13
+     ],
+     "scale": [
+      0.85,
+      1.15,
+      0.38
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "box_118",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.1,
+       0.025,
+       0.03
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "specular_roughness": 1.0,
+        "base_metalness": 0.0,
+        "specular_weight": 0.0,
+        "emission_color": [
+         0.7454,
+         0.0513,
+         0.2542
+        ],
+        "emission_luminance": 60.0
+       }
+      }
+     ],
+     "translation": [
+      -0.075,
+      2.64,
+      0.205
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "box_119",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.1,
+       0.025,
+       0.03
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "specular_roughness": 1.0,
+        "base_metalness": 0.0,
+        "specular_weight": 0.0,
+        "emission_color": [
+         0.7454,
+         0.0513,
+         0.2542
+        ],
+        "emission_luminance": 60.0
+       }
+      }
+     ],
+     "translation": [
+      0.075,
+      2.64,
+      0.205
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "box_120",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.02,
+       0.12,
+       0.03
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.1,
+         0.1,
+         0.1
+        ],
+        "specular_roughness": 0.5,
+        "base_metalness": 0.0,
+        "specular_weight": 0.5
+       }
+      }
+     ],
+     "translation": [
+      0,
+      2.5,
+      0.2
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "box_121",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.02,
+       0.1,
+       0.03
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "specular_roughness": 1.0,
+        "base_metalness": 0.0,
+        "specular_weight": 0.0,
+        "emission_color": [
+         0.0497,
+         0.6724,
+         0.7913
+        ],
+        "emission_luminance": 50.0
+       }
+      }
+     ],
+     "translation": [
+      0,
+      2.79,
+      0.18
+     ]
+    }
+   ]
+  },
+  {
+   "type": "node",
+   "name": "hush_f3",
+   "translation": [
+    3.0,
+    0,
+    0.5
+   ],
+   "rotation": {
+    "euler": [
+     0,
+     -0.12,
+     0
+    ]
+   },
+   "scale": [
+    1.15,
+    1.15,
+    1.15
+   ],
+   "children": [
+    {
+     "type": "mesh",
+     "name": "cone_122",
+     "geometry": {
+      "std": "cone",
+      "radius": 0.55,
+      "height": 1.45,
+      "segments": 4
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0,
+      0.72,
+      0
+     ],
+     "rotation": {
+      "euler": [
+       0,
+       0.7853981633974483,
+       0
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "box_123",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.5,
+       0.75,
+       0.32
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0,
+      1.75,
+      0
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "cone_124",
+     "geometry": {
+      "std": "cone",
+      "radius": 0.36,
+      "height": 0.5,
+      "segments": 4
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0,
+      1.32,
+      0
+     ],
+     "rotation": {
+      "euler": [
+       3.141592653589793,
+       0.7853981633974483,
+       0
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "box_125",
+     "geometry": {
+      "std": "box",
+      "size": [
+       1.15,
+       0.14,
+       0.42
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0,
+      2.18,
+      0
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "cone_126",
+     "geometry": {
+      "std": "cone",
+      "radius": 0.2,
+      "height": 0.42,
+      "segments": 3
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      -0.56,
+      2.32,
+      0
+     ],
+     "rotation": {
+      "euler": [
+       0,
+       0,
+       0.5
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "box_127",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.11,
+       1.15,
+       0.13
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      -0.53,
+      1.55,
+      0.02
+     ],
+     "rotation": {
+      "euler": [
+       0.08,
+       0,
+       -0.06
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "cone_128",
+     "geometry": {
+      "std": "cone",
+      "radius": 0.08,
+      "height": 0.28,
+      "segments": 3
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      -0.56,
+      0.84,
+      0.06
+     ],
+     "rotation": {
+      "euler": [
+       3.141592653589793,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "box_129",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.025,
+       1.0,
+       0.025
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "specular_roughness": 1.0,
+        "base_metalness": 0.0,
+        "specular_weight": 0.0,
+        "emission_color": [
+         0.7454,
+         0.0513,
+         0.2542
+        ],
+        "emission_luminance": 40.0
+       }
+      }
+     ],
+     "translation": [
+      -0.235,
+      1.76,
+      0.165
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "cone_130",
+     "geometry": {
+      "std": "cone",
+      "radius": 0.2,
+      "height": 0.42,
+      "segments": 3
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0.56,
+      2.32,
+      0
+     ],
+     "rotation": {
+      "euler": [
+       0,
+       0,
+       -0.5
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "box_131",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.11,
+       1.15,
+       0.13
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0.53,
+      1.55,
+      0.02
+     ],
+     "rotation": {
+      "euler": [
+       0.08,
+       0,
+       0.06
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "cone_132",
+     "geometry": {
+      "std": "cone",
+      "radius": 0.08,
+      "height": 0.28,
+      "segments": 3
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0.56,
+      0.84,
+      0.06
+     ],
+     "rotation": {
+      "euler": [
+       3.141592653589793,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "box_133",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.025,
+       1.0,
+       0.025
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "specular_roughness": 1.0,
+        "base_metalness": 0.0,
+        "specular_weight": 0.0,
+        "emission_color": [
+         0.7454,
+         0.0513,
+         0.2542
+        ],
+        "emission_luminance": 40.0
+       }
+      }
+     ],
+     "translation": [
+      0.235,
+      1.76,
+      0.165
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "box_134",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.025,
+       0.55,
+       0.025
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "specular_roughness": 1.0,
+        "base_metalness": 0.0,
+        "specular_weight": 0.0,
+        "emission_color": [
+         0.7454,
+         0.0513,
+         0.2542
+        ],
+        "emission_luminance": 40.0
+       }
+      }
+     ],
+     "translation": [
+      0,
+      0.95,
+      0.27
+     ],
+     "rotation": {
+      "euler": [
+       -0.36,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "cylinder_135",
+     "geometry": {
+      "std": "cylinder",
+      "radius": 0.07,
+      "height": 0.25,
+      "segments": 8
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0,
+      2.3,
+      0
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "box_136",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.32,
+       0.4,
+       0.3
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0,
+      2.6,
+      -0.04
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "sphere_137",
+     "geometry": {
+      "std": "sphere",
+      "radius": 0.2,
+      "segments": 24,
+      "rings": 12
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.85,
+         0.83,
+         0.78
+        ],
+        "specular_roughness": 0.4,
+        "base_metalness": 0.0,
+        "specular_weight": 0.5
+       }
+      }
+     ],
+     "translation": [
+      0,
+      2.6,
+      0.13
+     ],
+     "scale": [
+      0.85,
+      1.15,
+      0.38
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "box_138",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.1,
+       0.025,
+       0.03
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "specular_roughness": 1.0,
+        "base_metalness": 0.0,
+        "specular_weight": 0.0,
+        "emission_color": [
+         0.7454,
+         0.0513,
+         0.2542
+        ],
+        "emission_luminance": 60.0
+       }
+      }
+     ],
+     "translation": [
+      -0.075,
+      2.64,
+      0.205
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "box_139",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.1,
+       0.025,
+       0.03
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "specular_roughness": 1.0,
+        "base_metalness": 0.0,
+        "specular_weight": 0.0,
+        "emission_color": [
+         0.7454,
+         0.0513,
+         0.2542
+        ],
+        "emission_luminance": 60.0
+       }
+      }
+     ],
+     "translation": [
+      0.075,
+      2.64,
+      0.205
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "box_140",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.02,
+       0.12,
+       0.03
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.1,
+         0.1,
+         0.1
+        ],
+        "specular_roughness": 0.5,
+        "base_metalness": 0.0,
+        "specular_weight": 0.5
+       }
+      }
+     ],
+     "translation": [
+      0,
+      2.5,
+      0.2
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "box_141",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.02,
+       0.1,
+       0.03
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "specular_roughness": 1.0,
+        "base_metalness": 0.0,
+        "specular_weight": 0.0,
+        "emission_color": [
+         0.0497,
+         0.6724,
+         0.7913
+        ],
+        "emission_luminance": 50.0
+       }
+      }
+     ],
+     "translation": [
+      0,
+      2.79,
+      0.18
+     ]
+    }
+   ]
+  },
+  {
+   "type": "node",
+   "name": "hush_f4",
+   "translation": [
+    6.0,
+    0,
+    0.5
+   ],
+   "rotation": {
+    "euler": [
+     0,
+     -0.24,
+     0
+    ]
+   },
+   "scale": [
+    1.15,
+    1.15,
+    1.15
+   ],
+   "children": [
+    {
+     "type": "mesh",
+     "name": "cone_142",
+     "geometry": {
+      "std": "cone",
+      "radius": 0.55,
+      "height": 1.45,
+      "segments": 4
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0,
+      0.72,
+      0
+     ],
+     "rotation": {
+      "euler": [
+       0,
+       0.7853981633974483,
+       0
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "box_143",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.5,
+       0.75,
+       0.32
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0,
+      1.75,
+      0
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "cone_144",
+     "geometry": {
+      "std": "cone",
+      "radius": 0.36,
+      "height": 0.5,
+      "segments": 4
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0,
+      1.32,
+      0
+     ],
+     "rotation": {
+      "euler": [
+       3.141592653589793,
+       0.7853981633974483,
+       0
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "box_145",
+     "geometry": {
+      "std": "box",
+      "size": [
+       1.15,
+       0.14,
+       0.42
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0,
+      2.18,
+      0
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "cone_146",
+     "geometry": {
+      "std": "cone",
+      "radius": 0.2,
+      "height": 0.42,
+      "segments": 3
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      -0.56,
+      2.32,
+      0
+     ],
+     "rotation": {
+      "euler": [
+       0,
+       0,
+       0.5
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "box_147",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.11,
+       1.15,
+       0.13
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      -0.53,
+      1.55,
+      0.02
+     ],
+     "rotation": {
+      "euler": [
+       0.08,
+       0,
+       -0.06
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "cone_148",
+     "geometry": {
+      "std": "cone",
+      "radius": 0.08,
+      "height": 0.28,
+      "segments": 3
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      -0.56,
+      0.84,
+      0.06
+     ],
+     "rotation": {
+      "euler": [
+       3.141592653589793,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "box_149",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.025,
+       1.0,
+       0.025
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "specular_roughness": 1.0,
+        "base_metalness": 0.0,
+        "specular_weight": 0.0,
+        "emission_color": [
+         0.7454,
+         0.0513,
+         0.2542
+        ],
+        "emission_luminance": 40.0
+       }
+      }
+     ],
+     "translation": [
+      -0.235,
+      1.76,
+      0.165
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "cone_150",
+     "geometry": {
+      "std": "cone",
+      "radius": 0.2,
+      "height": 0.42,
+      "segments": 3
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0.56,
+      2.32,
+      0
+     ],
+     "rotation": {
+      "euler": [
+       0,
+       0,
+       -0.5
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "box_151",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.11,
+       1.15,
+       0.13
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0.53,
+      1.55,
+      0.02
+     ],
+     "rotation": {
+      "euler": [
+       0.08,
+       0,
+       0.06
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "cone_152",
+     "geometry": {
+      "std": "cone",
+      "radius": 0.08,
+      "height": 0.28,
+      "segments": 3
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0.56,
+      0.84,
+      0.06
+     ],
+     "rotation": {
+      "euler": [
+       3.141592653589793,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "box_153",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.025,
+       1.0,
+       0.025
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "specular_roughness": 1.0,
+        "base_metalness": 0.0,
+        "specular_weight": 0.0,
+        "emission_color": [
+         0.7454,
+         0.0513,
+         0.2542
+        ],
+        "emission_luminance": 40.0
+       }
+      }
+     ],
+     "translation": [
+      0.235,
+      1.76,
+      0.165
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "box_154",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.025,
+       0.55,
+       0.025
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "specular_roughness": 1.0,
+        "base_metalness": 0.0,
+        "specular_weight": 0.0,
+        "emission_color": [
+         0.7454,
+         0.0513,
+         0.2542
+        ],
+        "emission_luminance": 40.0
+       }
+      }
+     ],
+     "translation": [
+      0,
+      0.95,
+      0.27
+     ],
+     "rotation": {
+      "euler": [
+       -0.36,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "cylinder_155",
+     "geometry": {
+      "std": "cylinder",
+      "radius": 0.07,
+      "height": 0.25,
+      "segments": 8
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0,
+      2.3,
+      0
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "box_156",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.32,
+       0.4,
+       0.3
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0,
+      2.6,
+      -0.04
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "sphere_157",
+     "geometry": {
+      "std": "sphere",
+      "radius": 0.2,
+      "segments": 24,
+      "rings": 12
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.85,
+         0.83,
+         0.78
+        ],
+        "specular_roughness": 0.4,
+        "base_metalness": 0.0,
+        "specular_weight": 0.5
+       }
+      }
+     ],
+     "translation": [
+      0,
+      2.6,
+      0.13
+     ],
+     "scale": [
+      0.85,
+      1.15,
+      0.38
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "box_158",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.1,
+       0.025,
+       0.03
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "specular_roughness": 1.0,
+        "base_metalness": 0.0,
+        "specular_weight": 0.0,
+        "emission_color": [
+         0.7454,
+         0.0513,
+         0.2542
+        ],
+        "emission_luminance": 60.0
+       }
+      }
+     ],
+     "translation": [
+      -0.075,
+      2.64,
+      0.205
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "box_159",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.1,
+       0.025,
+       0.03
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "specular_roughness": 1.0,
+        "base_metalness": 0.0,
+        "specular_weight": 0.0,
+        "emission_color": [
+         0.7454,
+         0.0513,
+         0.2542
+        ],
+        "emission_luminance": 60.0
+       }
+      }
+     ],
+     "translation": [
+      0.075,
+      2.64,
+      0.205
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "box_160",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.02,
+       0.12,
+       0.03
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.1,
+         0.1,
+         0.1
+        ],
+        "specular_roughness": 0.5,
+        "base_metalness": 0.0,
+        "specular_weight": 0.5
+       }
+      }
+     ],
+     "translation": [
+      0,
+      2.5,
+      0.2
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "box_161",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.02,
+       0.1,
+       0.03
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "specular_roughness": 1.0,
+        "base_metalness": 0.0,
+        "specular_weight": 0.0,
+        "emission_color": [
+         0.0497,
+         0.6724,
+         0.7913
+        ],
+        "emission_luminance": 50.0
+       }
+      }
+     ],
+     "translation": [
+      0,
+      2.79,
+      0.18
+     ]
+    }
+   ]
+  },
+  {
+   "type": "node",
+   "name": "hush_b0",
+   "translation": [
+    -4.5,
+    0,
+    -3.2
+   ],
+   "rotation": {
+    "euler": [
+     0,
+     -0.15,
+     0
+    ]
+   },
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ],
+   "children": [
+    {
+     "type": "mesh",
+     "name": "cone_162",
+     "geometry": {
+      "std": "cone",
+      "radius": 0.55,
+      "height": 1.45,
+      "segments": 4
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0,
+      0.72,
+      0
+     ],
+     "rotation": {
+      "euler": [
+       0,
+       0.7853981633974483,
+       0
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "box_163",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.5,
+       0.75,
+       0.32
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0,
+      1.75,
+      0
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "cone_164",
+     "geometry": {
+      "std": "cone",
+      "radius": 0.36,
+      "height": 0.5,
+      "segments": 4
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0,
+      1.32,
+      0
+     ],
+     "rotation": {
+      "euler": [
+       3.141592653589793,
+       0.7853981633974483,
+       0
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "box_165",
+     "geometry": {
+      "std": "box",
+      "size": [
+       1.15,
+       0.14,
+       0.42
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0,
+      2.18,
+      0
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "cone_166",
+     "geometry": {
+      "std": "cone",
+      "radius": 0.2,
+      "height": 0.42,
+      "segments": 3
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      -0.56,
+      2.32,
+      0
+     ],
+     "rotation": {
+      "euler": [
+       0,
+       0,
+       0.5
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "box_167",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.11,
+       1.15,
+       0.13
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      -0.53,
+      1.55,
+      0.02
+     ],
+     "rotation": {
+      "euler": [
+       0.08,
+       0,
+       -0.06
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "cone_168",
+     "geometry": {
+      "std": "cone",
+      "radius": 0.08,
+      "height": 0.28,
+      "segments": 3
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      -0.56,
+      0.84,
+      0.06
+     ],
+     "rotation": {
+      "euler": [
+       3.141592653589793,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "box_169",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.025,
+       1.0,
+       0.025
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "specular_roughness": 1.0,
+        "base_metalness": 0.0,
+        "specular_weight": 0.0,
+        "emission_color": [
+         0.7454,
+         0.0513,
+         0.2542
+        ],
+        "emission_luminance": 40.0
+       }
+      }
+     ],
+     "translation": [
+      -0.235,
+      1.76,
+      0.165
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "cone_170",
+     "geometry": {
+      "std": "cone",
+      "radius": 0.2,
+      "height": 0.42,
+      "segments": 3
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0.56,
+      2.32,
+      0
+     ],
+     "rotation": {
+      "euler": [
+       0,
+       0,
+       -0.5
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "box_171",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.11,
+       1.15,
+       0.13
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0.53,
+      1.55,
+      0.02
+     ],
+     "rotation": {
+      "euler": [
+       0.08,
+       0,
+       0.06
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "cone_172",
+     "geometry": {
+      "std": "cone",
+      "radius": 0.08,
+      "height": 0.28,
+      "segments": 3
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0.56,
+      0.84,
+      0.06
+     ],
+     "rotation": {
+      "euler": [
+       3.141592653589793,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "box_173",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.025,
+       1.0,
+       0.025
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "specular_roughness": 1.0,
+        "base_metalness": 0.0,
+        "specular_weight": 0.0,
+        "emission_color": [
+         0.7454,
+         0.0513,
+         0.2542
+        ],
+        "emission_luminance": 40.0
+       }
+      }
+     ],
+     "translation": [
+      0.235,
+      1.76,
+      0.165
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "box_174",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.025,
+       0.55,
+       0.025
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "specular_roughness": 1.0,
+        "base_metalness": 0.0,
+        "specular_weight": 0.0,
+        "emission_color": [
+         0.7454,
+         0.0513,
+         0.2542
+        ],
+        "emission_luminance": 40.0
+       }
+      }
+     ],
+     "translation": [
+      0,
+      0.95,
+      0.27
+     ],
+     "rotation": {
+      "euler": [
+       -0.36,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "cylinder_175",
+     "geometry": {
+      "std": "cylinder",
+      "radius": 0.07,
+      "height": 0.25,
+      "segments": 8
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0,
+      2.3,
+      0
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "box_176",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.32,
+       0.4,
+       0.3
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0,
+      2.6,
+      -0.04
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "sphere_177",
+     "geometry": {
+      "std": "sphere",
+      "radius": 0.2,
+      "segments": 24,
+      "rings": 12
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.85,
+         0.83,
+         0.78
+        ],
+        "specular_roughness": 0.4,
+        "base_metalness": 0.0,
+        "specular_weight": 0.5
+       }
+      }
+     ],
+     "translation": [
+      0,
+      2.6,
+      0.13
+     ],
+     "scale": [
+      0.85,
+      1.15,
+      0.38
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "box_178",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.1,
+       0.025,
+       0.03
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "specular_roughness": 1.0,
+        "base_metalness": 0.0,
+        "specular_weight": 0.0,
+        "emission_color": [
+         0.7454,
+         0.0513,
+         0.2542
+        ],
+        "emission_luminance": 60.0
+       }
+      }
+     ],
+     "translation": [
+      -0.075,
+      2.64,
+      0.205
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "box_179",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.1,
+       0.025,
+       0.03
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "specular_roughness": 1.0,
+        "base_metalness": 0.0,
+        "specular_weight": 0.0,
+        "emission_color": [
+         0.7454,
+         0.0513,
+         0.2542
+        ],
+        "emission_luminance": 60.0
+       }
+      }
+     ],
+     "translation": [
+      0.075,
+      2.64,
+      0.205
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "box_180",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.02,
+       0.12,
+       0.03
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.1,
+         0.1,
+         0.1
+        ],
+        "specular_roughness": 0.5,
+        "base_metalness": 0.0,
+        "specular_weight": 0.5
+       }
+      }
+     ],
+     "translation": [
+      0,
+      2.5,
+      0.2
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "box_181",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.02,
+       0.1,
+       0.03
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "specular_roughness": 1.0,
+        "base_metalness": 0.0,
+        "specular_weight": 0.0,
+        "emission_color": [
+         0.0497,
+         0.6724,
+         0.7913
+        ],
+        "emission_luminance": 50.0
+       }
+      }
+     ],
+     "translation": [
+      0,
+      2.79,
+      0.18
+     ]
+    }
+   ]
+  },
+  {
+   "type": "node",
+   "name": "hush_b1",
+   "translation": [
+    -1.5,
+    0,
+    -3.2
+   ],
+   "rotation": {
+    "euler": [
+     0,
+     0.15,
+     0
+    ]
+   },
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ],
+   "children": [
+    {
+     "type": "mesh",
+     "name": "cone_182",
+     "geometry": {
+      "std": "cone",
+      "radius": 0.55,
+      "height": 1.45,
+      "segments": 4
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0,
+      0.72,
+      0
+     ],
+     "rotation": {
+      "euler": [
+       0,
+       0.7853981633974483,
+       0
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "box_183",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.5,
+       0.75,
+       0.32
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0,
+      1.75,
+      0
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "cone_184",
+     "geometry": {
+      "std": "cone",
+      "radius": 0.36,
+      "height": 0.5,
+      "segments": 4
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0,
+      1.32,
+      0
+     ],
+     "rotation": {
+      "euler": [
+       3.141592653589793,
+       0.7853981633974483,
+       0
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "box_185",
+     "geometry": {
+      "std": "box",
+      "size": [
+       1.15,
+       0.14,
+       0.42
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0,
+      2.18,
+      0
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "cone_186",
+     "geometry": {
+      "std": "cone",
+      "radius": 0.2,
+      "height": 0.42,
+      "segments": 3
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      -0.56,
+      2.32,
+      0
+     ],
+     "rotation": {
+      "euler": [
+       0,
+       0,
+       0.5
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "box_187",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.11,
+       1.15,
+       0.13
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      -0.53,
+      1.55,
+      0.02
+     ],
+     "rotation": {
+      "euler": [
+       0.08,
+       0,
+       -0.06
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "cone_188",
+     "geometry": {
+      "std": "cone",
+      "radius": 0.08,
+      "height": 0.28,
+      "segments": 3
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      -0.56,
+      0.84,
+      0.06
+     ],
+     "rotation": {
+      "euler": [
+       3.141592653589793,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "box_189",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.025,
+       1.0,
+       0.025
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "specular_roughness": 1.0,
+        "base_metalness": 0.0,
+        "specular_weight": 0.0,
+        "emission_color": [
+         0.7454,
+         0.0513,
+         0.2542
+        ],
+        "emission_luminance": 40.0
+       }
+      }
+     ],
+     "translation": [
+      -0.235,
+      1.76,
+      0.165
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "cone_190",
+     "geometry": {
+      "std": "cone",
+      "radius": 0.2,
+      "height": 0.42,
+      "segments": 3
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0.56,
+      2.32,
+      0
+     ],
+     "rotation": {
+      "euler": [
+       0,
+       0,
+       -0.5
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "box_191",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.11,
+       1.15,
+       0.13
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0.53,
+      1.55,
+      0.02
+     ],
+     "rotation": {
+      "euler": [
+       0.08,
+       0,
+       0.06
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "cone_192",
+     "geometry": {
+      "std": "cone",
+      "radius": 0.08,
+      "height": 0.28,
+      "segments": 3
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0.56,
+      0.84,
+      0.06
+     ],
+     "rotation": {
+      "euler": [
+       3.141592653589793,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "box_193",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.025,
+       1.0,
+       0.025
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "specular_roughness": 1.0,
+        "base_metalness": 0.0,
+        "specular_weight": 0.0,
+        "emission_color": [
+         0.7454,
+         0.0513,
+         0.2542
+        ],
+        "emission_luminance": 40.0
+       }
+      }
+     ],
+     "translation": [
+      0.235,
+      1.76,
+      0.165
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "box_194",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.025,
+       0.55,
+       0.025
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "specular_roughness": 1.0,
+        "base_metalness": 0.0,
+        "specular_weight": 0.0,
+        "emission_color": [
+         0.7454,
+         0.0513,
+         0.2542
+        ],
+        "emission_luminance": 40.0
+       }
+      }
+     ],
+     "translation": [
+      0,
+      0.95,
+      0.27
+     ],
+     "rotation": {
+      "euler": [
+       -0.36,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "cylinder_195",
+     "geometry": {
+      "std": "cylinder",
+      "radius": 0.07,
+      "height": 0.25,
+      "segments": 8
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0,
+      2.3,
+      0
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "box_196",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.32,
+       0.4,
+       0.3
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0,
+      2.6,
+      -0.04
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "sphere_197",
+     "geometry": {
+      "std": "sphere",
+      "radius": 0.2,
+      "segments": 24,
+      "rings": 12
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.85,
+         0.83,
+         0.78
+        ],
+        "specular_roughness": 0.4,
+        "base_metalness": 0.0,
+        "specular_weight": 0.5
+       }
+      }
+     ],
+     "translation": [
+      0,
+      2.6,
+      0.13
+     ],
+     "scale": [
+      0.85,
+      1.15,
+      0.38
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "box_198",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.1,
+       0.025,
+       0.03
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "specular_roughness": 1.0,
+        "base_metalness": 0.0,
+        "specular_weight": 0.0,
+        "emission_color": [
+         0.7454,
+         0.0513,
+         0.2542
+        ],
+        "emission_luminance": 60.0
+       }
+      }
+     ],
+     "translation": [
+      -0.075,
+      2.64,
+      0.205
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "box_199",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.1,
+       0.025,
+       0.03
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "specular_roughness": 1.0,
+        "base_metalness": 0.0,
+        "specular_weight": 0.0,
+        "emission_color": [
+         0.7454,
+         0.0513,
+         0.2542
+        ],
+        "emission_luminance": 60.0
+       }
+      }
+     ],
+     "translation": [
+      0.075,
+      2.64,
+      0.205
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "box_200",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.02,
+       0.12,
+       0.03
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.1,
+         0.1,
+         0.1
+        ],
+        "specular_roughness": 0.5,
+        "base_metalness": 0.0,
+        "specular_weight": 0.5
+       }
+      }
+     ],
+     "translation": [
+      0,
+      2.5,
+      0.2
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "box_201",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.02,
+       0.1,
+       0.03
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "specular_roughness": 1.0,
+        "base_metalness": 0.0,
+        "specular_weight": 0.0,
+        "emission_color": [
+         0.0497,
+         0.6724,
+         0.7913
+        ],
+        "emission_luminance": 50.0
+       }
+      }
+     ],
+     "translation": [
+      0,
+      2.79,
+      0.18
+     ]
+    }
+   ]
+  },
+  {
+   "type": "node",
+   "name": "hush_b2",
+   "translation": [
+    1.5,
+    0,
+    -3.2
+   ],
+   "rotation": {
+    "euler": [
+     0,
+     -0.15,
+     0
+    ]
+   },
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ],
+   "children": [
+    {
+     "type": "mesh",
+     "name": "cone_202",
+     "geometry": {
+      "std": "cone",
+      "radius": 0.55,
+      "height": 1.45,
+      "segments": 4
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0,
+      0.72,
+      0
+     ],
+     "rotation": {
+      "euler": [
+       0,
+       0.7853981633974483,
+       0
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "box_203",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.5,
+       0.75,
+       0.32
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0,
+      1.75,
+      0
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "cone_204",
+     "geometry": {
+      "std": "cone",
+      "radius": 0.36,
+      "height": 0.5,
+      "segments": 4
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0,
+      1.32,
+      0
+     ],
+     "rotation": {
+      "euler": [
+       3.141592653589793,
+       0.7853981633974483,
+       0
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "box_205",
+     "geometry": {
+      "std": "box",
+      "size": [
+       1.15,
+       0.14,
+       0.42
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0,
+      2.18,
+      0
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "cone_206",
+     "geometry": {
+      "std": "cone",
+      "radius": 0.2,
+      "height": 0.42,
+      "segments": 3
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      -0.56,
+      2.32,
+      0
+     ],
+     "rotation": {
+      "euler": [
+       0,
+       0,
+       0.5
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "box_207",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.11,
+       1.15,
+       0.13
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      -0.53,
+      1.55,
+      0.02
+     ],
+     "rotation": {
+      "euler": [
+       0.08,
+       0,
+       -0.06
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "cone_208",
+     "geometry": {
+      "std": "cone",
+      "radius": 0.08,
+      "height": 0.28,
+      "segments": 3
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      -0.56,
+      0.84,
+      0.06
+     ],
+     "rotation": {
+      "euler": [
+       3.141592653589793,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "box_209",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.025,
+       1.0,
+       0.025
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "specular_roughness": 1.0,
+        "base_metalness": 0.0,
+        "specular_weight": 0.0,
+        "emission_color": [
+         0.7454,
+         0.0513,
+         0.2542
+        ],
+        "emission_luminance": 40.0
+       }
+      }
+     ],
+     "translation": [
+      -0.235,
+      1.76,
+      0.165
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "cone_210",
+     "geometry": {
+      "std": "cone",
+      "radius": 0.2,
+      "height": 0.42,
+      "segments": 3
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0.56,
+      2.32,
+      0
+     ],
+     "rotation": {
+      "euler": [
+       0,
+       0,
+       -0.5
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "box_211",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.11,
+       1.15,
+       0.13
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0.53,
+      1.55,
+      0.02
+     ],
+     "rotation": {
+      "euler": [
+       0.08,
+       0,
+       0.06
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "cone_212",
+     "geometry": {
+      "std": "cone",
+      "radius": 0.08,
+      "height": 0.28,
+      "segments": 3
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0.56,
+      0.84,
+      0.06
+     ],
+     "rotation": {
+      "euler": [
+       3.141592653589793,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "box_213",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.025,
+       1.0,
+       0.025
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "specular_roughness": 1.0,
+        "base_metalness": 0.0,
+        "specular_weight": 0.0,
+        "emission_color": [
+         0.7454,
+         0.0513,
+         0.2542
+        ],
+        "emission_luminance": 40.0
+       }
+      }
+     ],
+     "translation": [
+      0.235,
+      1.76,
+      0.165
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "box_214",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.025,
+       0.55,
+       0.025
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "specular_roughness": 1.0,
+        "base_metalness": 0.0,
+        "specular_weight": 0.0,
+        "emission_color": [
+         0.7454,
+         0.0513,
+         0.2542
+        ],
+        "emission_luminance": 40.0
+       }
+      }
+     ],
+     "translation": [
+      0,
+      0.95,
+      0.27
+     ],
+     "rotation": {
+      "euler": [
+       -0.36,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "cylinder_215",
+     "geometry": {
+      "std": "cylinder",
+      "radius": 0.07,
+      "height": 0.25,
+      "segments": 8
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0,
+      2.3,
+      0
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "box_216",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.32,
+       0.4,
+       0.3
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0,
+      2.6,
+      -0.04
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "sphere_217",
+     "geometry": {
+      "std": "sphere",
+      "radius": 0.2,
+      "segments": 24,
+      "rings": 12
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.85,
+         0.83,
+         0.78
+        ],
+        "specular_roughness": 0.4,
+        "base_metalness": 0.0,
+        "specular_weight": 0.5
+       }
+      }
+     ],
+     "translation": [
+      0,
+      2.6,
+      0.13
+     ],
+     "scale": [
+      0.85,
+      1.15,
+      0.38
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "box_218",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.1,
+       0.025,
+       0.03
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "specular_roughness": 1.0,
+        "base_metalness": 0.0,
+        "specular_weight": 0.0,
+        "emission_color": [
+         0.7454,
+         0.0513,
+         0.2542
+        ],
+        "emission_luminance": 60.0
+       }
+      }
+     ],
+     "translation": [
+      -0.075,
+      2.64,
+      0.205
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "box_219",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.1,
+       0.025,
+       0.03
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "specular_roughness": 1.0,
+        "base_metalness": 0.0,
+        "specular_weight": 0.0,
+        "emission_color": [
+         0.7454,
+         0.0513,
+         0.2542
+        ],
+        "emission_luminance": 60.0
+       }
+      }
+     ],
+     "translation": [
+      0.075,
+      2.64,
+      0.205
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "box_220",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.02,
+       0.12,
+       0.03
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.1,
+         0.1,
+         0.1
+        ],
+        "specular_roughness": 0.5,
+        "base_metalness": 0.0,
+        "specular_weight": 0.5
+       }
+      }
+     ],
+     "translation": [
+      0,
+      2.5,
+      0.2
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "box_221",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.02,
+       0.1,
+       0.03
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "specular_roughness": 1.0,
+        "base_metalness": 0.0,
+        "specular_weight": 0.0,
+        "emission_color": [
+         0.0497,
+         0.6724,
+         0.7913
+        ],
+        "emission_luminance": 50.0
+       }
+      }
+     ],
+     "translation": [
+      0,
+      2.79,
+      0.18
+     ]
+    }
+   ]
+  },
+  {
+   "type": "node",
+   "name": "hush_b3",
+   "translation": [
+    4.5,
+    0,
+    -3.2
+   ],
+   "rotation": {
+    "euler": [
+     0,
+     0.15,
+     0
+    ]
+   },
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ],
+   "children": [
+    {
+     "type": "mesh",
+     "name": "cone_222",
+     "geometry": {
+      "std": "cone",
+      "radius": 0.55,
+      "height": 1.45,
+      "segments": 4
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0,
+      0.72,
+      0
+     ],
+     "rotation": {
+      "euler": [
+       0,
+       0.7853981633974483,
+       0
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "box_223",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.5,
+       0.75,
+       0.32
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0,
+      1.75,
+      0
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "cone_224",
+     "geometry": {
+      "std": "cone",
+      "radius": 0.36,
+      "height": 0.5,
+      "segments": 4
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0,
+      1.32,
+      0
+     ],
+     "rotation": {
+      "euler": [
+       3.141592653589793,
+       0.7853981633974483,
+       0
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "box_225",
+     "geometry": {
+      "std": "box",
+      "size": [
+       1.15,
+       0.14,
+       0.42
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0,
+      2.18,
+      0
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "cone_226",
+     "geometry": {
+      "std": "cone",
+      "radius": 0.2,
+      "height": 0.42,
+      "segments": 3
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      -0.56,
+      2.32,
+      0
+     ],
+     "rotation": {
+      "euler": [
+       0,
+       0,
+       0.5
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "box_227",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.11,
+       1.15,
+       0.13
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      -0.53,
+      1.55,
+      0.02
+     ],
+     "rotation": {
+      "euler": [
+       0.08,
+       0,
+       -0.06
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "cone_228",
+     "geometry": {
+      "std": "cone",
+      "radius": 0.08,
+      "height": 0.28,
+      "segments": 3
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      -0.56,
+      0.84,
+      0.06
+     ],
+     "rotation": {
+      "euler": [
+       3.141592653589793,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "box_229",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.025,
+       1.0,
+       0.025
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "specular_roughness": 1.0,
+        "base_metalness": 0.0,
+        "specular_weight": 0.0,
+        "emission_color": [
+         0.7454,
+         0.0513,
+         0.2542
+        ],
+        "emission_luminance": 40.0
+       }
+      }
+     ],
+     "translation": [
+      -0.235,
+      1.76,
+      0.165
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "cone_230",
+     "geometry": {
+      "std": "cone",
+      "radius": 0.2,
+      "height": 0.42,
+      "segments": 3
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0.56,
+      2.32,
+      0
+     ],
+     "rotation": {
+      "euler": [
+       0,
+       0,
+       -0.5
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "box_231",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.11,
+       1.15,
+       0.13
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0.53,
+      1.55,
+      0.02
+     ],
+     "rotation": {
+      "euler": [
+       0.08,
+       0,
+       0.06
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "cone_232",
+     "geometry": {
+      "std": "cone",
+      "radius": 0.08,
+      "height": 0.28,
+      "segments": 3
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0.56,
+      0.84,
+      0.06
+     ],
+     "rotation": {
+      "euler": [
+       3.141592653589793,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "box_233",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.025,
+       1.0,
+       0.025
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "specular_roughness": 1.0,
+        "base_metalness": 0.0,
+        "specular_weight": 0.0,
+        "emission_color": [
+         0.7454,
+         0.0513,
+         0.2542
+        ],
+        "emission_luminance": 40.0
+       }
+      }
+     ],
+     "translation": [
+      0.235,
+      1.76,
+      0.165
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "box_234",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.025,
+       0.55,
+       0.025
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "specular_roughness": 1.0,
+        "base_metalness": 0.0,
+        "specular_weight": 0.0,
+        "emission_color": [
+         0.7454,
+         0.0513,
+         0.2542
+        ],
+        "emission_luminance": 40.0
+       }
+      }
+     ],
+     "translation": [
+      0,
+      0.95,
+      0.27
+     ],
+     "rotation": {
+      "euler": [
+       -0.36,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "type": "mesh",
+     "name": "cylinder_235",
+     "geometry": {
+      "std": "cylinder",
+      "radius": 0.07,
+      "height": 0.25,
+      "segments": 8
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0,
+      2.3,
+      0
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "box_236",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.32,
+       0.4,
+       0.3
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.06,
+         0.06,
+         0.08
+        ],
+        "specular_roughness": 0.35,
+        "base_metalness": 0.0,
+        "specular_weight": 0.6
+       }
+      }
+     ],
+     "translation": [
+      0,
+      2.6,
+      -0.04
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "sphere_237",
+     "geometry": {
+      "std": "sphere",
+      "radius": 0.2,
+      "segments": 24,
+      "rings": 12
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.85,
+         0.83,
+         0.78
+        ],
+        "specular_roughness": 0.4,
+        "base_metalness": 0.0,
+        "specular_weight": 0.5
+       }
+      }
+     ],
+     "translation": [
+      0,
+      2.6,
+      0.13
+     ],
+     "scale": [
+      0.85,
+      1.15,
+      0.38
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "box_238",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.1,
+       0.025,
+       0.03
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "specular_roughness": 1.0,
+        "base_metalness": 0.0,
+        "specular_weight": 0.0,
+        "emission_color": [
+         0.7454,
+         0.0513,
+         0.2542
+        ],
+        "emission_luminance": 60.0
+       }
+      }
+     ],
+     "translation": [
+      -0.075,
+      2.64,
+      0.205
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "box_239",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.1,
+       0.025,
+       0.03
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "specular_roughness": 1.0,
+        "base_metalness": 0.0,
+        "specular_weight": 0.0,
+        "emission_color": [
+         0.7454,
+         0.0513,
+         0.2542
+        ],
+        "emission_luminance": 60.0
+       }
+      }
+     ],
+     "translation": [
+      0.075,
+      2.64,
+      0.205
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "box_240",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.02,
+       0.12,
+       0.03
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.1,
+         0.1,
+         0.1
+        ],
+        "specular_roughness": 0.5,
+        "base_metalness": 0.0,
+        "specular_weight": 0.5
+       }
+      }
+     ],
+     "translation": [
+      0,
+      2.5,
+      0.2
+     ]
+    },
+    {
+     "type": "mesh",
+     "name": "box_241",
+     "geometry": {
+      "std": "box",
+      "size": [
+       0.02,
+       0.1,
+       0.03
+      ]
+     },
+     "materials": [
+      {
+       "inputs": {
+        "base_color": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "specular_roughness": 1.0,
+        "base_metalness": 0.0,
+        "specular_weight": 0.0,
+        "emission_color": [
+         0.0497,
+         0.6724,
+         0.7913
+        ],
+        "emission_luminance": 50.0
+       }
+      }
+     ],
+     "translation": [
+      0,
+      2.79,
+      0.18
+     ]
+    }
+   ]
+  },
+  {
+   "type": "light",
+   "name": "light_242",
+   "shape": "point",
+   "translation": [
+    0,
+    6,
+    8
+   ],
+   "energy": 2600,
+   "color": [
+    0.75,
+    0.85,
+    1.0
+   ],
+   "radius": 2.0
+  },
+  {
+   "type": "light",
+   "name": "light_243",
+   "shape": "point",
+   "translation": [
+    0,
+    2,
+    -4
+   ],
+   "energy": 3000,
+   "color": [
+    0.95,
+    0.25,
+    0.55
+   ],
+   "radius": 2.0
+  },
+  {
+   "type": "light",
+   "name": "light_244",
+   "shape": "point",
+   "translation": [
+    -9,
+    4,
+    4
+   ],
+   "energy": 1200,
+   "color": [
+    0.35,
+    0.85,
+    0.9
+   ],
+   "radius": 1.5
+  },
+  {
+   "type": "camera",
+   "name": "cam",
+   "translation": [
+    0,
+    2.6,
+    12.5
+   ],
+   "target": [
+    0,
+    2.0,
+    0
+   ],
+   "material": {
+    "program": "std/camera",
+    "inputs": {
+     "lens": 42.0
+    }
+   }
+  }
+ ],
+ "render": {
+  "resolution": [
+   1280,
+   720
+  ],
+  "display": {
+   "program": "std/agx",
+   "inputs": {
+    "exposure": 0.35
+   }
+  },
+  "background": [
+   0.007,
+   0.006,
+   0.015
+  ],
+  "compositor": [
+   {
+    "name": "highlights",
+    "material": {
+     "program": "std/bloom",
+     "inputs": {
+      "stage": "prepare",
+      "original": {
+       "channel": "color"
+      }
+     }
+    }
+   },
+   {
+    "material": {
+     "program": "std/bloom",
+     "inputs": {
+      "stage": "combine",
+      "original": {
+       "channel": "color"
+      },
+      "source": {
+       "node": "highlights"
+      }
+     }
+    }
+   }
+  ]
+ }
+}

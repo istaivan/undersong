@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MusicHUD test</title>
+<style>
+  html,body{margin:0;height:100%;background:#0b0a14;color:#e9e2cf;font:13px/1.4 Georgia,serif}
+  #game{position:fixed;inset:0;background:radial-gradient(60% 50% at 60% 40%,#1b1830,#0b0a14 70%);}
+  #game::after{content:'(game canvas stand-in: keys typed here show below)';position:absolute;top:16px;left:16px;opacity:.45}
+  #log{position:fixed;right:14px;top:14px;width:min(380px,calc(100vw - 28px));max-height:46vh;overflow:auto;margin:0;padding:10px;
+       background:rgba(0,0,0,.35);border:1px solid rgba(79,179,163,.35);font:11px/1.45 Consolas,monospace;color:#4fb3a3;white-space:pre-wrap}
+</style>
+</head>
+<body>
+<div id="game"></div>
+<pre id="log"></pre>
+<script type="module">
+import { MusicHUD, NEUME_FONT } from './src/musichud.js';
+const log = (s) => { const L = document.getElementById('log'); L.textContent = (s + '\n' + L.textContent).slice(0, 4000); };
+window.addEventListener('keydown', (e) => log('GAME saw key: ' + e.key));
+document.addEventListener('mousedown', () => log('GAME saw mousedown'));
+const hud = new MusicHUD({ root: document.body, fallbackUrls: {
+  spotify: 'https://open.spotify.com/artist/example', soundcloud: 'https://soundcloud.com/doug-stoothoff',
+  tidal: '', amazon: 'https://music.amazon.com/artists/example', apple: 'https://music.apple.com/artist/example',
+  bandcamp: 'https://dougstoothoff.bandcamp.com/' } });
+hud.nowPlaying({ title: 'Whimsy #1', release: 4, suffix: 'A', album: 'OctoDeka & Earlier', composer: 'Doug Stoothoff',
+  section: 'A', verse: 'Kaʼulëth sünà',
+  urls: { spotify: 'https://open.spotify.com/track/4lL321iTXJPHWQo7VldT4c', soundcloud: 'https://soundcloud.com/doug-stoothoff/whimsy-1wav',
+          tidal: 'http://www.tidal.com/track/294365653', amazon: 'https://www.amazon.com/dp/B0C4YLZ3MP', apple: '',
+          bandcamp: 'https://dougstoothoff.bandcamp.com/track/whimsy-1' } });
+hud.onMute((m) => log('onMute ' + m));
+hud.onVolume((m, s) => log('onVolume ' + m.toFixed(2) + ' ' + s.toFixed(2)));
+hud.onSkip(() => { log('onSkip'); hud.nowPlaying({ title: 'Dissatisfaction Expands To The Available Space', release: 6, suffix: 'B',
+  album: 'OctoDeka & Earlier', composer: 'Doug Stoothoff', section: 'A', urls: { soundcloud: 'https://soundcloud.com/doug-stoothoff/dissatisfaction-expands-to-the-available-space' } }); });
+hud.setVolumes(0.7, 0.55);
+let t0 = performance.now(), sec = 0;
+(function pump(t) {
+  const s = (t - t0) / 1000;
+  hud.level(0.45 + 0.35 * Math.sin(s * 3.1) * Math.sin(s * 0.7) + 0.15 * Math.sin(s * 11));
+  const ns = Math.floor(s / 6) % 3;
+  if (ns !== sec) { sec = ns; hud.setSection('ABC'[ns]); }
+  requestAnimationFrame(pump);
+})(t0);
+window.hud = hud;
+log('font family: ' + NEUME_FONT);
+if (document.fonts) document.fonts.ready.then(() => log('fonts ready: ' + document.fonts.check('18px "' + NEUME_FONT + '"')));
+</script>
+</body>
+</html>

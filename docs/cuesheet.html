@@ -1,0 +1,129 @@
+<meta charset="utf-8">
+<title>Undersong Release Cue Sheet</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;500&display=swap">
+<style>
+/* Layout: a film-scoring cue sheet. One header block with the release and the clock, then lanes of cues (M-numbers) down the page. */
+:root {
+  --ink: #1d1a2b; --paper: #f3f1f6; --rule: #c9c3d8; --muted: #625b78;
+  --accent: #4f3fa8; --done: #2f7a55; --doing: #a3620f; --blocked: #a8323c; --todo: #7a7390;
+  --card: #ffffff;
+  --display: "Spectral", Georgia, "Times New Roman", serif;
+  --body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", Consolas, "Courier New", monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --ink: #e7e3f2; --paper: #13111c; --rule: #2e2a40; --muted: #9d96b5;
+  --accent: #a796ff; --done: #6cc596; --doing: #e5a24a; --blocked: #f07a83; --todo: #8f88a8; --card: #1b1827; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --ink: #e7e3f2; --paper: #13111c; --rule: #2e2a40; --muted: #9d96b5;
+  --accent: #a796ff; --done: #6cc596; --doing: #e5a24a; --blocked: #f07a83; --todo: #8f88a8; --card: #1b1827; color-scheme: dark }
+body { background: var(--paper); color: var(--ink); font-family: var(--body); font-size: 15px; line-height: 1.5;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 24px 48px; }
+.wrap { max-width: 980px; margin: 0 auto; display: grid; gap: 28px; }
+header { display: grid; gap: 10px; border-bottom: 2px solid var(--ink); padding-bottom: 16px; }
+.eyebrow { font-family: var(--mono); font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+h1 { font-family: var(--display); font-weight: 600; font-size: clamp(28px, 5vw, 44px); line-height: 1.05; margin: 0; text-wrap: balance; }
+h1 em { font-weight: 400; color: var(--accent); }
+.meta { display: flex; flex-wrap: wrap; gap: 8px 28px; font-family: var(--mono); font-size: 13px; font-variant-numeric: tabular-nums; }
+.meta b { font-weight: 600; }
+.bar { height: 8px; border: 1px solid var(--ink); position: relative; }
+.bar i { position: absolute; inset: 0 auto 0 0; background: var(--accent); transition: width .4s ease; }
+.tally { display: flex; flex-wrap: wrap; gap: 14px; font-family: var(--mono); font-size: 12px; color: var(--muted); }
+.lane { display: grid; gap: 0; }
+.lane h2 { font-family: var(--display); font-weight: 600; font-size: 20px; margin: 0 0 6px; display: flex; gap: 12px; align-items: baseline; flex-wrap: wrap; }
+.lane h2 span { font-family: var(--mono); font-size: 12px; font-weight: 400; color: var(--muted); }
+.cue { display: grid; grid-template-columns: 64px minmax(0, 1fr) auto; gap: 4px 14px; padding: 10px 0; border-top: 1px solid var(--rule); align-items: start; }
+.cue .no { font-family: var(--mono); font-size: 13px; color: var(--muted); padding-top: 2px; font-variant-numeric: tabular-nums; }
+.cue .label { min-width: 0; }
+.cue .note { grid-column: 2 / 4; font-size: 13px; color: var(--muted); min-width: 0; overflow-wrap: anywhere; }
+.pill { font-family: var(--mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; padding: 2px 8px; border: 1px solid currentColor; white-space: nowrap; }
+.pill.done { color: var(--done); } .pill.doing { color: var(--doing); } .pill.blocked { color: var(--blocked); } .pill.todo { color: var(--todo); }
+.cue.done .label { color: var(--muted); }
+.status { font-family: var(--mono); font-size: 12px; color: var(--muted); }
+.empty { border: 1px dashed var(--rule); padding: 18px; color: var(--muted); }
+@media (max-width: 520px) { .cue { grid-template-columns: 48px minmax(0, 1fr); } .cue .pill { grid-column: 2; justify-self: start; } .cue .note { grid-column: 2; } }
+@media (prefers-reduced-motion: reduce) { .bar i { transition: none; } }
+</style>
+<div class="wrap">
+  <header>
+    <div class="eyebrow">thatgamejam #02 · release cue sheet</div>
+    <h1 id="title">Undersong <em id="ver">v0.50</em></h1>
+    <div class="meta">
+      <div>Submissions close <b>Nov 7, 2026 · 23:59 PT</b></div>
+      <div>Time left <b id="left">--</b></div>
+      <div>Updated <b id="updated">--</b></div>
+    </div>
+    <div class="bar" aria-hidden="true"><i id="fill" style="width:0%"></i></div>
+    <div class="tally" id="tally">Waiting for the cue list…</div>
+    <div class="status" id="status"></div>
+  </header>
+  <main id="lanes"><div class="empty">The cues for this release appear here as they are logged: one row per deliverable, grouped by lane, each marked to do, in progress, done or blocked.</div></main>
+</div>
+<script>
+const DEADLINE = Date.parse("2026-11-08T07:59:00Z");
+const $ = (id) => document.getElementById(id);
+function tick() {
+  const ms = DEADLINE - Date.now();
+  if (ms <= 0) { $("left").textContent = "closed"; return; }
+  const h = Math.floor(ms / 3.6e6), m = Math.floor((ms % 3.6e6) / 6e4);
+  $("left").textContent = h + " h " + String(m).padStart(2, "0") + " m";
+}
+tick(); setInterval(tick, 30000);
+const ORDER = { doing: 0, blocked: 1, todo: 2, done: 3 };
+let rows = [], meta = {};
+function render() {
+  if (meta.version) $("ver").textContent = "v" + meta.version;
+  if (meta.updated) $("updated").textContent = meta.updated;
+  if (!rows.length) return;
+  const n = { done: 0, doing: 0, todo: 0, blocked: 0 };
+  rows.forEach((r) => { n[r.status in n ? r.status : "todo"]++; });
+  const pct = Math.round((n.done / rows.length) * 100);
+  $("fill").style.width = pct + "%";
+  $("tally").textContent = `${n.done} of ${rows.length} done (${pct}%) · ${n.doing} in progress · ${n.todo} to do · ${n.blocked} blocked`;
+  const lanes = new Map();
+  rows.slice().sort((a, b) => (a.lane_order - b.lane_order) || (a.order - b.order)).forEach((r) => {
+    if (!lanes.has(r.lane)) lanes.set(r.lane, []);
+    lanes.get(r.lane).push(r);
+  });
+  const main = $("lanes"); main.textContent = "";
+  for (const [lane, list] of lanes) {
+    const sec = document.createElement("section"); sec.className = "lane";
+    const h = document.createElement("h2"); h.textContent = lane;
+    const c = document.createElement("span"); c.textContent = list.filter((r) => r.status === "done").length + " / " + list.length;
+    h.appendChild(c); sec.appendChild(h);
+    for (const r of list) {
+      const st = r.status in ORDER ? r.status : "todo";
+      const row = document.createElement("div"); row.className = "cue " + st;
+      const no = document.createElement("div"); no.className = "no"; no.textContent = r.cue || "";
+      const lb = document.createElement("div"); lb.className = "label"; lb.textContent = r.label || "";
+      const pill = document.createElement("span"); pill.className = "pill " + st;
+      pill.textContent = { done: "done", doing: "in progress", todo: "to do", blocked: "blocked" }[st];
+      row.append(no, lb, pill);
+      if (r.note) { const nt = document.createElement("div"); nt.className = "note"; nt.textContent = r.note; row.appendChild(nt); }
+      sec.appendChild(row);
+    }
+    main.appendChild(sec);
+  }
+}
+(async () => {
+  // Browser form of the Claude.AI cue sheet (identical design and render logic).
+  // Only the data source differs: cuesheet.json beside this page, polled for updates.
+  // Claude record: https://claude.ai/artifact/KM5BEaoRftaVBKbXzLw7sd
+  async function loadCues() {
+    try {
+      const r = await fetch("cuesheet.json", { cache: "no-store" });
+      if (!r.ok) throw new Error("cuesheet.json " + r.status);
+      const d = await r.json();
+      rows = d.rows || []; meta = d.meta || {};
+      $("status").textContent = "";
+      render();
+    } catch (e) {
+      if (!rows.length) $("status").textContent = "The cue list can't be reached yet (cuesheet.json). It will appear when the connection returns.";
+    }
+  }
+  await loadCues();
+  setInterval(loadCues, 15000);
+})();
+</script>

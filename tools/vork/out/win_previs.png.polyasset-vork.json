@@ -1,0 +1,37 @@
+{
+ "tool": "polyasset 1.36.0 vork",
+ "vork": {
+  "version": "0.2.0",
+  "commit": "b65e3ded295e",
+  "api": "2",
+  "exe": "D:\\toolchains\\vork\\vork.exe"
+ },
+ "profile": "std/previs",
+ "scene": "D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\scenes\\win.json",
+ "scene_sha256": "9b52792ba8c565c6e00903c26ce1555d394eb0caa5210bf22557ec3ab1aaf67c",
+ "command": [
+  "D:\\toolchains\\vork\\vork.exe",
+  "render",
+  "D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\scenes\\win.json",
+  "--out",
+  "D:\\DPS Phaser Projects\\Thatgamejam02 piece of music thatgamecompany November 2026\\tools\\vork\\out\\win_previs.png",
+  "--profile",
+  "std/previs",
+  "--set",
+  "resolution=640x360"
+ ],
+ "seconds": 1.73,
+ "exit": 0,
+ "exit_means": "ok",
+ "dropped_effects": [],
+ "job": {
+  "forecast_s": 1.1,
+  "forecast_source": "measured",
+  "tier": "quick",
+  "gentle": "GENTLE-OK",
+  "peak_job_gb": 0.97,
+  "ram_release": []
+ },
+ "when": "2026-11-07T20:05:11",
+ "licence": "Rendered with the official, unmodified vork binary under the vork Preview License (Nullframe, Inc.). The output is ours (LICENSE: 'What you make is yours'). Assets the scene references keep their own terms."
+}

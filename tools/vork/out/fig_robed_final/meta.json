@@ -1,0 +1,197 @@
+{
+  "denoiser": "gpu",
+  "exposure": {
+    "clipped": 0.0,
+    "coverage": 0.3022429322884753,
+    "frames": 8,
+    "mean": 0.5812226115148366,
+    "near_black": 0.0,
+    "worst_clipped": {
+      "frame": 7,
+      "share": 0.0
+    },
+    "worst_near_black": {
+      "frame": 7,
+      "share": 0.0
+    }
+  },
+  "fps": 8.0,
+  "frames": [
+    {
+      "camera": "cam",
+      "depth_unit_m": 0.015259021893143654,
+      "exposure": {
+        "clipped": 0.0,
+        "coverage": 0.3016674166411356,
+        "mean": 0.5562600513234779,
+        "near_black": 0.0
+      },
+      "index": 0,
+      "time": 0.0
+    },
+    {
+      "camera": "cam",
+      "depth_unit_m": 0.015259021893143654,
+      "exposure": {
+        "clipped": 0.0,
+        "coverage": 0.30267716950061274,
+        "mean": 0.5716320395665996,
+        "near_black": 0.0
+      },
+      "index": 1,
+      "time": 0.125
+    },
+    {
+      "camera": "cam",
+      "depth_unit_m": 0.015259021893143654,
+      "exposure": {
+        "clipped": 0.0,
+        "coverage": 0.30195503982843136,
+        "mean": 0.5890127984571611,
+        "near_black": 0.0
+      },
+      "index": 2,
+      "time": 0.25
+    },
+    {
+      "camera": "cam",
+      "depth_unit_m": 0.015259021893143654,
+      "exposure": {
+        "clipped": 0.0,
+        "coverage": 0.30267716950061274,
+        "mean": 0.5923182337003109,
+        "near_black": 0.0
+      },
+      "index": 3,
+      "time": 0.375
+    },
+    {
+      "camera": "cam",
+      "depth_unit_m": 0.015259021893143654,
+      "exposure": {
+        "clipped": 0.0,
+        "coverage": 0.3016674166411356,
+        "mean": 0.5919089151843535,
+        "near_black": 0.0
+      },
+      "index": 4,
+      "time": 0.5
+    },
+    {
+      "camera": "cam",
+      "depth_unit_m": 0.015259021893143654,
+      "exposure": {
+        "clipped": 0.0,
+        "coverage": 0.30266951018688726,
+        "mean": 0.5935569468089249,
+        "near_black": 0.0
+      },
+      "index": 5,
+      "time": 0.625
+    },
+    {
+      "camera": "cam",
+      "depth_unit_m": 0.015259021893143654,
+      "exposure": {
+        "clipped": 0.0,
+        "coverage": 0.3019602258220997,
+        "mean": 0.5873588082826001,
+        "near_black": 0.0
+      },
+      "index": 6,
+      "time": 0.75
+    },
+    {
+      "camera": "cam",
+      "depth_unit_m": 0.015259021893143654,
+      "exposure": {
+        "clipped": 0.0,
+        "coverage": 0.30266951018688726,
+        "mean": 0.5677330987952652,
+        "near_black": 0.0
+      },
+      "index": 7,
+      "time": 0.875
+    }
+  ],
+  "object_ids": [
+    {
+      "name": "revolve_1",
+      "node_index": 1,
+      "pass_index": 1
+    },
+    {
+      "name": "sphere_2",
+      "node_index": 2,
+      "pass_index": 2
+    },
+    {
+      "name": "revolve_3",
+      "node_index": 3,
+      "pass_index": 3
+    },
+    {
+      "name": "sphere_4",
+      "node_index": 4,
+      "pass_index": 4
+    },
+    {
+      "name": "capsule_5",
+      "node_index": 5,
+      "pass_index": 5
+    },
+    {
+      "name": "cone_6",
+      "node_index": 6,
+      "pass_index": 6
+    },
+    {
+      "name": "capsule_7",
+      "node_index": 7,
+      "pass_index": 7
+    },
+    {
+      "name": "cone_8",
+      "node_index": 8,
+      "pass_index": 8
+    },
+    {
+      "name": "sphere_9",
+      "node_index": 9,
+      "pass_index": 9
+    },
+    {
+      "name": "box_10",
+      "node_index": 10,
+      "pass_index": 10
+    },
+    {
+      "name": "torus_11",
+      "node_index": 11,
+      "pass_index": 11
+    }
+  ],
+  "profile": {
+    "level": 1,
+    "name": "std/final",
+    "version": 4
+  },
+  "settings": {
+    "denoiser": {},
+    "fast_gi": {
+      "method": "ray"
+    },
+    "integrator": "raster",
+    "previs": false,
+    "probes": null,
+    "reconstruct": false,
+    "reflections": "ray",
+    "refraction": "ray",
+    "samples": 8,
+    "seed": 0,
+    "shadow_method": "auto",
+    "subsurface_method": null
+  },
+  "version": 1,
+  "warnings": []
+}
